@@ -1,0 +1,50 @@
+employee_id,name,title,department,role_level,experience_years,current_workload,available_hours,avg_rating
+B001,Nguyen Van An,Senior Backend Developer,Backend Engineering,5,9,142,58,4.8
+B002,Tran Quang Minh,Senior Backend Developer,Backend Engineering,5,10,138,62,4.7
+B003,Le Hoang Nam,Lead Backend Engineer,Backend Engineering,5,11,156,44,4.9
+B004,Pham Thanh Long,Backend Architect,Backend Engineering,5,12,148,52,4.8
+B005,Vo Dang Khoa,Senior Backend Developer,Backend Engineering,5,10,135,65,4.6
+B006,Ho Tien Dat,Backend Developer,Backend Engineering,4,8,128,72,4.5
+B007,Do Thanh Phuc,Backend Developer,Backend Engineering,4,7,118,82,4.4
+B008,Nguyen Huu Tai,Junior Backend Developer,Backend Engineering,2,2,88,112,3.9
+B009,Pham Gia Huy,Intern Backend Developer,Backend Engineering,1,1,68,132,3.7
+B010,Le Dinh Thang,Junior Backend Developer,Backend Engineering,2,3,82,118,3.8
+B011,Tran Bao Khanh,Junior Backend Developer,Backend Engineering,2,2,75,125,3.9
+FP01,Chris Evans,Lead Frontend Architect,Frontend Engineering,5,7,68,12,4.8
+FP02,Sarah Connor,Senior Frontend Developer,Frontend Engineering,5,7,65,15,4.7
+FP03,Jason Lee,Senior Frontend Developer,Frontend Engineering,4,6,62,18,4.6
+FP04,Tran Duc Bo,Senior Frontend Developer,Frontend Engineering,4,5,60,20,4.5
+FP05,Vo Thi Hong,Frontend Developer,Frontend Engineering,4,5,58,22,4.4
+FP06,Hoang Manh,Frontend Developer,Frontend Engineering,4,5,55,25,4.4
+FJ01,Mai Anh Thu,Junior Frontend Developer,Frontend Engineering,3,4,38,42,4.3
+FJ02,Quang Duy,Junior Frontend Developer,Frontend Engineering,3,3,35,45,4.2
+FJ03,Jessica Alba,Frontend Intern,Frontend Engineering,2,2,35,45,4
+FJ04,Kim Taylor,Frontend Intern,Frontend Engineering,2,1,32,48,3.9
+C001,Le Minh Quan,Senior Security Engineer,Cybersecurity,5,7,180,55,4.8
+C002,Pham Hong Nhung,Security Specialist,Cybersecurity,4,6,165,62,4.6
+C003,Vu Tuan Anh,Security Analyst,Cybersecurity,3,4,140,85,4.3
+C004,Nguyen Mai Linh,Junior Security Analyst,Cybersecurity,2,2,95,112,3.7
+DE001,Nicholas Black,Lead Data Engineer,Data Engineering,5,7,55,25,4.8
+DE002,Sarah Connor,Senior Data Engineer,Data Engineering,4,6,45,35,4.6
+DE003,Michael Scott,Data Engineer,Data Engineering,4,5,40,40,4.5
+DE004,Jennifer Lee,Data Engineer,Data Engineering,3,4,35,45,4.3
+DE005,David Chen,Junior Data Engineer,Data Engineering,2,3,25,55,3.8
+DE006,Olivia White,Intern Data Engineer,Data Engineering,1,2,18,62,3.5
+P001,Tran Van Lanh,Senior Project Manager,PM & QA,5,7,58,22,4.9
+P002,Nguyen Thi My,Senior QA Engineer,PM & QA,5,6,52,28,4.7
+P003,Le Hoang Duc,QA Automation Developer,PM & QA,4,5,48,32,4.5
+P004,Pham Quoc Viet,Functional Tester,PM & QA,3,3,35,45,4.1
+P005,Hoang Ngoc Mai,Junior Tester,PM & QA,1,1,18,62,3.6
+Q001,Nguyen Thanh Tung,Lead QA Engineer,Quality Assurance,5,7,55,25,4.9
+Q002,Tran Kim Anh,Senior QA Specialist,Quality Assurance,5,6,52,28,4.7
+Q003,Le Van Sy,QA Automation Engineer,Quality Assurance,4,5,48,32,4.5
+Q004,Pham Thi Hong,QA Tester,Quality Assurance,3,4,35,45,4.1
+Q005,Vo Minh Hieu,Junior QA Tester,Quality Assurance,2,3,25,55,3.8
+Q006,Hoang Quoc Viet,Intern QA,Quality Assurance,1,1,15,65,3.5
+A001,Pham Minh Tuan,AI/ML Lead,AI/ML & Cloud Infra,5,7,185,55,4.8
+A002,Le Thi Hong An,Cloud Architect,AI/ML & Cloud Infra,5,7,180,55,4.7
+A003,Nguyen Van Bao,Senior ML Engineer,AI/ML & Cloud Infra,4,6,170,62,4.6
+A004,Tran Quoc Cuong,Cloud Engineer,AI/ML & Cloud Infra,4,5,165,62,4.5
+A005,Hoang Thi Lan,ML Engineer,AI/ML & Cloud Infra,3,4,150,85,4.3
+A006,Vu Manh Hung,Data Engineer,AI/ML & Cloud Infra,3,3,145,85,4.2
+A007,Do Thi Mai,Junior AI Engineer,AI/ML & Cloud Infra,2,2,120,112,3.8

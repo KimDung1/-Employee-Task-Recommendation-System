@@ -1,0 +1,2233 @@
+task_id,skill,required,importance,min_level,years_experience_required,optional_notes
+T001,Java,TRUE,5,4,5,microservices core
+T001,Spring Boot,TRUE,5,4,4,framework
+T001,MySQL,TRUE,4,3,3,database
+T001,Docker,TRUE,4,3,2,containerization
+T001,API Design,TRUE,4,3,3,architecture
+T001,Microservices,TRUE,4,4,3,distributed systems
+T002,Java,TRUE,5,4,4,authentication core
+T002,Spring Boot,TRUE,5,4,3,security framework
+T002,JWT,TRUE,4,3,2,token security
+T002,Redis,TRUE,3,3,2,session storage
+T002,Security,TRUE,4,3,3,security principles
+T002,Spring Security,TRUE,4,3,2,security framework
+T003,Java,TRUE,5,4,4,order system
+T003,Spring Boot,TRUE,5,4,3,business logic
+T003,MySQL,TRUE,4,3,3,database
+T003,Redis,TRUE,3,3,2,caching
+T003,REST API,TRUE,4,3,3,api design
+T003,Transaction Management,TRUE,4,3,2,data consistency
+T004,MySQL,TRUE,5,3,3,database optimization
+T004,SQL,TRUE,4,3,2,query optimization
+T004,Java,TRUE,3,3,2,application integration
+T004,Performance,TRUE,4,3,2,performance tuning
+T004,Indexing,TRUE,4,3,2,database indexing
+T004,Database Profiling,TRUE,3,3,2,performance analysis
+T005,Redis,TRUE,5,3,2,rate limiting
+T005,Java,TRUE,4,3,2,backend integration
+T005,Spring Boot,TRUE,3,3,2,framework
+T005,API Gateway,TRUE,3,3,2,gateway integration
+T005,Monitoring,TRUE,3,2,1,monitoring
+T005,Spring Cloud Gateway,TRUE,3,3,2,gateway implementation
+T006,Java,TRUE,4,3,2,logging integration
+T006,ELK Stack,TRUE,4,3,2,logging system
+T006,Spring Boot,TRUE,3,3,2,framework
+T006,Docker,TRUE,3,3,2,containerization
+T006,Logstash,TRUE,3,3,2,log processing
+T006,Elasticsearch,TRUE,3,3,2,log storage
+T007,Docker,TRUE,5,3,2,containerization
+T007,Java,TRUE,4,3,2,application
+T007,Spring Boot,TRUE,3,3,2,framework
+T007,CI/CD,TRUE,3,3,2,deployment
+T007,Networking,TRUE,3,2,1,network config
+T007,Container Orchestration,TRUE,3,3,2,orchestration basics
+T008,Jenkins,TRUE,5,3,2,ci/cd pipeline
+T008,Docker,TRUE,4,3,2,containerization
+T008,Java,TRUE,4,3,2,application
+T008,Git,TRUE,3,2,1,version control
+T008,Scripting,TRUE,3,2,1,automation scripts
+T008,Groovy,TRUE,3,2,1,jenkins pipelines
+T009,Redis,TRUE,5,3,2,caching
+T009,Java,TRUE,4,3,2,integration
+T009,Spring Boot,TRUE,3,3,2,framework
+T009,Performance,TRUE,3,3,2,performance
+T009,Data Structures,TRUE,3,2,1,cache design
+T009,Cache Strategies,TRUE,3,3,2,caching patterns
+T010,Java,TRUE,3,2,1,documentation
+T010,Swagger,TRUE,4,2,1,api docs
+T010,Spring Boot,TRUE,3,2,1,framework
+T010,Markdown,TRUE,2,1,0,documentation
+T010,API Design,TRUE,3,2,1,api understanding
+T010,OpenAPI,TRUE,3,2,1,api specification
+T011,PostgreSQL,TRUE,5,3,3,database migration
+T011,MySQL,TRUE,4,3,3,source database
+T011,Java,TRUE,4,3,2,application
+T011,Spring Boot,TRUE,3,3,2,framework
+T011,Data Migration,TRUE,4,3,2,migration tools
+T011,Liquibase,TRUE,3,3,2,migration framework
+T012,Kafka,TRUE,5,3,2,message queue
+T012,Java,TRUE,4,3,2,integration
+T012,Spring Boot,TRUE,3,3,2,framework
+T012,Messaging,TRUE,4,3,2,message patterns
+T012,Performance,TRUE,3,3,2,performance
+T012,Spring Kafka,TRUE,4,3,2,kafka integration
+T013,Java,TRUE,3,2,1,monitoring
+T013,Monitoring,TRUE,4,2,1,metrics
+T013,Spring Boot,TRUE,3,2,1,framework
+T013,Dashboard,TRUE,3,2,1,ui components
+T013,Data Visualization,TRUE,3,2,1,charts
+T013,Prometheus,TRUE,3,2,1,metrics collection
+T014,Java,TRUE,4,3,2,security
+T014,Security,TRUE,5,3,3,audit
+T014,Spring Security,TRUE,4,3,2,security framework
+T014,Penetration Testing,TRUE,4,3,2,security testing
+T014,OWASP,TRUE,4,3,2,security standards
+T014,Vulnerability Assessment,TRUE,4,3,2,security analysis
+T015,Java,TRUE,4,3,2,performance
+T015,Testing,TRUE,4,3,2,load testing
+T015,JMeter,TRUE,4,3,2,load testing tool
+T015,Performance,TRUE,4,3,2,performance analysis
+T015,Monitoring,TRUE,3,3,2,performance monitoring
+T015,Gatling,TRUE,3,3,2,load testing
+T016,Java,TRUE,3,2,1,refactoring
+T016,Spring Boot,TRUE,3,2,1,framework
+T016,Code Quality,TRUE,3,2,1,code standards
+T016,Design Patterns,TRUE,3,2,1,patterns
+T016,Testing,TRUE,3,2,1,unit testing
+T016,Clean Code,TRUE,3,2,1,code quality
+T017,Java,TRUE,3,2,1,testing
+T017,JUnit,TRUE,4,2,1,unit tests
+T017,Spring Boot,TRUE,3,2,1,framework
+T017,Mockito,TRUE,3,2,1,mocking
+T017,Test Coverage,TRUE,4,2,1,coverage analysis
+T017,Test Containers,TRUE,3,2,1,integration testing
+T018,Java,TRUE,3,2,1,api versioning
+T018,Spring Boot,TRUE,3,2,1,framework
+T018,API Design,TRUE,3,2,1,api design
+T018,Version Control,TRUE,3,2,1,versioning strategies
+T018,Documentation,TRUE,3,2,1,version docs
+T018,API Governance,TRUE,3,2,1,api management
+T019,MySQL,TRUE,4,3,2,backup system
+T019,Automation,TRUE,4,2,1,scripts
+T019,Java,TRUE,3,2,1,integration
+T019,Backup Strategies,TRUE,4,3,2,backup methods
+T019,Disaster Recovery,TRUE,3,3,2,recovery plans
+T019,Shell Scripting,TRUE,3,2,1,automation scripts
+T020,Java,TRUE,3,2,1,error handling
+T020,Spring Boot,TRUE,3,2,1,framework
+T020,Logging,TRUE,3,2,1,error logging
+T020,Exception Handling,TRUE,4,2,1,exception management
+T020,Monitoring,TRUE,3,2,1,error monitoring
+T020,Alerting,TRUE,3,2,1,notification system
+T021,Java,TRUE,4,3,2,user service
+T021,Spring Boot,TRUE,4,3,2,framework
+T021,MySQL,TRUE,3,3,2,database
+T021,REST API,TRUE,3,3,2,api design
+T021,Data Modeling,TRUE,3,3,2,data structure
+T021,Validation,TRUE,3,2,1,input validation
+T022,Java,TRUE,4,3,2,search API
+T022,Elasticsearch,TRUE,4,3,2,search engine
+T022,Spring Boot,TRUE,3,3,2,framework
+T022,Search Algorithms,TRUE,3,3,2,search logic
+T022,Performance,TRUE,3,3,2,search performance
+T022,Data Indexing,TRUE,3,3,2,search indexing
+T023,Java,TRUE,4,3,2,notifications
+T023,Redis,TRUE,4,3,2,queue
+T023,Spring Boot,TRUE,3,3,2,framework
+T023,Messaging,TRUE,3,3,2,message systems
+T023,Email Protocols,TRUE,3,2,1,email delivery
+T023,SMS Gateway,TRUE,3,2,1,sms delivery
+T024,Java,TRUE,5,4,3,payment integration
+T024,Stripe API,TRUE,5,3,2,payment gateway
+T024,Spring Boot,TRUE,4,3,2,framework
+T024,Security,TRUE,4,3,2,payment security
+T024,PCI Compliance,TRUE,4,3,2,security standards
+T024,Webhooks,TRUE,3,3,2,payment notifications
+T025,Java,TRUE,4,3,2,analytics
+T025,Spring Boot,TRUE,4,3,2,framework
+T025,Data Analysis,TRUE,3,3,2,analytics logic
+T025,Statistics,TRUE,3,2,1,data analysis
+T025,Reporting,TRUE,3,2,1,report generation
+T025,Data Visualization,TRUE,3,2,1,charts and graphs
+T026,Java,TRUE,4,3,2,file upload
+T026,AWS S3,TRUE,4,3,2,cloud storage
+T026,Spring Boot,TRUE,3,3,2,framework
+T026,File Processing,TRUE,3,3,2,file handling
+T026,Security,TRUE,3,3,2,file security
+T026,Performance,TRUE,3,3,2,upload performance
+T027,Java,TRUE,3,2,1,authentication logs
+T027,Spring Boot,TRUE,3,2,1,framework
+T027,Logging,TRUE,3,2,1,log management
+T027,Security,TRUE,3,2,1,security logging
+T027,Audit Trail,TRUE,3,2,1,audit logs
+T027,Data Analysis,TRUE,2,2,1,log analysis
+T028,Java,TRUE,5,4,3,api gateway
+T028,Spring Cloud Gateway,TRUE,5,4,3,gateway
+T028,Spring Boot,TRUE,4,3,2,framework
+T028,Load Balancing,TRUE,4,3,2,traffic management
+T028,Security,TRUE,4,3,2,gateway security
+T028,Performance,TRUE,4,3,2,gateway performance
+T029,Java,TRUE,5,4,4,database sharding
+T029,MySQL,TRUE,5,4,4,sharding
+T029,Spring Boot,TRUE,4,4,3,framework
+T029,Sharding,TRUE,5,4,3,database sharding
+T029,Distributed Systems,TRUE,5,4,4,architecture
+T029,Data Partitioning,TRUE,4,4,3,data distribution
+T030,Java,TRUE,4,3,2,message broker
+T030,RabbitMQ,TRUE,4,3,2,broker
+T030,Spring Boot,TRUE,3,3,2,framework
+T030,Messaging Patterns,TRUE,4,3,2,message design
+T030,Performance,TRUE,3,3,2,broker performance
+T030,AMQP,TRUE,3,3,2,protocol knowledge
+T031,Java,TRUE,4,3,2,session management
+T031,Redis,TRUE,4,3,2,session storage
+T031,Spring Boot,TRUE,3,3,2,framework
+T031,Security,TRUE,3,3,2,session security
+T031,Performance,TRUE,3,3,2,session performance
+T031,Scaling,TRUE,3,3,2,horizontal scaling
+T032,Java,TRUE,3,2,1,health check
+T032,Spring Boot,TRUE,3,2,1,framework
+T032,Monitoring,TRUE,3,2,1,health monitoring
+T032,Actuator,TRUE,3,2,1,spring actuator
+T032,Alerting,TRUE,2,2,1,health alerts
+T032,Dashboard,TRUE,2,2,1,health dashboard
+T033,Java,TRUE,4,3,2,configuration
+T033,Spring Cloud Config,TRUE,4,3,2,config server
+T033,Spring Boot,TRUE,3,3,2,framework
+T033,Configuration Management,TRUE,4,3,2,config strategies
+T033,Security,TRUE,3,3,2,config security
+T033,Version Control,TRUE,3,2,1,config versioning
+T034,Java,TRUE,4,3,2,data export
+T034,Spring Boot,TRUE,3,3,2,framework
+T034,Data Processing,TRUE,4,3,2,data handling
+T034,File Formats,TRUE,3,3,2,csv excel formats
+T034,Performance,TRUE,3,3,2,export performance
+T034,Memory Management,TRUE,3,3,2,large datasets
+T035,Java,TRUE,4,3,2,audit trail
+T035,Spring Boot,TRUE,3,3,2,framework
+T035,Logging,TRUE,4,3,2,audit logging
+T035,Security,TRUE,4,3,2,security auditing
+T035,Data Integrity,TRUE,3,3,2,audit integrity
+T035,Compliance,TRUE,3,3,2,regulatory compliance
+T036,Java,TRUE,4,3,2,batch processing
+T036,Spring Boot,TRUE,3,3,2,framework
+T036,Spring Batch,TRUE,4,3,2,batch framework
+T036,Performance,TRUE,4,3,2,batch performance
+T036,Error Handling,TRUE,3,3,2,batch errors
+T036,Monitoring,TRUE,3,3,2,batch monitoring
+T037,Java,TRUE,4,3,2,api throttling
+T037,Spring Boot,TRUE,3,3,2,framework
+T037,Rate Limiting,TRUE,4,3,2,throttling logic
+T037,Performance,TRUE,3,3,2,api performance
+T037,Security,TRUE,3,3,2,api security
+T037,Monitoring,TRUE,3,3,2,throttle monitoring
+T038,Java,TRUE,4,3,2,data validation
+T038,Spring Boot,TRUE,3,3,2,framework
+T038,Validation Framework,TRUE,4,3,2,validation logic
+T038,Security,TRUE,3,3,2,input security
+T038,Data Quality,TRUE,3,3,2,data integrity
+T038,Error Handling,TRUE,3,3,2,validation errors
+T039,Java,TRUE,5,4,3,service discovery
+T039,Eureka,TRUE,5,4,3,discovery
+T039,Spring Boot,TRUE,4,4,3,framework
+T039,Microservices,TRUE,5,4,3,distributed systems
+T039,Networking,TRUE,4,3,2,network discovery
+T039,Load Balancing,TRUE,4,3,2,service routing
+T040,Java,TRUE,4,3,2,circuit breaker
+T040,Resilience4j,TRUE,4,3,2,resilience
+T040,Spring Boot,TRUE,3,3,2,framework
+T040,Fault Tolerance,TRUE,4,3,2,error handling
+T040,Performance,TRUE,3,3,2,system performance
+T040,Monitoring,TRUE,3,3,2,circuit monitoring
+T041,Java,TRUE,5,4,3,load balancer
+T041,Nginx,TRUE,5,4,3,load balancing
+T041,Spring Boot,TRUE,4,4,3,framework
+T041,Load Balancing,TRUE,5,4,3,traffic distribution
+T041,Performance,TRUE,4,4,3,performance optimization
+T041,High Availability,TRUE,4,4,3,system availability
+T042,Java,TRUE,5,4,3,database replication
+T042,MySQL,TRUE,5,4,3,replication
+T042,Spring Boot,TRUE,4,4,3,framework
+T042,Replication,TRUE,5,4,3,data replication
+T042,High Availability,TRUE,4,4,3,system availability
+T042,Data Consistency,TRUE,4,4,3,consistency models
+T043,Java,TRUE,4,3,2,cache warming
+T043,Redis,TRUE,4,3,2,cache
+T043,Spring Boot,TRUE,3,3,2,framework
+T043,Performance,TRUE,4,3,2,performance optimization
+T043,Data Loading,TRUE,3,3,2,data initialization
+T043,Monitoring,TRUE,3,3,2,cache monitoring
+T044,Java,TRUE,3,2,1,api mocking
+T044,Spring Boot,TRUE,3,2,1,framework
+T044,Mocking,TRUE,4,2,1,test mocking
+T044,Testing,TRUE,3,2,1,api testing
+T044,WireMock,TRUE,3,2,1,mocking framework
+T044,Test Data,TRUE,3,2,1,test data generation
+T045,Java,TRUE,4,3,2,performance monitoring
+T045,Spring Boot,TRUE,3,3,2,framework
+T045,Monitoring,TRUE,4,3,2,performance tracking
+T045,Metrics,TRUE,4,3,2,performance metrics
+T045,Alerting,TRUE,3,3,2,performance alerts
+T045,Dashboard,TRUE,3,3,2,monitoring dashboard
+T046,Java,TRUE,3,2,1,database cleanup
+T046,Spring Boot,TRUE,3,2,1,framework
+T046,Database,TRUE,3,2,1,database operations
+T046,Automation,TRUE,3,2,1,cleanup automation
+T046,Scheduling,TRUE,3,2,1,task scheduling
+T046,Data Management,TRUE,3,2,1,data lifecycle
+T047,Java,TRUE,4,3,2,api testing
+T047,Spring Boot,TRUE,3,3,2,framework
+T047,Testing,TRUE,4,3,2,api tests
+T047,Automation,TRUE,4,3,2,test automation
+T047,Performance,TRUE,3,3,2,test performance
+T047,Quality Assurance,TRUE,3,3,2,quality checks
+T048,Java,TRUE,4,3,2,database indexing
+T048,Spring Boot,TRUE,3,3,2,framework
+T048,Database,TRUE,4,3,2,database optimization
+T048,Performance,TRUE,4,3,2,query performance
+T048,Indexing,TRUE,4,3,2,index strategies
+T048,Query Optimization,TRUE,3,3,2,query tuning
+T049,Java,TRUE,4,3,2,log aggregation
+T049,Spring Boot,TRUE,3,3,2,framework
+T049,Logging,TRUE,4,3,2,log management
+T049,ELK Stack,TRUE,4,3,2,logging system
+T049,Performance,TRUE,3,3,2,log performance
+T049,Monitoring,TRUE,3,3,2,log monitoring
+T050,Java,TRUE,4,3,2,error tracking
+T050,Spring Boot,TRUE,3,3,2,framework
+T050,Error Handling,TRUE,4,3,2,error management
+T050,Monitoring,TRUE,4,3,2,error monitoring
+T050,Alerting,TRUE,3,3,2,error alerts
+T050,Logging,TRUE,3,3,2,error logging
+T051,Java,TRUE,5,4,3,api security
+T051,Spring Boot,TRUE,4,4,3,framework
+T051,Security,TRUE,5,4,3,api protection
+T051,OWASP,TRUE,4,4,3,security standards
+T051,Authentication,TRUE,4,4,3,auth mechanisms
+T051,Authorization,TRUE,4,4,3,access control
+T052,Java,TRUE,4,3,2,database monitoring
+T052,Spring Boot,TRUE,3,3,2,framework
+T052,Database,TRUE,4,3,2,database performance
+T052,Monitoring,TRUE,4,3,2,performance tracking
+T052,Alerting,TRUE,3,3,2,performance alerts
+T052,Performance,TRUE,3,3,2,query performance
+T053,Java,TRUE,3,2,1,backup verification
+T053,Spring Boot,TRUE,3,2,1,framework
+T053,Backup,TRUE,3,2,1,backup procedures
+T053,Verification,TRUE,3,2,1,backup validation
+T054,Java,TRUE,4,3,2,api analytics
+T054,Spring Boot,TRUE,3,3,2,framework
+T054,Analytics,TRUE,4,3,2,data analysis
+T054,Metrics,TRUE,4,3,2,api metrics
+T054,Reporting,TRUE,3,3,2,analytics reports
+T054,Data Visualization,TRUE,3,3,2,analytics dashboards
+T055,Java,TRUE,5,4,4,service mesh
+T055,Istio,TRUE,5,4,3,mesh
+T055,Spring Boot,TRUE,4,4,3,framework
+T055,Kubernetes,TRUE,5,4,3,container orchestration
+T055,Networking,TRUE,4,3,2,network config
+T055,Service Discovery,TRUE,4,4,3,service routing
+T056,Java,TRUE,5,4,3,database partitioning
+T056,Spring Boot,TRUE,4,4,3,framework
+T056,Partitioning,TRUE,5,4,3,data partitioning
+T056,Performance,TRUE,4,4,3,partition performance
+T056,Data Distribution,TRUE,4,4,3,data allocation
+T056,Query Optimization,TRUE,4,4,3,partition queries
+T057,Java,TRUE,3,2,1,api documentation
+T057,Spring Boot,TRUE,3,2,1,framework
+T057,Documentation,TRUE,3,2,1,api docs
+T058,Java,TRUE,4,3,2,performance profiling
+T058,Spring Boot,TRUE,3,3,2,framework
+T058,Profiling,TRUE,4,3,2,performance analysis
+T058,Monitoring,TRUE,4,3,2,performance tracking
+T058,Optimization,TRUE,4,3,2,performance tuning
+T058,Tools,TRUE,3,3,2,profiling tools
+T059,Java,TRUE,4,3,2,connection pool
+T059,Spring Boot,TRUE,3,3,2,framework
+T059,Database,TRUE,4,3,2,connection management
+T059,Performance,TRUE,4,3,2,pool performance
+T059,Monitoring,TRUE,3,3,2,pool monitoring
+T059,Optimization,TRUE,3,3,2,pool tuning
+T060,Java,TRUE,4,3,2,response caching
+T060,Spring Boot,TRUE,3,3,2,framework
+T060,Caching,TRUE,4,3,2,cache strategies
+T060,Performance,TRUE,4,3,2,cache performance
+T060,HTTP Headers,TRUE,3,3,2,cache headers
+T060,CDN,TRUE,3,3,2,content delivery
+T061,Java,TRUE,4,3,2,security headers
+T061,Spring Boot,TRUE,3,3,2,framework
+T061,Security,TRUE,4,3,2,header security
+T061,HTTP Headers,TRUE,4,3,2,header configuration
+T061,OWASP,TRUE,3,3,2,security standards
+T061,Compliance,TRUE,3,3,2,security compliance
+T062,Java,TRUE,5,4,3,database encryption
+T062,Spring Boot,TRUE,4,4,3,framework
+T062,Encryption,TRUE,5,4,3,data encryption
+T062,Security,TRUE,5,4,3,data security
+T062,Key Management,TRUE,4,4,3,encryption keys
+T062,Compliance,TRUE,4,4,3,security compliance
+T063,Java,TRUE,4,3,2,api load testing
+T063,Spring Boot,TRUE,3,3,2,framework
+T063,Load Testing,TRUE,4,3,2,performance testing
+T063,Performance,TRUE,4,3,2,load performance
+T063,Metrics,TRUE,3,3,2,performance metrics
+T063,Analysis,TRUE,3,3,2,test analysis
+T064,Java,TRUE,3,2,1,log rotation
+T064,Spring Boot,TRUE,3,2,1,framework
+T064,Logging,TRUE,3,2,1,log management
+T065,Java,TRUE,4,3,2,api validation
+T065,Spring Boot,TRUE,3,3,2,framework
+T065,Validation,TRUE,4,3,2,input validation
+T066,Java,TRUE,4,3,2,backup encryption
+T066,Spring Boot,TRUE,3,3,2,framework
+T066,Encryption,TRUE,4,3,2,backup security
+T067,Java,TRUE,5,4,3,api performance
+T067,Spring Boot,TRUE,4,4,3,framework
+T067,Performance,TRUE,5,4,3,api optimization
+T068,Java,TRUE,4,3,2,service health
+T068,Spring Boot,TRUE,3,3,2,framework
+T068,Monitoring,TRUE,4,3,2,health checks
+T069,Java,TRUE,4,3,2,query optimization
+T069,Spring Boot,TRUE,3,3,2,framework
+T069,Database,TRUE,4,3,2,query performance
+T070,Java,TRUE,3,2,1,api docs generator
+T070,Spring Boot,TRUE,3,2,1,framework
+T070,Documentation,TRUE,3,2,1,doc generation
+T071,Java,TRUE,4,3,2,kafka monitoring
+T071,Spring Boot,TRUE,3,3,2,framework
+T071,Monitoring,TRUE,4,3,2,kafka tracking
+T072,Java,TRUE,4,3,2,db connection monitoring
+T072,Spring Boot,TRUE,3,3,2,framework
+T072,Monitoring,TRUE,4,3,2,connection tracking
+T073,Java,TRUE,4,3,2,api error handling
+T073,Spring Boot,TRUE,3,3,2,framework
+T073,Error Handling,TRUE,4,3,2,error management
+T074,Java,TRUE,4,3,2,service logging
+T074,Spring Boot,TRUE,3,3,2,framework
+T074,Logging,TRUE,4,3,2,log management
+T075,Java,TRUE,5,4,3,database tuning
+T075,Spring Boot,TRUE,4,4,3,framework
+T075,Database,TRUE,5,4,3,performance tuning
+T076,Java,TRUE,4,3,2,security testing
+T076,Spring Boot,TRUE,3,3,2,framework
+T076,Security,TRUE,4,3,2,security validation
+T077,Java,TRUE,4,3,2,service configuration
+T077,Spring Boot,TRUE,3,3,2,framework
+T077,Configuration,TRUE,4,3,2,config management
+T078,Java,TRUE,4,3,2,migration scripts
+T078,Spring Boot,TRUE,3,3,2,framework
+T078,Migration,TRUE,4,3,2,data migration
+T079,Java,TRUE,2,1,0,simple crud
+T079,Spring Boot,TRUE,2,1,0,framework
+T079,Basic SQL,TRUE,2,1,0,database operations
+T079,REST API,TRUE,2,1,0,api basics
+T079,Data Validation,TRUE,1,1,0,input validation
+T079,Error Handling,TRUE,1,1,0,basic errors
+T080,Java,TRUE,2,1,0,data formatting
+T080,Spring Boot,TRUE,2,1,0,framework
+T080,Data Processing,TRUE,2,1,0,data transformation
+T080,File Formats,TRUE,1,1,0,format handling
+T080,Validation,TRUE,1,1,0,data validation
+T080,Testing,TRUE,1,1,0,unit tests
+T081,Java,TRUE,2,1,0,basic authentication
+T081,Spring Boot,TRUE,2,1,0,framework
+T081,Security,TRUE,2,1,0,auth basics
+T081,Password Hashing,TRUE,1,1,0,security basics
+T081,Session Management,TRUE,1,1,0,user sessions
+T081,Validation,TRUE,1,1,0,input validation
+T082,Java,TRUE,2,1,0,file download
+T082,Spring Boot,TRUE,2,1,0,framework
+T082,File Handling,TRUE,2,1,0,file operations
+T082,HTTP Headers,TRUE,1,1,0,download headers
+T082,Security,TRUE,1,1,0,file security
+T082,Performance,TRUE,1,1,0,download speed
+T083,Java,TRUE,1,1,0,health check
+T083,Spring Boot,TRUE,1,1,0,framework
+T083,Monitoring,TRUE,1,1,0,health monitoring
+T083,Actuator,TRUE,1,1,0,spring health
+T083,Basic Testing,TRUE,1,1,0,health tests
+T084,Java,TRUE,2,1,0,configuration update
+T084,Spring Boot,TRUE,2,1,0,framework
+T084,Configuration,TRUE,2,1,0,config management
+T084,Validation,TRUE,1,1,0,config validation
+T084,Testing,TRUE,1,1,0,config tests
+T085,Java,TRUE,2,1,0,data validation
+T085,Spring Boot,TRUE,2,1,0,framework
+T085,Validation,TRUE,2,1,0,input validation
+T085,Data Quality,TRUE,1,1,0,data integrity
+T085,Error Messages,TRUE,1,1,0,validation errors
+T085,Testing,TRUE,1,1,0,validation tests
+T086,Java,TRUE,1,1,0,log cleanup
+T086,Spring Boot,TRUE,1,1,0,framework
+T086,Logging,TRUE,1,1,0,log management
+T086,File Operations,TRUE,1,1,0,file handling
+T086,Automation,TRUE,1,1,0,cleanup scripts
+T087,Java,TRUE,2,1,0,api mock data
+T087,Spring Boot,TRUE,2,1,0,framework
+T087,Mocking,TRUE,2,1,0,test data
+T087,Testing,TRUE,2,1,0,api testing
+T087,Data Generation,TRUE,1,1,0,mock data
+T087,JSON,TRUE,1,1,0,data format
+T088,Java,TRUE,2,1,0,error handling
+T088,Spring Boot,TRUE,2,1,0,framework
+T088,Exception Handling,TRUE,2,1,0,error management
+T088,Logging,TRUE,1,1,0,error logging
+T088,User Feedback,TRUE,1,1,0,error messages
+T088,Testing,TRUE,1,1,0,error tests
+T089,Java,TRUE,2,1,0,data export
+T089,Spring Boot,TRUE,2,1,0,framework
+T089,Data Processing,TRUE,2,1,0,export logic
+T089,File Formats,TRUE,1,1,0,csv excel
+T089,Performance,TRUE,1,1,0,export speed
+T089,Testing,TRUE,1,1,0,export tests
+T090,Java,TRUE,2,1,0,user preferences
+T090,Spring Boot,TRUE,2,1,0,framework
+T090,Data Management,TRUE,2,1,0,preference storage
+T090,Validation,TRUE,1,1,0,input validation
+T090,UI Integration,TRUE,1,1,0,frontend integration
+T090,Testing,TRUE,1,1,0,preference tests
+T091,Java,TRUE,2,1,0,notification templates
+T091,Spring Boot,TRUE,2,1,0,framework
+T091,Templating,TRUE,2,1,0,template engine
+T091,Email,TRUE,1,1,0,email templates
+T091,Personalization,TRUE,1,1,0,template variables
+T091,Testing,TRUE,1,1,0,template tests
+T092,Java,TRUE,2,1,0,api rate limit
+T092,Spring Boot,TRUE,2,1,0,framework
+T092,Ratelimiting,TRUE,2,1,0,rate control
+T092,Performance,TRUE,1,1,0,api performance
+T092,Monitoring,TRUE,1,1,0,rate monitoring
+T092,Testing,TRUE,1,1,0,rate tests
+T093,Java,TRUE,2,1,0,database cleanup
+T093,Spring Boot,TRUE,2,1,0,framework
+T093,Database,TRUE,2,1,0,cleanup operations
+T093,Data Management,TRUE,1,1,0,data lifecycle
+T093,Automation,TRUE,1,1,0,scheduled cleanup
+T093,Testing,TRUE,1,1,0,cleanup tests
+T094,Java,TRUE,1,1,0,file validation
+T094,Spring Boot,TRUE,1,1,0,framework
+T094,File Handling,TRUE,1,1,0,file operations
+T094,Security,TRUE,1,1,0,file security
+T094,Validation,TRUE,1,1,0,file checks
+T095,Java,TRUE,2,1,0,api documentation
+T095,Spring Boot,TRUE,2,1,0,framework
+T095,Documentation,TRUE,2,1,0,api docs
+T095,Swagger,TRUE,1,1,0,doc generation
+T095,API Design,TRUE,1,1,0,api structure
+T095,Testing,TRUE,1,1,0,doc tests
+T096,Java,TRUE,2,1,0,data import
+T096,Spring Boot,TRUE,2,1,0,framework
+T096,Data Processing,TRUE,2,1,0,import logic
+T096,File Formats,TRUE,1,1,0,import formats
+T096,Validation,TRUE,1,1,0,data validation
+T096,Error Handling,TRUE,1,1,0,import errors
+T097,Java,TRUE,2,1,0,user session
+T097,Spring Boot,TRUE,2,1,0,framework
+T097,Session Management,TRUE,2,1,0,user sessions
+T097,Security,TRUE,1,1,0,session security
+T097,Performance,TRUE,1,1,0,session performance
+T097,Testing,TRUE,1,1,0,session tests
+T098,Java,TRUE,2,1,0,api response format
+T098,Spring Boot,TRUE,2,1,0,framework
+T098,API Design,TRUE,2,1,0,response structure
+T098,JSON,TRUE,1,1,0,data format
+T098,Standardization,TRUE,1,1,0,response standards
+T098,Testing,TRUE,1,1,0,format tests
+T099,Java,TRUE,1,1,0,logging basic
+T099,Spring Boot,TRUE,1,1,0,framework
+T099,Logging,TRUE,1,1,0,log setup
+T099,Configuration,TRUE,1,1,0,log config
+T099,Monitoring,TRUE,1,1,0,log monitoring
+T100,Java,TRUE,2,1,0,configuration validation
+T100,Spring Boot,TRUE,2,1,0,framework
+T100,Configuration,TRUE,2,1,0,config management
+T100,Validation,TRUE,1,1,0,config validation
+T100,Error Handling,TRUE,1,1,0,config errors
+T100,Testing,TRUE,1,1,0,config tests
+T101,Java,TRUE,2,1,0,data backup
+T101,Spring Boot,TRUE,2,1,0,framework
+T101,Backup,TRUE,2,1,0,backup procedures
+T101,File Operations,TRUE,1,1,0,file handling
+T101,Automation,TRUE,1,1,0,backup scripts
+T101,Testing,TRUE,1,1,0,backup tests
+T102,Java,TRUE,2,1,0,api testing
+T102,Spring Boot,TRUE,2,1,0,framework
+T102,Testing,TRUE,2,1,0,api tests
+T102,Automation,TRUE,1,1,0,test automation
+T102,Quality Assurance,TRUE,1,1,0,quality checks
+T102,Reporting,TRUE,1,1,0,test reports
+T103,Java,TRUE,2,1,0,user roles
+T103,Spring Boot,TRUE,2,1,0,framework
+T103,RBAC,TRUE,2,1,0,role management
+T103,Security,TRUE,1,1,0,access control
+T103,Validation,TRUE,1,1,0,role validation
+T103,Testing,TRUE,1,1,0,role tests
+T104,Java,TRUE,2,1,0,data filtering
+T104,Spring Boot,TRUE,2,1,0,framework
+T104,Data Processing,TRUE,2,1,0,filter logic
+T104,Performance,TRUE,1,1,0,filter performance
+T104,Validation,TRUE,1,1,0,filter validation
+T104,Testing,TRUE,1,1,0,filter tests
+T105,Java,TRUE,2,1,0,api pagination
+T105,Spring Boot,TRUE,2,1,0,framework
+T105,Pagination,TRUE,2,1,0,paging logic
+T105,Performance,TRUE,1,1,0,paging performance
+T105,Database,TRUE,1,1,0,query optimization
+T105,Testing,TRUE,1,1,0,pagination tests
+T106,Java,TRUE,2,1,0,database backup
+T106,Spring Boot,TRUE,2,1,0,framework
+T106,Database,TRUE,2,1,0,backup operations
+T106,Automation,TRUE,1,1,0,backup scripts
+T106,Recovery,TRUE,1,1,0,backup recovery
+T106,Testing,TRUE,1,1,0,backup tests
+T107,Java,TRUE,2,1,0,error logging
+T107,Spring Boot,TRUE,2,1,0,framework
+T107,Logging,TRUE,2,1,0,error tracking
+T107,Monitoring,TRUE,1,1,0,error monitoring
+T107,Alerting,TRUE,1,1,0,error alerts
+T107,Testing,TRUE,1,1,0,logging tests
+T108,Java,TRUE,2,1,0,api validation
+T108,Spring Boot,TRUE,2,1,0,framework
+T108,Validation,TRUE,2,1,0,input validation
+T108,API Design,TRUE,1,1,0,api structure
+T108,Error Handling,TRUE,1,1,0,validation errors
+T108,Testing,TRUE,1,1,0,validation tests
+T109,Java,TRUE,2,1,0,data transformation
+T109,Spring Boot,TRUE,2,1,0,framework
+T109,Data Processing,TRUE,2,1,0,transformation logic
+T109,Performance,TRUE,1,1,0,transformation speed
+T109,Validation,TRUE,1,1,0,data validation
+T109,Testing,TRUE,1,1,0,transformation tests
+T110,Java,TRUE,2,1,0,user profile
+T110,Spring Boot,TRUE,2,1,0,framework
+T110,Data Management,TRUE,2,1,0,profile storage
+T110,Validation,TRUE,1,1,0,profile validation
+T110,Security,TRUE,1,1,0,profile security
+T110,Testing,TRUE,1,1,0,profile tests
+T111,Java,TRUE,2,1,0,api security
+T111,Spring Boot,TRUE,2,1,0,framework
+T111,Security,TRUE,2,1,0,api protection
+T111,Authentication,TRUE,1,1,0,basic auth
+T111,Validation,TRUE,1,1,0,input validation
+T111,Testing,TRUE,1,1,0,security tests
+T112,Java,TRUE,2,1,0,database query
+T112,Spring Boot,TRUE,2,1,0,framework
+T112,Database,TRUE,2,1,0,query operations
+T112,SQL,TRUE,1,1,0,query language
+T112,Performance,TRUE,1,1,0,query performance
+T112,Testing,TRUE,1,1,0,query tests
+T113,Java,TRUE,2,1,0,file storage
+T113,Spring Boot,TRUE,2,1,0,framework
+T113,File Handling,TRUE,2,1,0,file operations
+T113,Security,TRUE,1,1,0,file security
+T113,Performance,TRUE,1,1,0,storage performance
+T113,Testing,TRUE,1,1,0,storage tests
+T114,Java,TRUE,2,1,0,api monitoring
+T114,Spring Boot,TRUE,2,1,0,framework
+T114,Monitoring,TRUE,2,1,0,api tracking
+T114,Metrics,TRUE,1,1,0,performance metrics
+T114,Alerting,TRUE,1,1,0,monitoring alerts
+T114,Testing,TRUE,1,1,0,monitoring tests
+T115,Java,TRUE,2,1,0,data validation
+T115,Spring Boot,TRUE,2,1,0,framework
+T115,Validation,TRUE,2,1,0,input validation
+T115,Data Quality,TRUE,1,1,0,data integrity
+T115,Error Handling,TRUE,1,1,0,validation errors
+T115,Testing,TRUE,1,1,0,validation tests
+T116,Java,TRUE,2,1,0,user authentication
+T116,Spring Boot,TRUE,2,1,0,framework
+T116,Authentication,TRUE,2,1,0,auth mechanisms
+T116,Security,TRUE,1,1,0,auth security
+T116,Session Management,TRUE,1,1,0,user sessions
+T116,Testing,TRUE,1,1,0,auth tests
+T117,Java,TRUE,2,1,0,api documentation
+T117,Spring Boot,TRUE,2,1,0,framework
+T117,Documentation,TRUE,2,1,0,api docs
+T117,API Design,TRUE,1,1,0,api structure
+T117,User Experience,TRUE,1,1,0,doc usability
+T117,Testing,TRUE,1,1,0,doc tests
+T118,Java,TRUE,2,1,0,database maintenance
+T118,Spring Boot,TRUE,2,1,0,framework
+T118,Database,TRUE,2,1,0,maintenance tasks
+T118,Automation,TRUE,1,1,0,maintenance scripts
+T118,Monitoring,TRUE,1,1,0,maintenance tracking
+T118,Testing,TRUE,1,1,0,maintenance tests
+T119,Java,TRUE,2,1,0,error handling
+T119,Spring Boot,TRUE,2,1,0,framework
+T119,Exception Handling,TRUE,2,1,0,error management
+T119,User Experience,TRUE,1,1,0,error messages
+T119,Logging,TRUE,1,1,0,error tracking
+T119,Testing,TRUE,1,1,0,error tests
+T120,Java,TRUE,2,1,0,api response
+T120,Spring Boot,TRUE,2,1,0,framework
+T120,API Design,TRUE,2,1,0,response structure
+T120,Standardization,TRUE,1,1,0,response standards
+T120,Performance,TRUE,1,1,0,response speed
+T120,Testing,TRUE,1,1,0,response tests
+TF001,ReactJS,TRUE,5,5,7,Critical for complex component logic
+TF001,Redux,TRUE,5,5,7,Core skill for state architecture
+TF001,TypeScript,TRUE,4,6,6,Required for type safety
+TF001,Performance Optimization,TRUE,4,6,6,Ensuring high performance
+TF001,Testing (Jest/Mocha),TRUE,4,6,6,Writing unit/integration tests
+TF002,Vue.js,TRUE,5,7,7,Core framework for implementation
+TF002,VueX,TRUE,5,7,7,State management for complex features
+TF002,HTML/CSS,TRUE,5,7,7,Advanced layout techniques
+TF002,JavaScript,TRUE,5,7,7,High-level language expertise
+TF002,CI/CD (Frontend),TRUE,4,6,6,Automation pipeline setup
+TF003,ReactJS,TRUE,4,5,6,Building a high-quality component
+TF003,GraphQL,TRUE,4,6,6,Integration with advanced APIs
+TF003,TypeScript,TRUE,4,6,6,Type checking and maintainability
+TF003,SASS/LESS,TRUE,3,4,5,Styling component isolation
+TF003,Git/GitHub,TRUE,4,5,5,Advanced version control
+TF004,Angular,TRUE,4,5,5,Core framework knowledge
+TF004,RxJS,TRUE,4,5,5,Required for reactive state handling
+TF004,TypeScript,TRUE,4,5,5,Language standard for Angular
+TF004,SASS/LESS,TRUE,4,5,5,Advanced styling architecture
+TF004,Testing (Unit/E2E),TRUE,4,5,5,Writing E2E tests
+TF005,ReactJS,TRUE,4,5,5,Component development base
+TF005,Next.js,TRUE,4,5,5,Platform knowledge for production
+TF005,Responsive Design,TRUE,4,5,5,Critical for UI quality
+TF005,Context API,TRUE,4,5,5,Local state sharing
+TF005,GraphQL,TRUE,3,4,4,Basic API query setup
+TF006,Vue.js,TRUE,4,5,5,Core framework knowledge
+TF006,Pinia,TRUE,4,5,5,Modern state management integration
+TF006,Figma/Sketch,TRUE,4,5,5,Ability to read design specifications
+TF006,Testing (Unit/E2E),TRUE,4,5,5,Ensuring feature quality
+TF006,Webpack/Vite,TRUE,3,4,4,Basic build configuration
+TF007,ReactJS,TRUE,5,7,7,High-level framework knowledge
+TF007,Redux,TRUE,5,7,7,Optimizing complex state
+TF007,TypeScript,TRUE,5,7,7,Leading type definition standardization
+TF007,Performance Optimization,TRUE,5,7,7,Setting performance budget
+TF007,Testing (Jest/Mocha),TRUE,5,7,7,Reviewing testing strategy
+TF008,Vue.js,TRUE,4,6,6,Defining component architecture
+TF008,VueX,TRUE,5,7,7,State model design
+TF008,HTML/CSS,TRUE,5,7,7,High-level styling architecture
+TF008,JavaScript,TRUE,5,7,7,Optimizing core logic
+TF008,Responsive Design,TRUE,4,5,5,Fixing complex mobile layout
+TF009,Angular,TRUE,4,6,6,Implementing complex UI
+TF009,RxJS,TRUE,4,6,6,Managing data streams
+TF009,TypeScript,TRUE,4,6,6,Writing custom types
+TF009,SASS/LESS,TRUE,4,6,6,Advanced mixin creation
+TF009,Git/GitHub,TRUE,4,5,5,Managing large feature branch
+TF010,ReactJS,TRUE,4,5,5,Feature component
+TF010,Context API,TRUE,4,5,5,Authentication context update
+TF010,Next.js,TRUE,4,5,5,Dynamic routing
+TF010,Responsive Design,TRUE,4,5,5,Accessibility fixes
+TF010,GraphQL,TRUE,4,5,5,Setting up subscriptions
+TF011,Vue.js,TRUE,4,5,5,Feature implementation
+TF011,Pinia,TRUE,4,5,5,Module state definition
+TF011,Figma/Sketch,TRUE,4,5,5,Reviewing component design
+TF011,Testing (Unit/E2E),TRUE,4,5,5,Setting up test coverage
+TF011,Webpack/Vite,TRUE,4,5,5,Optimizing module loading
+TF012,ReactJS,TRUE,4,5,5,Implementing multi-step form
+TF012,Redux,TRUE,4,5,5,Form state handling
+TF012,TypeScript,TRUE,4,5,5,Form validation typing
+TF012,Performance Optimization,TRUE,3,4,4,Optimizing form rendering
+TF012,Testing (Jest/Mocha),TRUE,3,4,4,Writing form validation tests
+TF013,Vue.js,TRUE,4,5,5,Developing data visualization
+TF013,VueX,TRUE,4,5,5,Data fetching state
+TF013,HTML/CSS,TRUE,4,5,5,Custom chart styling
+TF013,JavaScript,TRUE,4,5,5,Chart rendering logic
+TF013,CI/CD (Frontend),TRUE,3,4,4,Monitoring deployment health
+TF014,Angular,TRUE,4,5,5,Implementing complex service
+TF014,RxJS,TRUE,4,5,5,Managing multiple streams
+TF014,TypeScript,TRUE,4,5,5,Service interface definition
+TF014,SASS/LESS,TRUE,3,4,4,Theming implementation
+TF014,Git/GitHub,TRUE,4,5,5,Code review best practices
+TF015,ReactJS,TRUE,4,5,5,Integrating payment UI
+TF015,Context API,TRUE,4,5,5,Payment state handling
+TF015,Next.js,TRUE,4,5,5,Server-side routing
+TF015,Responsive Design,TRUE,4,5,5,Payment form responsiveness
+TF015,GraphQL,TRUE,4,5,5,Payment transaction mutation
+TF016,Vue.js,TRUE,4,5,5,Implementing push notifications
+TF016,Pinia,TRUE,4,5,5,Notification state management
+TF016,Figma/Sketch,TRUE,3,4,4,Designing notification alerts
+TF016,Testing (Unit/E2E),TRUE,4,5,5,Testing notification flow
+TF016,Webpack/Vite,TRUE,4,5,5,Asset caching configuration
+TF017,ReactJS,TRUE,4,5,5,Refactoring legacy codebase
+TF017,Redux,TRUE,4,5,5,Modernizing state reducers
+TF017,TypeScript,TRUE,4,5,5,Converting JS files to TS
+TF017,Performance Optimization,TRUE,4,5,5,Implementing code splitting
+TF017,Testing (Jest/Mocha),TRUE,4,5,5,Updating snapshots
+TF018,Vue.js,TRUE,4,5,5,Implementing image optimization
+TF018,VueX,TRUE,4,5,5,Image loading state
+TF018,HTML/CSS,TRUE,4,5,5,Lazy loading techniques
+TF018,JavaScript,TRUE,4,5,5,Intersection Observer API
+TF018,CI/CD (Frontend),TRUE,4,5,5,Image build process check
+TF019,Angular,TRUE,4,5,5,Developing component library
+TF019,RxJS,TRUE,4,5,5,Managing component state streams
+TF019,TypeScript,TRUE,4,5,5,Defining component types
+TF019,SASS/LESS,TRUE,4,5,5,Theming component library
+TF019,Git/GitHub,TRUE,4,5,5,Setting up component releases
+TF020,ReactJS,TRUE,4,5,5,Creating custom hook library
+TF020,Context API,TRUE,4,5,5,Hook state management
+TF020,Next.js,TRUE,4,5,5,Testing hooks in environment
+TF020,Responsive Design,TRUE,4,5,5,Hook for viewport size
+TF020,GraphQL,TRUE,4,5,5,Data fetching hooks
+TF021,Vue.js,TRUE,4,5,5,Implementing drag-and-drop
+TF021,Pinia,TRUE,4,5,5,D&D state updates
+TF021,Figma/Sketch,TRUE,4,5,5,D&D design review
+TF021,Testing (Unit/E2E),TRUE,4,5,5,Testing D&D interactions
+TF021,Webpack/Vite,TRUE,4,5,5,Troubleshooting build issues
+TF022,ReactJS,TRUE,4,5,5,Setting up PWA
+TF022,Redux,TRUE,4,5,5,Offline state caching
+TF022,TypeScript,TRUE,4,5,5,Service worker typing
+TF022,Performance Optimization,TRUE,4,5,5,Implementing service worker
+TF022,Testing (Jest/Mocha),TRUE,4,5,5,Testing offline state
+TF023,Vue.js,TRUE,4,5,5,Developing chat UI
+TF023,VueX,TRUE,4,5,5,Chat message state
+TF023,HTML/CSS,TRUE,4,5,5,Chat bubble styling
+TF023,JavaScript,TRUE,4,5,5,WebSocket integration
+TF023,CI/CD (Frontend),TRUE,4,5,5,Monitoring chat feature deployment
+TF024,Angular,TRUE,4,5,5,Implementing custom animation
+TF024,RxJS,TRUE,4,5,5,Animation timing stream
+TF024,TypeScript,TRUE,4,5,5,Animation logic typing
+TF024,SASS/LESS,TRUE,4,5,5,Keyframe definition
+TF024,Git/GitHub,TRUE,4,5,5,Reviewing animation code
+TF025,ReactJS,TRUE,4,5,5,Building video player UI
+TF025,Context API,TRUE,4,5,5,Player state management
+TF025,Next.js,TRUE,4,5,5,Streaming optimization
+TF025,Responsive Design,TRUE,4,5,5,Player responsiveness
+TF025,GraphQL,TRUE,4,5,5,Fetching video metadata
+TF026,Vue.js,TRUE,4,5,5,Implementing search bar
+TF026,Pinia,TRUE,4,5,5,Search state handling
+TF026,Figma/Sketch,TRUE,3,4,4,Search bar design review
+TF026,Testing (Unit/E2E),TRUE,4,5,5,Testing search functionality
+TF026,Webpack/Vite,TRUE,4,5,5,Optimizing search assets
+TF027,ReactJS,TRUE,4,5,5,Developing notification center
+TF027,Redux,TRUE,4,5,5,Notification status management
+TF027,TypeScript,TRUE,4,5,5,Notification data typing
+TF027,Performance Optimization,TRUE,4,5,5,Optimizing notification rendering
+TF027,Testing (Jest/Mocha),TRUE,4,5,5,Testing notification logic
+TF028,Vue.js,TRUE,4,5,5,Implementing error logging
+TF028,VueX,TRUE,4,5,5,Error state tracking
+TF028,HTML/CSS,TRUE,4,5,5,Error message styling
+TF028,JavaScript,TRUE,4,5,5,Sentry/LogRocket integration
+TF028,CI/CD (Frontend),TRUE,4,5,5,Error monitoring setup
+TF029,Angular,TRUE,4,5,5,Developing custom hooks/pipe
+TF029,RxJS,TRUE,4,5,5,Custom pipe logic
+TF029,TypeScript,TRUE,4,5,5,Pipe typing
+TF029,SASS/LESS,TRUE,3,4,4,Pipe styling
+TF029,Git/GitHub,TRUE,4,5,5,Reviewing pipe code
+TF030,ReactJS,TRUE,4,5,5,Building custom tooltip
+TF030,Context API,TRUE,4,5,5,Tooltip state
+TF030,Next.js,TRUE,4,5,5,Tooltip route management
+TF030,Responsive Design,TRUE,4,5,5,Tooltip placement
+TF030,GraphQL,TRUE,4,5,5,Tooltip data fetching
+TF031,Vue.js,TRUE,4,5,5,Implementing infinite scroll
+TF031,Pinia,TRUE,4,5,5,Pagination state
+TF031,Figma/Sketch,TRUE,4,5,5,Scroll UI design
+TF031,Testing (Unit/E2E),TRUE,4,5,5,Testing scroll trigger
+TF031,Webpack/Vite,TRUE,4,5,5,Lazy loading optimization
+TF032,ReactJS,TRUE,4,5,5,Implementing file upload
+TF032,Redux,TRUE,4,5,5,Upload progress state
+TF032,TypeScript,TRUE,4,5,5,File type validation
+TF032,Performance Optimization,TRUE,4,5,5,Optimizing upload experience
+TF032,Testing (Jest/Mocha),TRUE,4,5,5,Testing upload logic
+TF033,Vue.js,TRUE,4,5,5,Building data grid component
+TF033,VueX,TRUE,4,5,5,Grid data state
+TF033,HTML/CSS,TRUE,4,5,5,Grid layout styling
+TF033,JavaScript,TRUE,4,5,5,Grid filtering/sorting logic
+TF033,CI/CD (Frontend),TRUE,4,5,5,Deploying grid component
+TF034,Angular,TRUE,4,5,5,Implementing custom theme
+TF034,RxJS,TRUE,4,5,5,Theme change stream
+TF034,TypeScript,TRUE,4,5,5,Theme variable typing
+TF034,SASS/LESS,TRUE,4,5,5,Dynamic theme styling
+TF034,Git/GitHub,TRUE,4,5,5,Reviewing theme code
+TF035,ReactJS,TRUE,4,5,5,Implementing caching mechanism
+TF035,Context API,TRUE,4,5,5,Cache state handling
+TF035,Next.js,TRUE,4,5,5,Static generation strategy
+TF035,Responsive Design,TRUE,4,5,5,Caching UI status
+TF035,GraphQL,TRUE,4,5,5,Caching API responses
+TF036,Vue.js,TRUE,4,5,5,Developing image cropper UI
+TF036,Pinia,TRUE,4,5,5,Cropping state
+TF036,Figma/Sketch,TRUE,4,5,5,Cropper UI design
+TF036,Testing (Unit/E2E),TRUE,4,5,5,Testing cropper interaction
+TF036,Webpack/Vite,TRUE,4,5,5,Optimizing cropper assets
+TF037,ReactJS,TRUE,4,5,5,Building custom slider
+TF037,Redux,TRUE,4,5,5,Slider value state
+TF037,TypeScript,TRUE,4,5,5,Slider component typing
+TF037,Performance Optimization,TRUE,4,5,5,Optimizing slider rendering
+TF037,Testing (Jest/Mocha),TRUE,4,5,5,Testing slider logic
+TF038,Vue.js,TRUE,4,5,5,Implementing user permission UI
+TF038,VueX,TRUE,4,5,5,Permission state management
+TF038,HTML/CSS,TRUE,4,5,5,Permission modal styling
+TF038,JavaScript,TRUE,4,5,5,Conditional rendering logic
+TF038,CI/CD (Frontend),TRUE,4,5,5,Deploying permission changes
+TF039,Angular,TRUE,4,5,5,Implementing custom form control
+TF039,RxJS,TRUE,4,5,5,Form value stream
+TF039,TypeScript,TRUE,4,5,5,Custom control typing
+TF039,SASS/LESS,TRUE,3,4,4,Custom control styling
+TF039,Git/GitHub,TRUE,4,5,5,Reviewing form control
+TF040,ReactJS,TRUE,4,5,5,Developing image carousel
+TF040,Context API,TRUE,4,5,5,Carousel state
+TF040,Next.js,TRUE,4,5,5,Carousel image routing
+TF040,Responsive Design,TRUE,4,5,5,Carousel responsiveness
+TF040,GraphQL,TRUE,4,5,5,Fetching carousel data
+TF041,Vue.js,TRUE,4,5,5,Implementing real-time data table
+TF041,Pinia,TRUE,4,5,5,Real-time data state
+TF041,Figma/Sketch,TRUE,3,4,4,Real-time UI design
+TF041,Testing (Unit/E2E),TRUE,4,5,5,Testing real-time updates
+TF041,Webpack/Vite,TRUE,4,5,5,WebSocket integration
+TF042,ReactJS,TRUE,4,5,5,Building custom video controls
+TF042,Redux,TRUE,4,5,5,Video player state
+TF042,TypeScript,TRUE,4,5,5,Control typing
+TF042,Performance Optimization,TRUE,4,5,5,Optimizing control rendering
+TF042,Testing (Jest/Mocha),TRUE,4,5,5,Testing control logic
+TF043,Vue.js,TRUE,4,5,5,Implementing multi-language support
+TF043,VueX,TRUE,4,5,5,Language state
+TF043,HTML/CSS,TRUE,4,5,5,Language selector styling
+TF043,JavaScript,TRUE,4,5,5,i18n library integration
+TF043,CI/CD (Frontend),TRUE,4,5,5,Deploying language changes
+TF044,Angular,TRUE,4,5,5,Developing custom calendar
+TF044,RxJS,TRUE,4,5,5,Date selection stream
+TF044,TypeScript,TRUE,4,5,5,Date object typing
+TF044,SASS/LESS,TRUE,4,5,5,Calendar styling
+TF044,Git/GitHub,TRUE,4,5,5,Reviewing calendar code
+TF045,ReactJS,TRUE,4,5,5,Building custom radio button group
+TF045,Context API,TRUE,4,5,5,Radio state handling
+TF045,Next.js,TRUE,4,5,5,Form routing
+TF045,Responsive Design,TRUE,4,5,5,Radio group responsiveness
+TF045,GraphQL,TRUE,4,5,5,Fetching radio options
+TF046,Vue.js,TRUE,4,5,5,Developing custom file preview
+TF046,Pinia,TRUE,4,5,5,Preview state
+TF046,Figma/Sketch,TRUE,3,4,4,Preview UI design
+TF046,Testing (Unit/E2E),TRUE,4,5,5,Testing preview rendering
+TF046,Webpack/Vite,TRUE,4,5,5,File API integration
+TF047,ReactJS,TRUE,4,5,5,Implementing drag-and-sort
+TF047,Redux,TRUE,4,5,5,List order state
+TF047,TypeScript,TRUE,4,5,5,List item typing
+TF047,Performance Optimization,TRUE,4,5,5,Optimizing drag rendering
+TF047,Testing (Jest/Mocha),TRUE,4,5,5,Testing sort logic
+TF048,Vue.js,TRUE,4,5,5,Building custom search modal
+TF048,VueX,TRUE,4,5,5,Search result state
+TF048,HTML/CSS,TRUE,4,5,5,Search modal styling
+TF048,JavaScript,TRUE,4,5,5,Search filtering logic
+TF048,CI/CD (Frontend),TRUE,4,5,5,Deploying search changes
+TF049,Angular,TRUE,4,5,5,Implementing analytics tracking
+TF049,RxJS,TRUE,4,5,5,Event tracking stream
+TF049,TypeScript,TRUE,4,5,5,Analytics event typing
+TF049,SASS/LESS,TRUE,3,4,4,Tracking UI styling
+TF049,Git/GitHub,TRUE,4,5,5,Reviewing tracking code
+TF050,ReactJS,TRUE,4,5,5,Developing custom range slider
+TF050,Context API,TRUE,4,5,5,Slider value state
+TF050,Next.js,TRUE,4,5,5,Slider route integration
+TF050,Responsive Design,TRUE,4,5,5,Slider responsiveness
+TF050,GraphQL,TRUE,4,5,5,Fetching range limits
+TF051,ReactJS,TRUE,3,4,4,Fixing small bugs in functional components
+TF051,JavaScript,TRUE,3,4,4,Debugging component lifecycle
+TF051,HTML/CSS,TRUE,3,4,4,Styling input fields
+TF051,Git/GitHub,TRUE,3,4,4,Committing and pushing changes
+TF051,Testing (Unit/E2E),FALSE,2,3,3,Writing basic unit tests
+TF052,Vue.js,TRUE,3,3,3,Debugging data binding issues
+TF052,JavaScript,TRUE,3,3,3,Basic API call logic
+TF052,Bootstrap/Tailwind,TRUE,3,3,3,Applying new utility classes
+TF052,HTML/CSS,TRUE,2,3,2,Fixing responsive container
+TF052,Git/GitHub,TRUE,2,3,2,Creating small feature branch
+TF053,ReactJS,TRUE,3,4,4,Building simple alert component
+TF053,JavaScript,TRUE,3,4,4,State management for alert visibility
+TF053,HTML/CSS,TRUE,3,4,4,Basic modal styling
+TF053,Git/GitHub,TRUE,3,4,4,Reviewing documentation
+TF053,Testing (Unit/E2E),FALSE,2,3,3,Testing component rendering
+TF054,Vue.js,TRUE,3,3,3,Implementing simple toggle switch
+TF054,JavaScript,TRUE,3,3,3,Toggle state logic
+TF054,Bootstrap/Tailwind,TRUE,3,3,3,Styling toggle component
+TF054,HTML/CSS,TRUE,2,3,2,Fixing z-index issue
+TF054,Git/GitHub,TRUE,2,3,2,Handling pull request feedback
+TF055,ReactJS,TRUE,3,4,4,Developing simple 'About Us' page
+TF055,JavaScript,TRUE,3,4,4,Integrating static data
+TF055,HTML/CSS,TRUE,3,4,4,Layout and styling
+TF055,Git/GitHub,TRUE,3,4,4,Updating project README
+TF055,Testing (Unit/E2E),FALSE,2,3,3,Manual QA testing
+TF056,Vue.js,TRUE,3,3,3,Fixing broken link in navigation
+TF056,JavaScript,TRUE,3,3,3,Debugging click handler
+TF056,Bootstrap/Tailwind,TRUE,3,3,3,Minor alignment tweaks
+TF056,HTML/CSS,TRUE,2,3,2,Fixing padding/margin
+TF056,Git/GitHub,TRUE,2,3,2,Cleaning up unused files
+TF057,ReactJS,TRUE,3,4,4,Creating basic card component
+TF057,JavaScript,TRUE,3,4,4,Passing props correctly
+TF057,HTML/CSS,TRUE,3,4,4,Card shadow styling
+TF057,Git/GitHub,TRUE,3,4,4,Standardizing commit messages
+TF057,Testing (Unit/E2E),FALSE,2,3,3,Testing card props
+TF058,Vue.js,TRUE,3,3,3,Implementing form input validation (client-side)
+TF058,JavaScript,TRUE,3,3,3,Validation logic (regex/simple checks)
+TF058,Bootstrap/Tailwind,TRUE,3,3,3,Styling error messages
+TF058,HTML/CSS,TRUE,2,3,2,Ensuring correct input types
+TF058,Git/GitHub,TRUE,2,3,2,Submitting bug fix PR
+TF059,ReactJS,TRUE,3,4,4,Adding tooltip to icon
+TF059,JavaScript,TRUE,3,4,4,Tooltip show/hide logic
+TF059,HTML/CSS,TRUE,3,4,4,Tooltip positioning (CSS)
+TF059,Git/GitHub,TRUE,3,4,4,Reviewing feature branch
+TF059,Testing (Unit/E2E),FALSE,2,3,3,Testing hover state
+TF060,Vue.js,TRUE,3,3,3,Creating simple pagination UI
+TF060,JavaScript,TRUE,3,3,3,Pagination array logic
+TF060,Bootstrap/Tailwind,TRUE,3,3,3,Styling pagination component
+TF060,HTML/CSS,TRUE,2,3,2,Accessibility attributes (aria)
+TF060,Git/GitHub,TRUE,2,3,2,Updating documentation
+TF061,ReactJS,TRUE,3,4,4,Refactoring small class component to functional
+TF061,JavaScript,TRUE,3,4,4,Converting state/lifecycle to hooks
+TF061,HTML/CSS,TRUE,3,4,4,Cleaning up inline styles
+TF061,Git/GitHub,TRUE,3,4,4,Merging feature branch
+TF061,Testing (Unit/E2E),FALSE,2,3,3,Ensuring functionality parity
+TF062,Vue.js,TRUE,3,3,3,Implementing basic filtering on local data
+TF062,JavaScript,TRUE,3,3,3,Array filtering logic
+TF062,Bootstrap/Tailwind,TRUE,3,3,3,Styling filter controls
+TF062,HTML/CSS,TRUE,2,3,2,Displaying filtered results
+TF062,Git/GitHub,TRUE,2,3,2,Reviewing logic with lead
+TF063,ReactJS,TRUE,3,4,4,Creating custom checkbox component
+TF063,JavaScript,TRUE,3,4,4,Handling checkbox state
+TF063,HTML/CSS,TRUE,3,4,4,Custom checkbox styling
+TF063,Git/GitHub,TRUE,3,4,4,Creating hotfix branch
+TF063,Testing (Unit/E2E),FALSE,2,3,3,Testing form integration
+TF064,Vue.js,TRUE,3,3,3,"Integrating simple third-party widget (e.g., analytics)"
+TF064,JavaScript,TRUE,3,3,3,Embedding script tag
+TF064,Bootstrap/Tailwind,TRUE,3,3,3,Adjusting widget container
+TF064,HTML/CSS,TRUE,2,3,2,Ensuring widget responsiveness
+TF064,Git/GitHub,TRUE,2,3,2,Updating dependency version
+TF065,ReactJS,TRUE,3,4,4,Adding basic error boundary to section
+TF065,JavaScript,TRUE,3,4,4,Fallback UI logic
+TF065,HTML/CSS,TRUE,3,4,4,Styling error message
+TF065,Git/GitHub,TRUE,3,4,4,Documenting error location
+TF065,Testing (Unit/E2E),FALSE,2,3,3,Testing error state
+TF066,Vue.js,TRUE,3,3,3,Developing a simple loading spinner component
+TF066,JavaScript,TRUE,3,3,3,Conditional rendering logic
+TF066,Bootstrap/Tailwind,TRUE,3,3,3,Spinner styling
+TF066,HTML/CSS,TRUE,2,3,2,Animating spinner
+TF066,Git/GitHub,TRUE,2,3,2,Final check before merge
+TF067,ReactJS,TRUE,2,2,2,Creating list component from array data
+TF067,JavaScript,TRUE,2,2,2,Mapping data to components
+TF067,HTML/CSS,TRUE,2,2,2,List item styling
+TF067,Git/GitHub,TRUE,2,2,2,Basic commit
+TF067,Testing (Unit/E2E),FALSE,1,1,1,Visual inspection
+TF068,Vue.js,TRUE,2,2,2,Fixing typo in component text
+TF068,JavaScript,TRUE,2,2,2,Updating placeholder text
+TF068,Bootstrap/Tailwind,TRUE,2,2,2,Applying standard button style
+TF068,HTML/CSS,TRUE,1,1,1,Minor color change
+TF068,Git/GitHub,TRUE,1,1,1,Submitting simple fix
+TF069,ReactJS,TRUE,2,2,2,Implementing 'Back to Top' button
+TF069,JavaScript,TRUE,2,2,2,Scroll event handling
+TF069,HTML/CSS,TRUE,2,2,2,Button fixed positioning
+TF069,Git/GitHub,TRUE,2,2,2,Creating small PR
+TF069,Testing (Unit/E2E),FALSE,1,1,1,Browser testing
+TF070,Vue.js,TRUE,2,2,2,Cleaning up unused CSS variables
+TF070,JavaScript,TRUE,2,2,2,Removing console.log statements
+TF070,Bootstrap/Tailwind,TRUE,2,2,2,Removing unused utility classes
+TF070,HTML/CSS,TRUE,1,1,1,Code cleanup
+TF070,Git/GitHub,TRUE,1,1,1,Basic cleanup commit
+TF071,ReactJS,TRUE,2,2,2,Developing basic footer component
+TF071,JavaScript,TRUE,2,2,2,Updating copyright year
+TF071,HTML/CSS,TRUE,2,2,2,Footer link styling
+TF071,Git/GitHub,TRUE,2,2,2,Version control basics
+TF071,Testing (Unit/E2E),FALSE,1,1,1,Visual check
+TF072,Vue.js,TRUE,2,2,2,Fixing small accessibility issue (alt text)
+TF072,JavaScript,TRUE,2,2,2,Debugging simple data fetch
+TF072,Bootstrap/Tailwind,TRUE,2,2,2,Adjusting button size
+TF072,HTML/CSS,TRUE,1,1,1,Fixing image path
+TF072,Git/GitHub,TRUE,1,1,1,Small bug fix
+TF073,ReactJS,TRUE,2,2,2,Creating a simple static page
+TF073,JavaScript,TRUE,2,2,2,No complex logic
+TF073,HTML/CSS,TRUE,2,2,2,Basic page layout
+TF073,Git/GitHub,TRUE,2,2,2,Feature branch start
+TF073,Testing (Unit/E2E),FALSE,1,1,1,Manual check
+TF074,Vue.js,TRUE,2,2,2,Implementing basic routing (4 routes)
+TF074,JavaScript,TRUE,2,2,2,Route configuration
+TF074,Bootstrap/Tailwind,TRUE,2,2,2,Styling route links
+TF074,HTML/CSS,TRUE,1,1,1,Basic link structure
+TF074,Git/GitHub,TRUE,1,1,1,Route implementation commit
+TF075,ReactJS,TRUE,2,2,2,Developing simple confirmation modal
+TF075,JavaScript,TRUE,2,2,2,Confirm/cancel logic
+TF075,HTML/CSS,TRUE,2,2,2,Modal overlay styling
+TF075,Git/GitHub,TRUE,2,2,2,Adding component file
+TF075,Testing (Unit/E2E),FALSE,1,1,1,Testing button handlers
+TF076,Vue.js,TRUE,2,2,2,Updating color palette (CSS variables)
+TF076,JavaScript,TRUE,2,2,2,No logic change
+TF076,Bootstrap/Tailwind,TRUE,2,2,2,Checking color usage
+TF076,HTML/CSS,TRUE,1,1,1,Global style changes
+TF076,Git/GitHub,TRUE,1,1,1,Style update commit
+TF077,ReactJS,TRUE,2,2,2,Fixing form validation message visibility
+TF077,JavaScript,TRUE,2,2,2,Debugging conditional rendering
+TF077,HTML/CSS,TRUE,2,2,2,Error message styling
+TF077,Git/GitHub,TRUE,2,2,2,Bug fix commit
+TF077,Testing (Unit/E2E),FALSE,1,1,1,Verifying fix
+TF078,Vue.js,TRUE,2,2,2,Implementing responsive header for tablet view
+TF078,JavaScript,TRUE,2,2,2,No logic needed
+TF078,Bootstrap/Tailwind,TRUE,2,2,2,Using media queries
+TF078,HTML/CSS,TRUE,1,1,1,Header structure
+TF078,Git/GitHub,TRUE,1,1,1,Responsive fix commit
+TF079,ReactJS,TRUE,2,2,2,Creating simple image gallery component
+TF079,JavaScript,TRUE,2,2,2,Mapping image array
+TF079,HTML/CSS,TRUE,2,2,2,Grid styling
+TF079,Git/GitHub,TRUE,2,2,2,Adding new component
+TF079,Testing (Unit/E2E),FALSE,1,1,1,Visual check
+TF080,Vue.js,TRUE,2,2,2,Updating external link targets to _blank
+TF080,JavaScript,TRUE,2,2,2,No logic needed
+TF080,Bootstrap/Tailwind,TRUE,2,2,2,No styling changes
+TF080,HTML/CSS,TRUE,1,1,1,Updating link attributes
+TF080,Git/GitHub,TRUE,1,1,1,Small config update
+TF081,ReactJS,TRUE,2,2,2,Developing basic 'Loading' state component
+TF081,JavaScript,TRUE,2,2,2,Conditional rendering
+TF081,HTML/CSS,TRUE,2,2,2,Spinner styling
+TF081,Git/GitHub,TRUE,2,2,2,New component PR
+TF081,Testing (Unit/E2E),FALSE,1,1,1,Testing state toggle
+TF082,Vue.js,TRUE,2,2,2,Cleaning up dead code in utility file
+TF082,JavaScript,TRUE,2,2,2,Identifying unused functions
+TF082,Bootstrap/Tailwind,TRUE,2,2,2,No styling changes
+TF082,HTML/CSS,TRUE,1,1,1,No layout changes
+TF082,Git/GitHub,TRUE,1,1,1,Code cleanup commit
+TF083,ReactJS,TRUE,2,2,2,Fixing component prop drilling (minor)
+TF083,JavaScript,TRUE,2,2,2,Restructuring component hierarchy
+TF083,HTML/CSS,TRUE,2,2,2,No styling changes
+TF083,Git/GitHub,TRUE,2,2,2,Refactoring commit
+TF083,Testing (Unit/E2E),FALSE,1,1,1,Verifying data flow
+TF084,Vue.js,TRUE,2,2,2,Implementing a simple switch/toggle
+TF084,JavaScript,TRUE,2,2,2,Boolean state management
+TF084,Bootstrap/Tailwind,TRUE,2,2,2,Switch styling
+TF084,HTML/CSS,TRUE,1,1,1,Switch structure
+TF084,Git/GitHub,TRUE,1,1,1,New component commit
+TF085,ReactJS,TRUE,2,2,2,Developing basic notification banner
+TF085,JavaScript,TRUE,2,2,2,Message display logic
+TF085,HTML/CSS,TRUE,2,2,2,Banner fixed positioning
+TF085,Git/GitHub,TRUE,2,2,2,Adding banner component
+TF085,Testing (Unit/E2E),FALSE,1,1,1,Testing timeout
+TF086,Vue.js,TRUE,2,2,2,Updating project favicon and meta tags
+TF086,JavaScript,TRUE,2,2,2,No logic change
+TF086,Bootstrap/Tailwind,TRUE,2,2,2,No styling changes
+TF086,HTML/CSS,TRUE,1,1,1,HTML file update
+TF086,Git/GitHub,TRUE,1,1,1,Config update commit
+TF087,ReactJS,TRUE,2,2,2,Creating a simple data display component
+TF087,JavaScript,TRUE,2,2,2,Displaying JSON data
+TF087,HTML/CSS,TRUE,2,2,2,Data list styling
+TF087,Git/GitHub,TRUE,2,2,2,Data component PR
+TF087,Testing (Unit/E2E),FALSE,1,1,1,Visual data check
+TF088,Vue.js,TRUE,2,2,2,Fixing CSS overflow issue on dashboard widget
+TF088,JavaScript,TRUE,2,2,2,No logic needed
+TF088,Bootstrap/Tailwind,TRUE,2,2,2,Debugging overflow properties
+TF088,HTML/CSS,TRUE,1,1,1,CSS fix
+TF088,Git/GitHub,TRUE,1,1,1,Small bug fix
+TF089,ReactJS,TRUE,2,2,2,Implementing basic skeleton loader
+TF089,JavaScript,TRUE,2,2,2,Conditional rendering
+TF089,HTML/CSS,TRUE,2,2,2,Skeleton animation styling
+TF089,Git/GitHub,TRUE,2,2,2,New component implementation
+TF089,Testing (Unit/E2E),FALSE,1,1,1,Testing visibility toggle
+TF090,Vue.js,TRUE,2,2,2,Developing simple error 404 page
+TF090,JavaScript,TRUE,2,2,2,Route handling
+TF090,Bootstrap/Tailwind,TRUE,2,2,2,Layout styling
+TF090,HTML/CSS,TRUE,1,1,1,Static text and link
+TF090,Git/GitHub,TRUE,1,1,1,New page commit
+TF091,ReactJS,TRUE,2,2,2,Creating basic search input component
+TF091,JavaScript,TRUE,2,2,2,Handling input change
+TF091,HTML/CSS,TRUE,2,2,2,Input field styling
+TF091,Git/GitHub,TRUE,2,2,2,Form component PR
+TF091,Testing (Unit/E2E),FALSE,1,1,1,Testing state change
+TF092,Vue.js,TRUE,2,2,2,Fixing image loading issue (broken link)
+TF092,JavaScript,TRUE,2,2,2,Checking image source variable
+TF092,Bootstrap/Tailwind,TRUE,2,2,2,No styling change
+TF092,HTML/CSS,TRUE,1,1,1,Image tag fix
+TF092,Git/GitHub,TRUE,1,1,1,Quick fix commit
+TF093,ReactJS,TRUE,2,2,2,Implementing a simple confirmation popup
+TF093,JavaScript,TRUE,2,2,2,Show/hide logic
+TF093,HTML/CSS,TRUE,2,2,2,Popup fixed positioning
+TF093,Git/GitHub,TRUE,2,2,2,Confirmation component
+TF093,Testing (Unit/E2E),FALSE,1,1,1,Testing button handlers
+TF094,Vue.js,TRUE,2,2,2,Updating project dependencies (minor versions)
+TF094,JavaScript,TRUE,2,2,2,No logic change
+TF094,Bootstrap/Tailwind,TRUE,2,2,2,Checking for visual regression
+TF094,HTML/CSS,TRUE,1,1,1,No layout change
+TF094,Git/GitHub,TRUE,1,1,1,Dependency update commit
+TF095,ReactJS,TRUE,2,2,2,Developing simple alert banner component
+TF095,JavaScript,TRUE,2,2,2,Display message logic
+TF095,HTML/CSS,TRUE,2,2,2,Banner color styling
+TF095,Git/GitHub,TRUE,2,2,2,New component PR
+TF095,Testing (Unit/E2E),FALSE,1,1,1,Testing message display
+TF096,Vue.js,TRUE,2,2,2,Fixing linter warnings in component
+TF096,JavaScript,TRUE,2,2,2,Cleaning up code style
+TF096,Bootstrap/Tailwind,TRUE,2,2,2,No styling change
+TF096,HTML/CSS,TRUE,1,1,1,Code cleanup
+TF096,Git/GitHub,TRUE,1,1,1,Linter fix commit
+TF097,ReactJS,TRUE,2,2,2,Creating basic user profile display
+TF097,JavaScript,TRUE,2,2,2,Displaying user object
+TF097,HTML/CSS,TRUE,2,2,2,Profile layout styling
+TF097,Git/GitHub,TRUE,2,2,2,Profile component PR
+TF097,Testing (Unit/E2E),FALSE,1,1,1,Visual data check
+TF098,Vue.js,TRUE,2,2,2,Implementing form reset button
+TF098,JavaScript,TRUE,2,2,2,Form reset logic
+TF098,Bootstrap/Tailwind,TRUE,2,2,2,Button styling
+TF098,HTML/CSS,TRUE,1,1,1,Button placement
+TF098,Git/GitHub,TRUE,1,1,1,Form update commit
+TF099,ReactJS,TRUE,2,2,2,Developing simple progress bar component
+TF099,JavaScript,TRUE,2,2,2,Progress calculation logic
+TF099,HTML/CSS,TRUE,2,2,2,Progress bar styling
+TF099,Git/GitHub,TRUE,2,2,2,Progress component PR
+TF099,Testing (Unit/E2E),FALSE,1,1,1,Testing value updates
+TF100,Vue.js,TRUE,2,2,2,Fixing console errors related to key prop
+TF100,JavaScript,TRUE,2,2,2,Adding key prop to list
+TF100,Bootstrap/Tailwind,TRUE,2,2,2,No styling change
+TF100,HTML/CSS,TRUE,1,1,1,List rendering fix
+TF100,Git/GitHub,TRUE,1,1,1,Final fix commit
+TF101,ReactJS,TRUE,5,5,7,Designing core architecture for custom renderer
+TF101,Performance Optimization,TRUE,5,5,7,Critical for render efficiency
+TF101,TypeScript,TRUE,5,5,7,Type definition of core renderer
+TF101,Testing (Jest/Mocha),TRUE,4,6,6,Ensuring rendering stability
+TF101,JavaScript,TRUE,5,7,7,Deep expertise in Virtual DOM principles
+TF102,Redux,TRUE,5,5,7,Leading large-scale state migration
+TF102,TypeScript,TRUE,5,5,7,Required for RTK Query strong typing
+TF102,Testing (Jest/Mocha),TRUE,5,5,7,Verification of all data flows post-migration
+TF102,API Integration,TRUE,4,6,6,Handling complex asynchronous queries
+TF102,JavaScript,TRUE,4,5,5,Understanding legacy data flow
+TF103,TypeScript,TRUE,5,7,7,Designing monorepo project structure and tooling
+TF103,Webpack/Vite,TRUE,5,7,7,Build tool configuration for multi-package setup
+TF103,CI/CD (Frontend),TRUE,5,7,7,Setting up optimized CI pipelines
+TF103,Git/GitHub,TRUE,4,6,6,"Advanced Git workflow (e.g., Lerna, Nx)"
+TF103,Performance Optimization,TRUE,4,5,5,Ensuring fast development builds
+TF104,Vue.js,TRUE,5,7,7,Leading refactoring efforts to Composition API
+TF104,VueX,TRUE,5,7,7,Migrating classic VueX store logic
+TF104,JavaScript,TRUE,5,7,7,Deep understanding of reactivity system
+TF104,Testing (Unit/E2E),TRUE,4,6,6,Verifying state transitions
+TF104,TypeScript,TRUE,4,5,5,Implementing new hook types
+TF105,JavaScript,TRUE,5,7,7,Implementing WebAssembly host bindings
+TF105,Performance Optimization,TRUE,5,7,7,Profiling Wasm module usage
+TF105,TypeScript,TRUE,4,6,6,Typing Wasm module interactions
+TF105,ReactJS,FALSE,4,5,5,Integrating Wasm into React component
+TF105,Webpack/Vite,TRUE,4,5,5,Wasm build configuration
+TF106,Performance Optimization,TRUE,5,7,7,Deep analysis and fix for CLS and LCP issues
+TF106,HTML/CSS,TRUE,5,7,7,Advanced layout techniques for stability
+TF106,JavaScript,TRUE,4,6,6,DOM manipulation and critical rendering path
+TF106,Webpack/Vite,TRUE,4,6,6,Optimizing resource prioritization
+TF106,Next.js,FALSE,4,5,5,Implementing SSR/SSG for faster LCP
+TF107,Testing (Jest/Mocha),TRUE,5,7,7,Designing E2E suite for high-volume UIs
+TF107,TypeScript,TRUE,5,7,7,End-to-end type assertion
+TF107,CI/CD (Frontend),TRUE,4,6,6,Integrating tests into high-speed deployment
+TF107,JavaScript,TRUE,4,6,6,Testing complex event handling
+TF107,GraphQL,TRUE,4,5,5,Mocking complex API responses
+TF108,Next.js,TRUE,5,7,7,Defining the global rendering strategy
+TF108,ReactJS,TRUE,5,7,7,Core knowledge of React architecture
+TF108,CI/CD (Frontend),TRUE,5,7,7,Automating global deployments and routing
+TF108,Performance Optimization,TRUE,4,6,6,Optimizing build times
+TF108,TypeScript,TRUE,4,5,5,SSR data hydration typing
+TF109,Accessibility (WCAG),TRUE,5,7,7,Leading WCAG 2.1 AA compliant component design
+TF109,HTML/CSS,TRUE,5,7,7,Semantic and accessible component structure
+TF109,Figma/Sketch,TRUE,4,6,6,Designing tokens and documentation
+TF109,ReactJS,TRUE,4,6,6,Building high-level components
+TF109,Testing (Unit/E2E),TRUE,4,5,5,Testing accessibility via tools (Axe)
+TF110,Micro-Frontend Architecture,TRUE,5,7,7,"Defining integration strategy (e.g., Module Federation)"
+TF110,ReactJS,TRUE,5,7,7,Expertise in one core framework
+TF110,Vue.js,TRUE,4,6,6,Knowledge of secondary framework integration
+TF110,Webpack/Vite,TRUE,5,7,7,Advanced configuration for multi-builds
+TF110,CI/CD (Frontend),TRUE,4,6,6,Setting up independent deployment pipelines
+TF111,Redux,TRUE,5,7,7,Implementing advanced caching protocols
+TF111,TypeScript,TRUE,5,7,7,Typing cached data structure
+TF111,VueX,TRUE,5,7,7,State management knowledge (Pinia/VueX)
+TF111,Performance Optimization,TRUE,4,6,6,Optimizing data retrieval performance
+TF111,API Integration,TRUE,4,5,5,Handling ETag and cache headers
+TF112,Webpack/Vite,TRUE,5,7,7,Leading migration from legacy build tools
+TF112,Performance Optimization,TRUE,5,7,7,Benchmarking and optimizing build output
+TF112,CI/CD (Frontend),TRUE,5,7,7,Updating pipeline for new toolchain
+TF112,JavaScript,TRUE,4,6,6,Core build tool understanding
+TF112,TypeScript,TRUE,4,5,5,Config file type safety
+TF113,Testing (Jest/Mocha),TRUE,5,7,7,Integrating VRT into existing test suite
+TF113,Figma/Sketch,TRUE,5,7,7,Validating VRT against design mockups
+TF113,Storybook,TRUE,5,7,7,Component documentation and VRT integration
+TF113,CI/CD (Frontend),TRUE,4,6,6,Automating VRT runs
+TF113,ReactJS,FALSE,4,5,5,Component library knowledge
+TF114,VueX,TRUE,5,7,7,Designing state machine for critical flow
+TF114,Redux,TRUE,5,7,7,"Alternative state machine knowledge (e.g., XState)"
+TF114,JavaScript,TRUE,5,7,7,Complex state logic implementation
+TF114,Testing (Unit/E2E),TRUE,4,6,6,Testing all state transitions
+TF114,TypeScript,TRUE,4,5,5,Typing state machine context
+TF115,Performance Optimization,TRUE,5,7,7,Advanced bundle splitting and asset delivery
+TF115,Webpack/Vite,TRUE,5,7,7,Configuration for module federation/edge distribution
+TF115,CI/CD (Frontend),TRUE,4,6,6,Setting up CDN configuration
+TF115,JavaScript,TRUE,4,6,6,Optimizing runtime for low latency
+TF115,TypeScript,TRUE,4,5,5,Config typing
+TF116,WebRTC,TRUE,5,7,7,Implementing client-side P2P connections
+TF116,JavaScript,TRUE,5,7,7,Advanced browser APIs and event handling
+TF116,TypeScript,TRUE,4,6,6,Typing WebRTC data channels
+TF116,ReactJS,FALSE,4,5,5,Component integration
+TF116,Performance Optimization,TRUE,4,5,5,Optimizing video stream quality
+TF117,Security Best Practices,TRUE,5,7,7,Lead security code review and mitigation
+TF117,TypeScript,TRUE,5,7,7,Implementing robust type-safe security measures
+TF117,JavaScript,TRUE,5,7,7,Deep understanding of browser security model
+TF117,API Integration,TRUE,4,6,6,Handling secure headers and cookies
+TF117,Testing (Unit/E2E),TRUE,4,5,5,Writing security focused tests
+TF118,ReactJS,TRUE,5,7,7,Designing custom client-side router
+TF118,Vue.js,TRUE,5,7,7,Router implementation knowledge
+TF118,JavaScript,TRUE,5,7,7,Browser History API manipulation
+TF118,Performance Optimization,TRUE,4,6,6,Optimizing route transitions
+TF118,TypeScript,TRUE,4,5,5,Route typing and validation
+TF119,TypeScript,TRUE,5,7,7,Designing telemetry data structure
+TF119,Performance Optimization,TRUE,5,7,7,Integrating Web Vitals and custom metrics
+TF119,JavaScript,TRUE,5,7,7,Advanced event capture and logging
+TF119,CI/CD (Frontend),TRUE,4,6,6,Automating metric checks in deployment
+TF119,Redux,FALSE,4,5,5,Integrating monitoring with state changes
+TF120,JavaScript,TRUE,5,7,7,Leading refactoring of core utility functions
+TF120,TypeScript,TRUE,5,7,7,Enforcing strict pure function typing
+TF120,Testing (Jest/Mocha),TRUE,5,7,7,Achieving 100% unit test coverage for utilities
+TF120,Performance Optimization,TRUE,4,6,6,Benchmarking utility performance
+TF120,Git/GitHub,TRUE,4,5,5,Managing complex code changes
+TF121,ReactJS,TRUE,5,7,7,Building dynamic experiment component
+TF121,State Management,TRUE,5,7,7,Handling experiment variation state
+TF121,TypeScript,TRUE,4,6,6,Typing experiment data
+TF121,JavaScript,TRUE,4,6,6,Implementing client-side randomization
+TF121,Performance Optimization,TRUE,4,5,5,Ensuring zero layout shift during A/B render
+TF122,IndexedDB,TRUE,5,7,7,Core skill for persistent offline data
+TF122,Service Workers,TRUE,5,7,7,Coordinating offline requests
+TF122,JavaScript,TRUE,5,7,7,Advanced storage API usage
+TF122,Performance Optimization,TRUE,4,6,6,Optimizing synchronization logic
+TF122,TypeScript,TRUE,4,5,5,Typing stored data schemas
+TF123,TypeScript,TRUE,5,7,7,Designing JSON schema for dynamic forms
+TF123,Redux,TRUE,5,7,7,Managing dynamic form state efficiently
+TF123,VueX,TRUE,5,7,7,Form state management knowledge
+TF123,JavaScript,TRUE,4,6,6,Implementing form rendering engine
+TF123,Testing (Jest/Mocha),TRUE,4,5,5,Testing schema interpretation
+TF124,CSS-in-JS,TRUE,5,7,7,Leading the migration and style guide
+TF124,HTML/CSS,TRUE,5,7,7,Deep expertise in CSS specificity/cascading
+TF124,SASS/LESS,TRUE,4,6,6,Refactoring existing pre-processor code
+TF124,ReactJS,FALSE,4,5,5,Integrating styling with component framework
+TF124,Performance Optimization,TRUE,4,5,5,Benchmarking runtime style insertion
+TF125,Performance Optimization,TRUE,5,7,7,Advanced resource hint implementation (preload/preconnect)
+TF125,Webpack/Vite,TRUE,5,7,7,Build configuration for resource hints
+TF125,CI/CD (Frontend),TRUE,4,6,6,Automating asset hash updates
+TF125,HTML/CSS,TRUE,4,6,6,HTML resource tags
+TF125,JavaScript,TRUE,4,5,5,Conditional resource loading logic
+A001,Machine Learning,TRUE,5,5,4,deep learning
+A001,Python,TRUE,5,5,4,programming
+A001,TensorFlow,TRUE,4,4,3,framework
+A001,Computer Vision,TRUE,4,4,3,domain knowledge
+A002,Cloud Architecture,TRUE,5,5,4,aws expertise
+A002,AWS,TRUE,5,5,4,cloud platform
+A002,Kubernetes,TRUE,4,4,3,container orchestration
+A002,Networking,TRUE,4,3,2,network config
+A003,Natural Language Processing,TRUE,5,4,3,nlp domain
+A003,Python,TRUE,5,4,3,programming
+A003,Transformers,TRUE,4,4,3,architecture
+A003,API Development,TRUE,3,3,2,api integration
+A004,Kubernetes,TRUE,5,4,3,container orchestration
+A004,Docker,TRUE,4,3,2,containerization
+A004,Linux,TRUE,4,3,2,operating system
+A004,Networking,TRUE,3,3,2,network config
+A005,Machine Learning,TRUE,5,4,3,ml expertise
+A005,MLOps,TRUE,4,4,3,ml operations
+A005,Python,TRUE,4,4,3,programming
+A005,AWS,TRUE,3,3,2,cloud platform
+A006,Data Engineering,TRUE,5,4,3,data architecture
+A006,AWS,TRUE,4,4,3,cloud services
+A006,SQL,TRUE,4,3,2,database
+A006,Data Modeling,TRUE,3,3,2,data design
+A007,Time Series,TRUE,5,4,3,time series analysis
+A007,Python,TRUE,4,4,3,programming
+A007,Statistics,TRUE,4,3,2,statistical methods
+A007,Data Visualization,TRUE,3,3,2,visualization
+A008,Microservices,TRUE,5,4,3,architecture
+A008,API Design,TRUE,4,3,2,api design
+A008,Docker,TRUE,4,3,2,containerization
+A008,Load Balancing,TRUE,3,3,2,traffic management
+A009,Recommendation Systems,TRUE,5,4,3,recsys algorithms
+A009,Python,TRUE,4,4,3,programming
+A009,Data Processing,TRUE,4,3,2,data handling
+A009,Algorithms,TRUE,3,3,2,algorithm design
+A010,Disaster Recovery,TRUE,5,4,3,recovery planning
+A010,AWS,TRUE,4,4,3,cloud services
+A010,Backup Strategies,TRUE,4,3,2,backup methods
+A010,Automation,TRUE,3,3,2,recovery automation
+A011,Anomaly Detection,TRUE,4,3,2,detection algorithms
+A011,Python,TRUE,4,3,2,programming
+A011,Statistics,TRUE,3,3,2,statistical methods
+A011,Data Analysis,TRUE,3,2,1,data analysis
+A012,CI/CD,TRUE,4,3,2,continuous integration
+A012,Automation,TRUE,4,3,2,automation scripts
+A012,Scripting,TRUE,3,2,1,scripting skills
+A012,Testing,TRUE,3,2,1,testing knowledge
+A013,Data Preprocessing,TRUE,4,3,2,data preparation
+A013,Python,TRUE,4,3,2,programming
+A013,Pandas,TRUE,3,3,2,data manipulation
+A013,Data Cleaning,TRUE,3,2,1,data cleaning
+A014,Monitoring,TRUE,4,3,2,system monitoring
+A014,Dashboard,TRUE,3,2,1,dashboard creation
+A014,Data Visualization,TRUE,3,2,1,visualization tools
+A014,Alerting,TRUE,2,2,1,alert configuration
+A015,Model Optimization,TRUE,4,3,2,hyperparameter tuning
+A015,Python,TRUE,4,3,2,programming
+A015,Algorithms,TRUE,3,3,2,optimization algorithms
+A015,Testing,TRUE,3,2,1,testing methods
+A016,Backup Strategies,TRUE,4,3,2,backup methods
+A016,Automation,TRUE,3,2,1,automation scripts
+A016,Scripting,TRUE,3,2,1,scripting skills
+A016,Documentation,TRUE,2,1,0,procedure docs
+A017,Feature Engineering,TRUE,4,3,2,feature creation
+A017,Python,TRUE,4,3,2,programming
+A017,Statistics,TRUE,3,2,1,statistical analysis
+A017,Data Analysis,TRUE,3,2,1,data analysis
+A018,Security,TRUE,4,3,2,security principles
+A018,Networking,TRUE,3,2,1,network security
+A018,Hardening,TRUE,3,2,1,system hardening
+A018,Compliance,TRUE,2,2,1,security compliance
+A019,Model Deployment,TRUE,4,3,2,deployment methods
+A019,Python,TRUE,3,3,2,programming
+A019,API Development,TRUE,3,2,1,api creation
+A019,Testing,TRUE,2,2,1,deployment testing
+A020,Cost Optimization,TRUE,3,3,2,cost management
+A020,AWS,TRUE,3,2,1,aws services
+A020,Analysis,TRUE,3,2,1,cost analysis
+A020,Reporting,TRUE,2,1,0,cost reports
+A021,Data Validation,TRUE,3,2,1,validation methods
+A021,Python,TRUE,2,2,1,programming
+A021,Testing,TRUE,2,1,0,testing skills
+A021,Documentation,TRUE,1,1,0,validation docs
+A022,Log Analysis,TRUE,2,2,1,log review
+A022,Analysis,TRUE,2,1,0,analysis skills
+A022,Reporting,TRUE,1,1,0,report creation
+A022,Tools,TRUE,1,1,0,log tools
+A023,Documentation,TRUE,2,2,1,technical writing
+A023,Writing,TRUE,2,1,0,writing skills
+A023,Organization,TRUE,1,1,0,doc organization
+A023,Research,TRUE,1,1,0,information gathering
+A024,Training,TRUE,2,2,1,training delivery
+A024,Communication,TRUE,2,1,0,communication skills
+A024,Presentation,TRUE,1,1,0,presentation skills
+A024,Documentation,TRUE,1,1,0,training materials
+A025,Backup Testing,TRUE,2,2,1,backup verification
+A025,Testing,TRUE,2,1,0,testing methods
+A025,Documentation,TRUE,1,1,0,test docs
+A025,Procedures,TRUE,1,1,0,testing procedures
+A026,Backup Procedures,TRUE,2,2,1,backup methods
+A026,Automation,TRUE,2,1,0,automation basics
+A026,Scripting,TRUE,1,1,0,scripting basics
+A026,Documentation,TRUE,1,1,0,procedure docs
+A027,Code Review,TRUE,2,2,1,code analysis
+A027,Python,TRUE,2,1,0,programming basics
+A027,Quality,TRUE,1,1,0,code quality
+A027,Documentation,TRUE,1,1,0,review docs
+A028,Monitoring,TRUE,2,2,1,system monitoring
+A028,Tools,TRUE,2,1,0,monitoring tools
+A028,Alerting,TRUE,1,1,0,alert setup
+A028,Reporting,TRUE,1,1,0,monitoring reports
+A029,Testing,TRUE,2,2,1,test frameworks
+A029,Python,TRUE,2,1,0,programming basics
+A029,Quality,TRUE,1,1,0,quality assurance
+A029,Documentation,TRUE,1,1,0,test docs
+A030,Documentation,TRUE,2,1,0,technical writing
+A030,Writing,TRUE,1,1,0,writing skills
+A030,Organization,TRUE,1,1,0,doc organization
+A031,Data Cleaning,TRUE,2,1,0,data preparation
+A031,Python,TRUE,1,1,0,programming basics
+A031,Quality,TRUE,1,1,0,data quality
+A031,Documentation,TRUE,1,1,0,cleaning docs
+A032,Alert Configuration,TRUE,2,1,0,alert setup
+A032,Monitoring,TRUE,1,1,0,monitoring basics
+A032,Configuration,TRUE,1,1,0,config skills
+A032,Documentation,TRUE,1,1,0,config docs
+A033,API Testing,TRUE,2,1,0,api validation
+A033,Testing,TRUE,1,1,0,testing basics
+A033,Documentation,TRUE,1,1,0,test docs
+A033,Quality,TRUE,1,1,0,quality checks
+A034,Documentation,TRUE,2,1,0,user guides
+A034,Writing,TRUE,1,1,0,writing skills
+A034,User Experience,TRUE,1,1,0,ux principles
+A034,Communication,TRUE,1,1,0,communication
+A035,Data Export,TRUE,2,2,1,export methods
+A035,Python,TRUE,2,1,0,programming basics
+A035,File Formats,TRUE,1,1,0,format knowledge
+A035,Documentation,TRUE,1,1,0,export docs
+A036,Log Management,TRUE,2,1,0,log handling
+A036,Configuration,TRUE,1,1,0,config skills
+A036,Automation,TRUE,1,1,0,automation basics
+A036,Documentation,TRUE,1,1,0,procedure docs
+A037,Model Packaging,TRUE,2,1,0,packaging methods
+A037,Python,TRUE,1,1,0,programming basics
+A037,Deployment,TRUE,1,1,0,deployment basics
+A037,Documentation,TRUE,1,1,0,packaging docs
+A038,Health Monitoring,TRUE,2,1,0,system health
+A038,Scripting,TRUE,1,1,0,scripting basics
+A038,Monitoring,TRUE,1,1,0,monitoring basics
+A038,Documentation,TRUE,1,1,0,health docs
+A039,Data Sampling,TRUE,2,1,0,sampling methods
+A039,Python,TRUE,1,1,0,programming basics
+A039,Statistics,TRUE,1,1,0,statistical basics
+A039,Documentation,TRUE,1,1,0,sampling docs
+A040,Configuration Backup,TRUE,2,1,0,backup procedures
+A040,Automation,TRUE,1,1,0,automation basics
+A040,Scripting,TRUE,1,1,0,scripting basics
+A040,Documentation,TRUE,1,1,0,backup docs
+A041,Machine Learning,TRUE,5,5,4,predictive modeling
+A041,Python,TRUE,4,5,5,specialized libraries
+A041,MLOps,TRUE,4,4,4,deployment strategy
+A042,Cloud Architecture,TRUE,5,5,7,multi-cloud design
+A042,AWS,TRUE,5,5,6,core services
+A042,Networking,TRUE,4,4,5,vpc/vpn setup
+A042,Terraform,TRUE,4,4,4,IaC implementation
+A043,Computer Vision,TRUE,5,4,4,object detection
+A043,Python,TRUE,4,4,3,image processing
+A043,TensorFlow,TRUE,3,3,3,model usage
+A044,Auto Scaling,TRUE,5,4,4,policy implementation
+A044,AWS EC2,TRUE,4,4,4,instance management
+A044,Monitoring,TRUE,3,3,3,metric setup
+A045,Machine Learning,TRUE,5,4,4,reinforcement learning
+A045,Python,TRUE,4,4,3,gym library
+A045,Algorithms,TRUE,4,3,3,algorithm design
+A046,Data Pipeline,TRUE,5,4,4,real-time streaming
+A046,AWS,TRUE,4,4,3,kinesis/lambda
+A046,Python,TRUE,3,3,3,data processing
+A047,Natural Language Processing,TRUE,5,4,4,speech recognition
+A047,Python,TRUE,4,4,3,audio processing
+A047,API Development,TRUE,3,3,3,service integration
+A048,Load Balancing,TRUE,4,3,3,advanced configuration
+A048,Networking,TRUE,3,3,2,traffic management
+A049,Data Augmentation,TRUE,4,3,2,image data
+A049,Python,TRUE,4,3,2,scripting
+A050,Database Optimization,TRUE,4,3,3,performance tuning
+A050,SQL,TRUE,3,3,3,query analysis
+A051,Model Interpretability,TRUE,3,2,2,xai techniques
+A051,Python,TRUE,2,2,1,library usage
+A052,Network Security,TRUE,4,3,3,configuration
+A052,Networking,TRUE,3,3,2,firewall/security groups
+A053,Transfer Learning,TRUE,4,3,3,implementation
+A053,Python,TRUE,3,3,3,model usage
+A054,Backup Automation,TRUE,4,3,3,automated workflows
+A054,Scripting,TRUE,3,3,2,bash/python
+A055,Ensemble Methods,TRUE,4,3,3,model stacking
+A055,Python,TRUE,3,3,2,scripting
+A056,Cost Monitoring,TRUE,4,3,3,cost management
+A056,AWS,TRUE,3,2,2,billing analysis
+A057,Data Labeling,TRUE,3,2,1,pipeline execution
+A057,Manual Functional Testing,TRUE,2,1,0,data quality check
+A058,User Management,TRUE,2,2,1,access control
+A058,Networking,TRUE,1,1,0,user authentication
+A059,Model Versioning,TRUE,2,2,1,version control
+A059,Documentation,TRUE,1,1,0,tracking
+A060,Log Archiving,TRUE,2,2,1,log management
+A060,Configuration,TRUE,1,1,0,archiving setup
+A061,Data Profiling,TRUE,3,2,1,reporting
+A061,SQL,TRUE,2,1,0,basic query
+A062,Compliance Check,TRUE,2,2,1,basic regulations
+A062,Documentation,TRUE,1,1,0,checklist
+A063,API Documentation,TRUE,2,1,0,technical writing
+A063,Communication,TRUE,1,1,0,clarity
+A064,Performance Testing,TRUE,2,1,0,basic load
+A064,Testing,TRUE,1,1,0,execution
+A065,Data Import,TRUE,2,1,0,import methods
+A065,SQL,TRUE,1,1,0,database connection
+A066,Configuration Management,TRUE,2,1,0,config skills
+A066,Documentation,TRUE,1,1,0,procedure update
+A067,Error Handling,TRUE,2,1,0,basic logic
+A067,Python,TRUE,1,1,0,scripting
+A068,Monitoring Alerts,TRUE,2,1,0,alert setup
+A068,Tools,TRUE,1,1,0,configuration
+A069,Data Validation,TRUE,2,1,0,validation scripts
+A069,Python,TRUE,1,1,0,basic check
+A070,Backup Verification,TRUE,2,1,0,verification steps
+A070,Testing,TRUE,1,1,0,procedure execution
+C001,Vulnerability Assessment,TRUE,5,4,3,security scanning
+C001,Security Tools,TRUE,4,3,2,scanning tools
+C001,Reporting,TRUE,3,3,2,assessment reports
+C002,Penetration Testing,TRUE,5,5,4,web app testing
+C002,OWASP,TRUE,4,4,3,security standards
+C002,Web Security,TRUE,4,4,3,web vulnerabilities
+C003,Security Audit,TRUE,5,4,3,policy review
+C003,Compliance,TRUE,4,3,2,regulatory compliance
+C003,Documentation,TRUE,3,3,2,audit documentation
+C004,Incident Response,TRUE,4,3,2,response procedures
+C004,Communication,TRUE,3,2,1,team coordination
+C004,Documentation,TRUE,3,2,1,procedure docs
+C005,SIEM,TRUE,5,4,3,monitoring system
+C005,Security Monitoring,TRUE,4,3,2,threat detection
+C005,Alerting,TRUE,3,3,2,alert configuration
+C006,Network Security,TRUE,4,3,2,firewall rules
+C006,Networking,TRUE,3,2,1,network knowledge
+C006,Configuration,TRUE,3,2,1,rule configuration
+C007,Security Architecture,TRUE,5,5,4,system design
+C007,System Design,TRUE,4,4,3,architecture principles
+C007,Risk Assessment,TRUE,4,4,3,risk analysis
+C008,Threat Modeling,TRUE,4,4,3,threat analysis
+C008,Application Security,TRUE,4,3,2,app security
+C008,Methodology,TRUE,3,3,2,modeling methods
+C009,Code Review,TRUE,5,4,3,security review
+C009,Programming,TRUE,4,3,2,code analysis
+C009,Security Patterns,TRUE,3,3,2,secure coding
+C010,Cloud Security,TRUE,5,4,3,cloud platforms
+C010,AWS,TRUE,4,3,2,aws security
+C010,Configuration,TRUE,4,3,2,security config
+C011,Container Security,TRUE,4,3,2,container platforms
+C011,Docker,TRUE,3,3,2,container security
+C011,Kubernetes,TRUE,3,3,2,orchestration security
+C012,Mobile Security,TRUE,4,3,2,mobile platforms
+C012,iOS Security,TRUE,3,2,1,ios assessment
+C012,Android Security,TRUE,3,2,1,android assessment
+C013,API Security,TRUE,5,4,3,api protection
+C013,REST Security,TRUE,4,3,2,rest APIs
+C013,Authentication,TRUE,4,3,2,api auth
+C014,Penetration Testing,TRUE,5,5,4,advanced testing
+C014,Red Teaming,TRUE,4,4,3,attack simulation
+C014,Social Engineering,TRUE,3,3,2,human factors
+C015,Incident Response,TRUE,4,3,2,defense procedures
+C015,Monitoring,TRUE,4,3,2,threat detection
+C015,Forensics,TRUE,3,3,2,incident analysis
+C016,Security Tools,TRUE,3,3,2,tool evaluation
+C016,Research,TRUE,3,2,1,market research
+C016,Analysis,TRUE,3,2,1,tool analysis
+C017,Incident Response,TRUE,5,4,3,real incidents
+C017,Communication,TRUE,4,3,2,team coordination
+C017,Documentation,TRUE,3,2,1,incident docs
+C018,Security Metrics,TRUE,3,3,2,metrics development
+C018,Data Analysis,TRUE,3,2,1,data analysis
+C018,Reporting,TRUE,3,2,1,metrics reporting
+C019,Vendor Security,TRUE,4,3,2,third party assessment
+C019,Risk Assessment,TRUE,3,3,2,vendor risks
+C019,Compliance,TRUE,3,2,1,vendor compliance
+C020,Data Loss Prevention,TRUE,4,3,2,dlp implementation
+C020,Data Protection,TRUE,4,3,2,data security
+C020,Monitoring,TRUE,3,3,2,dlp monitoring
+C021,Threat Hunting,TRUE,5,5,4,proactive detection
+C021,Malware Analysis,TRUE,4,4,3,malware expertise
+C021,Forensics,TRUE,4,4,3,digital forensics
+C022,Zero Trust,TRUE,5,5,4,modern architecture
+C022,Identity Management,TRUE,4,4,3,iam expertise
+C022,Microsegmentation,TRUE,4,4,3,network security
+C023,SOAR,TRUE,4,4,3,security automation
+C023,Python,TRUE,3,3,2,scripting skills
+C023,Integration,TRUE,3,3,2,system integration
+C024,Kubernetes Security,TRUE,4,4,3,container security
+C024,Cloud Security,TRUE,4,3,2,cloud platforms
+C024,Network Policies,TRUE,3,3,2,network security
+C025,DevSecOps,TRUE,4,4,3,ci/cd integration
+C025,SAST/DAST,TRUE,4,3,2,security testing
+C025,Automation,TRUE,3,3,2,process automation
+C026,ICS Security,TRUE,5,5,4,industrial systems
+C026,OT Security,TRUE,4,4,3,operational technology
+C026,Protocols,TRUE,4,4,3,industrial protocols
+C027,Password Policy,TRUE,2,2,1,policy review
+C027,Compliance,TRUE,2,1,0,basic compliance
+C027,Documentation,TRUE,1,1,0,policy docs
+C028,Access Control,TRUE,2,2,1,access review
+C028,User Management,TRUE,2,1,0,user accounts
+C028,Documentation,TRUE,1,1,0,review docs
+C029,Security Training,TRUE,2,2,1,awareness training
+C029,Communication,TRUE,2,1,0,training delivery
+C029,Presentation,TRUE,1,1,0,training materials
+C030,Log Analysis,TRUE,2,2,1,log monitoring
+C030,Monitoring,TRUE,2,1,0,basic monitoring
+C030,Reporting,TRUE,1,1,0,log reports
+C031,Patch Management,TRUE,2,2,1,patch tracking
+C031,Documentation,TRUE,2,1,0,patch docs
+C031,Monitoring,TRUE,1,1,0,patch status
+C032,Backup,TRUE,2,2,1,backup verification
+C032,Verification,TRUE,1,1,0,backup check
+C032,Documentation,TRUE,1,1,0,backup docs
+C033,Documentation,TRUE,2,1,0,security docs
+C033,Writing,TRUE,1,1,0,doc writing
+C033,Organization,TRUE,1,1,0,doc organization
+C034,Compliance,TRUE,2,2,1,basic compliance
+C034,Checklist,TRUE,1,1,0,checklist use
+C034,Documentation,TRUE,1,1,0,compliance docs
+C035,Asset Management,TRUE,2,2,1,asset tracking
+C035,Documentation,TRUE,2,1,0,asset docs
+C035,Inventory,TRUE,1,1,0,inventory management
+C036,Vendor Management,TRUE,2,2,1,vendor review
+C036,Compliance,TRUE,2,1,0,vendor compliance
+C036,Documentation,TRUE,1,1,0,vendor docs
+C037,Reporting,TRUE,2,2,1,status reporting
+C037,Data Analysis,TRUE,2,1,0,data analysis
+C037,Documentation,TRUE,1,1,0,report docs
+C038,Training,TRUE,2,2,1,user training
+C038,Communication,TRUE,2,1,0,training delivery
+C038,Presentation,TRUE,1,1,0,training materials
+C039,Tool Maintenance,TRUE,2,2,1,tool upkeep
+C039,Technical,TRUE,2,1,0,technical skills
+C039,Documentation,TRUE,1,1,0,maintenance docs
+C040,Documentation,TRUE,2,1,0,policy docs
+C040,Writing,TRUE,1,1,0,doc writing
+C040,Organization,TRUE,1,1,0,doc organization
+D001,apache_spark,TRUE,5,5,6,real-time stream processing core
+D001,kafka,TRUE,5,5,6,event ingestion system
+D001,python,TRUE,4,4,5,pyspark development
+D001,aws_kinesis,TRUE,4,4,4,real-time data source integration
+D001,etl_design,TRUE,5,5,7,pipeline resilience and logging
+D001,data_architecture,TRUE,4,4,5,streaming patterns knowledge
+D001,linux,TRUE,3,3,4,performance tuning & shell scripting
+D001,monitoring,TRUE,3,3,3,alert setup (prometheus/grafana)
+D002,aws_s3,TRUE,5,5,5,data lake storage
+D002,data_architecture,TRUE,5,5,7,scalable design & security
+D002,data_governance,TRUE,4,4,5,access control configuration
+D002,partitioning,TRUE,4,4,5,optimal data layout (e.g. Hive)
+D002,sql,TRUE,4,4,4,metadata definition (e.g. Glue Catalog)
+D002,aws_iam,TRUE,5,5,6,security policy creation/review
+D002,networking,TRUE,3,3,4,vpc/subnet configuration awareness
+D002,big_data,TRUE,5,5,6,lakehouse concept implementation
+D003,sql,TRUE,5,4,5,advanced query optimization
+D003,data_warehousing,TRUE,5,5,6,redshift/snowflake performance tuning
+D003,indexing,TRUE,4,4,4,cluster index knowledge
+D003,profiling,TRUE,4,4,4,query execution analysis
+D003,python,TRUE,3,3,3,automation script for analysis
+D003,cost_optimization,TRUE,4,4,4,compute resource efficiency
+D004,data_governance,TRUE,5,5,6,policy implementation and tracking
+D004,data_quality,TRUE,5,5,6,data lineage tracking setup
+D004,sql,TRUE,4,4,5,technical control config
+D004,communication,TRUE,4,4,5,stakeholder negotiation
+D004,documentation,TRUE,3,3,4,policy writing and dissemination
+D004,security,TRUE,4,4,5,data access control
+D005,snowflake,TRUE,5,5,7,migration lead & optimization
+D005,data_modeling,TRUE,5,5,6,schema translation
+D005,etl_design,TRUE,5,5,6,validation and testing procedures
+D005,sql,TRUE,5,5,6,complex stored procedures/tasks
+D005,cloud_ops,TRUE,4,4,5,cost management in snowflake
+D005,project_management,TRUE,4,4,5,timeline and resource tracking
+D005,documentation,TRUE,4,4,4,post-migration report
+D006,python,TRUE,5,5,6,mlops framework design
+D006,apache_spark,TRUE,4,4,5,feature engineering pipeline
+D006,kubernetes,TRUE,4,4,5,model serving deployment (e.g. Kubeflow)
+D006,devops,TRUE,4,4,4,ci/cd for models
+D006,data_pipeline,TRUE,5,5,6,model monitoring data feeds
+D006,testing,TRUE,4,4,4,data drift and integrity testing
+D006,aws_sagemaker,TRUE,3,3,3,platform knowledge (optional)
+D007,data_modeling,TRUE,5,4,5,dimensional modeling (star/snowflake)
+D007,sql,TRUE,4,4,4,schema definition and DDL
+D007,data_warehousing,TRUE,4,3,3,star schema application
+D007,data_quality,TRUE,3,3,3,model constraints
+D008,data_pipeline,TRUE,5,4,5,cdc implementation (low latency)
+D008,postgresql,TRUE,4,4,4,source database replication knowledge
+D008,kafka,TRUE,4,4,4,producer/consumer setup
+D008,monitoring,TRUE,3,3,3,latency tracking
+D008,etl_design,TRUE,4,3,3,data integrity during capture
+D009,airflow,TRUE,5,4,5,dag optimization and performance
+D009,python,TRUE,5,4,4,custom operator/hook development
+D009,etl_design,TRUE,4,4,4,dependency management
+D009,devops,TRUE,4,3,3,resource allocation and tuning
+D009,linux,TRUE,3,3,3,scheduler troubleshooting
+D010,python,TRUE,5,4,5,great expectations/validation tools
+D010,data_quality,TRUE,5,4,4,automated testing framework
+D010,etl_design,TRUE,4,4,4,pipeline integration
+D010,reporting,TRUE,3,3,3,quality metric exposure
+D010,testing,TRUE,4,4,4,test case generation
+D011,bigquery,TRUE,5,4,4,gcp environment
+D011,sql,TRUE,5,4,5,partitioning and clustering
+D011,gcp_cloud,TRUE,4,4,4,resource management
+D011,cost_optimization,TRUE,4,4,4,billing knowledge
+D011,python,TRUE,3,3,3,api interaction
+D012,python,TRUE,5,5,6,forecasting logic implementation
+D012,apache_spark,TRUE,5,5,5,large-scale processing
+D012,data_pipeline,TRUE,4,4,4,scheduling and reliability
+D012,sql,TRUE,4,4,4,source data aggregation
+D012,data_quality,TRUE,4,4,4,input data validation
+D013,aws_iam,TRUE,5,5,6,security auditing
+D013,cloud_security,TRUE,5,5,7,data access review
+D013,governance,TRUE,4,4,5,compliance verification
+D013,security,TRUE,5,5,6,best practices implementation
+D013,communication,TRUE,4,4,4,audit reporting
+D014,data_architecture,TRUE,5,5,7,dr strategy
+D014,cloud_ops,TRUE,5,5,6,backup and recovery plan
+D014,security,TRUE,4,4,5,data encryption/resilience
+D014,documentation,TRUE,4,4,4,procedure writing
+D014,aws_ec2,TRUE,4,4,4,infra knowledge
+D015,python,TRUE,5,4,5,api development (flask/fastapi)
+D015,real_time,TRUE,4,4,4,low latency feeds
+D015,etl,TRUE,4,3,3,aggregation logic
+D015,testing,TRUE,4,3,3,endpoint validation
+D015,sql,TRUE,4,3,3,source data querying
+D016,python,TRUE,5,4,5,script conversion/refactoring
+D016,etl_design,TRUE,4,4,4,legacy logic understanding
+D016,sql,TRUE,4,3,3,database interaction
+D016,git,TRUE,4,3,3,version control management
+D016,documentation,TRUE,3,3,2,new code documentation
+D017,database_schema,TRUE,5,4,4,high-volume inserts
+D017,sql,TRUE,4,3,3,indexing and normalization
+D017,big_data,TRUE,4,3,3,event storage concepts
+D017,performance_tuning,TRUE,4,4,4,write optimization
+D018,ci_cd,TRUE,5,4,5,deployment automation (Jenkins/Gitlab)
+D018,docker,TRUE,5,4,4,containerization
+D018,kubernetes,TRUE,4,3,3,basic deployment
+D018,git,TRUE,4,3,3,branching strategy
+D018,devops,TRUE,4,4,4,pipeline maintenance
+D019,python,TRUE,5,4,5,api integration logic
+D019,data_pipeline,TRUE,4,3,3,ingestion design
+D019,json,TRUE,4,3,3,data parsing/schema handling
+D019,error_handling,TRUE,4,3,3,robust processing
+D019,testing,TRUE,3,3,2,source data testing
+D020,hadoop,TRUE,5,4,5,cluster tuning (YARN/HDFS)
+D020,big_data,TRUE,4,4,4,performance monitoring
+D020,linux,TRUE,4,4,4,shell scripting/diagnostics
+D020,monitoring,TRUE,3,3,3,alerting setup
+D020,networking,TRUE,3,3,3,cluster communication
+D021,python,TRUE,5,4,5,fuzzy matching algorithm
+D021,data_quality,TRUE,4,4,4,deduplication logic
+D021,sql,TRUE,4,3,3,source data merge
+D021,testing,TRUE,3,3,3,result validation
+D021,etl_design,TRUE,4,3,3,pipeline integration
+D022,postgresql,TRUE,5,4,4,major version upgrade
+D022,devops,TRUE,4,3,3,downtime planning
+D022,sql,TRUE,4,3,3,schema review
+D022,linux,TRUE,3,3,3,server administration
+D023,grafana,TRUE,4,3,3,dashboard setup
+D023,monitoring,TRUE,4,3,4,alert configuration
+D023,devops,TRUE,3,3,3,time-series database (Prometheus)
+D023,sql,TRUE,3,2,2,data source querying
+D024,data_governance,TRUE,5,5,6,standards documentation
+D024,communication,TRUE,4,4,5,stakeholder negotiation
+D024,documentation,TRUE,4,4,4,policy writing
+D024,security,TRUE,4,4,4,access standards
+D025,sql,TRUE,5,4,4,partitioning strategy
+D025,data_warehousing,TRUE,4,4,3,fact table optimization
+D025,database_schema,TRUE,4,3,3,review
+D025,performance_tuning,TRUE,4,4,4,query speed
+D026,sql,TRUE,4,3,3,parameterized views
+D026,data_warehousing,TRUE,3,3,2,reporting layer
+D026,optimization,TRUE,3,3,2,view efficiency
+D027,data_archival,TRUE,4,3,4,cold storage setup
+D027,data_lake,TRUE,4,3,3,archival process
+D027,aws_s3,TRUE,4,3,3,lifecycle policies
+D027,sql,TRUE,3,3,2,deletion queries
+D028,metadata_management,TRUE,4,3,3,catalog cleanup
+D028,sql,TRUE,3,2,2,table inspection
+D028,governance,TRUE,3,2,2,stale data policy
+D029,apache_spark,TRUE,5,4,4,pyspark aggregation
+D029,python,TRUE,4,4,3,complex logic
+D029,etl_design,TRUE,4,3,3,job efficiency
+D029,big_data,TRUE,4,4,4,data volume handling
+D030,cloud_security,TRUE,5,5,6,encryption at rest
+D030,aws_kms,TRUE,4,4,5,key management setup
+D030,security,TRUE,4,4,4,compliance verification
+D030,documentation,TRUE,3,3,3,procedure logging
+D031,data_modeling,TRUE,4,3,3,star schema design
+D031,sql,TRUE,4,3,3,hr data context
+D031,data_warehousing,TRUE,3,3,2,dimensional concepts
+D032,data_lineage,TRUE,5,5,5,automation tool setup
+D032,governance,TRUE,4,4,4,tracking implementation
+D032,devops,TRUE,4,3,3,tool deployment
+D032,python,TRUE,3,3,3,api integration
+D033,python,TRUE,5,4,4,udf optimization
+D033,apache_spark,TRUE,4,4,3,function development
+D033,testing,TRUE,4,3,3,unit testing
+D033,sql,TRUE,3,3,3,logic validation
+D034,kubernetes,TRUE,5,5,5,k8s integration
+D034,docker,TRUE,4,4,4,containerization
+D034,ci_cd,TRUE,4,4,4,pipeline integration
+D034,devops,TRUE,4,4,4,deployment automation
+D035,power_bi,TRUE,4,3,3,dashboard building
+D035,data_quality,TRUE,3,3,2,visualization of metrics
+D035,sql,TRUE,3,2,2,source query
+D035,data_warehousing,TRUE,3,2,2,metric source
+D036,data_masking,TRUE,5,4,4,pii protection
+D036,security,TRUE,4,4,3,testing and verification
+D036,sql,TRUE,4,3,3,view creation
+D036,governance,TRUE,3,3,2,policy adherence
+D037,etl_design,TRUE,4,3,4,incremental logic
+D037,sql,TRUE,4,3,3,load procedure
+D037,testing,TRUE,3,3,2,validation
+D037,database_schema,TRUE,3,3,2,table structure
+D038,cloud_optimization,TRUE,4,4,4,cost analysis
+D038,reporting,TRUE,4,3,3,metric dashboard
+D038,aws_billing,TRUE,3,3,3,cost source data
+D038,sql,TRUE,3,3,2,data aggregation
+D039,leadership,TRUE,5,5,6,mentoring and guidance
+D039,code_review,TRUE,5,5,5,best practices
+D039,communication,TRUE,4,4,4,feedback delivery
+D039,python,TRUE,4,4,4,code standards
+D040,sql,TRUE,4,2,2,query understanding
+D040,documentation,TRUE,4,2,2,writing skills
+D040,database_schema,TRUE,3,2,1,basic structure
+D040,git,TRUE,3,2,1,version control
+D041,python,TRUE,4,3,2,scripting basics
+D041,data_quality,TRUE,3,2,1,basic checks (nulls/types)
+D041,testing,TRUE,3,2,1,validation execution
+D042,sql,TRUE,3,2,2,debugging (date logic)
+D042,data_pipeline,TRUE,3,2,1,minor bug fix
+D042,error_handling,TRUE,3,2,1,issue isolation
+D043,python,TRUE,3,1,1,dependency management
+D043,devops,TRUE,3,1,1,environment setup
+D043,linux,TRUE,2,1,1,basic commands
+D044,sql,TRUE,4,1,1,basic join query
+D044,database_schema,TRUE,3,1,1,table relationship
+D045,sql,TRUE,3,1,1,cleanup commands (TRUNCATE/DELETE)
+D045,database_schema,TRUE,3,1,1,table naming
+D046,sql,TRUE,4,2,2,report aggregation (GROUP BY/SUM)
+D046,visualization,TRUE,3,2,1,report requirements
+D046,data_warehousing,TRUE,3,1,1,source tables
+D047,documentation,TRUE,4,2,2,defining business terms
+D047,data_governance,TRUE,3,1,1,metadata entry
+D047,communication,TRUE,3,2,1,clarification
+D048,etl,TRUE,3,2,1,file ingestion process
+D048,sql,TRUE,3,1,1,staging table inserts
+D048,data_pipeline,TRUE,3,1,1,simple flow
+D049,python,TRUE,4,3,2,unit testing framework
+D049,testing,TRUE,3,2,1,test case creation
+D049,git,TRUE,3,1,1,branch usage
+D050,monitoring,TRUE,3,1,1,log analysis
+D050,linux,TRUE,3,1,1,log file access
+D050,devops,TRUE,3,1,1,health check status
+D051,python,TRUE,3,2,1,basic data transformation (Pandas)
+D051,data_quality,TRUE,3,1,1,type conversion
+D051,testing,TRUE,3,1,1,output verification
+D052,sql,TRUE,3,2,1,grant permissions
+D052,security,TRUE,3,1,1,user access
+D052,database_schema,TRUE,3,1,1,schema awareness
+D053,testing,TRUE,4,2,2,manual testing procedures
+D053,data_quality,TRUE,3,2,1,failure simulation
+D053,etl_design,TRUE,3,1,1,job flow
+D054,sql,TRUE,3,2,1,select statement filtering
+D054,database_schema,TRUE,3,1,1,table knowledge
+D054,communication,TRUE,3,1,1,request clarity
+D055,sql,TRUE,3,1,1,create simple view
+D055,data_warehousing,TRUE,3,1,1,view purpose
+D056,documentation,TRUE,3,1,1,readme updates
+D056,git,TRUE,3,1,1,commit changes
+D057,linux,TRUE,3,1,1,shell command execution
+D057,devops,TRUE,3,1,1,script verification
+D058,data_cleaning,TRUE,3,2,1,manual correction
+D058,sql,TRUE,3,2,1,update/delete statements
+D058,data_quality,TRUE,3,1,1,consistency checking
+D059,python,TRUE,3,2,1,research methodology
+D059,learning,TRUE,3,2,1,new tools
+D059,documentation,TRUE,3,1,1,summary report
+D060,metadata_management,TRUE,3,1,1,tagging
+D060,data_governance,TRUE,3,1,1,policy adherence
+PMT01,Project Management (Scrum),TRUE,5,5,7,Annual planning
+PMT01,Risk Management,TRUE,5,5,6,High-level risk identification
+PMT01,Test Strategy & Planning,TRUE,4,4,5,QA scope integration
+PMT01,Documentation,TRUE,3,3,3,Project artifact drafting
+PMT02,Mobile Automation (Appium),TRUE,5,5,6,Framework architecture
+PMT02,Test Automation (Selenium),TRUE,4,4,5,Core framework concepts
+PMT02,Python Scripting,TRUE,3,3,3,Automation utilities
+PMT03,Manual Regression Testing,TRUE,5,4,4,Critical module coverage
+PMT03,Test Case Design,TRUE,4,3,3,Scenario mapping
+PMT03,Bug Tracking (Jira),TRUE,3,2,1,Defect logging
+PMT04,Performance Testing,TRUE,5,4,4,JMeter tool proficiency
+PMT04,API Testing (Postman),TRUE,4,3,3,Endpoint analysis
+PMT04,SQL & Database Testing,TRUE,3,3,3,Data corruption check
+PMT05,Risk Management,TRUE,5,5,7,Mitigation strategy design
+PMT05,Project Management (Scrum),TRUE,4,4,5,Integration with sprint backlog
+PMT05,Leadership/Mentoring,TRUE,3,4,4,Risk communication
+PMT06,Test Strategy & Planning,TRUE,5,4,4,Scope and exit criteria
+PMT06,Documentation,TRUE,4,3,3,Technical writing
+PMT06,Project Management (Scrum),TRUE,3,3,3,Planning tool usage
+PMT07,Test Automation (Selenium),TRUE,5,4,4,E2E script development
+PMT07,Test Case Design,TRUE,4,3,3,Test logic implementation
+PMT07,Python Scripting,TRUE,3,3,2,Helper functions
+PMT08,Project Management (Scrum),TRUE,5,5,6,Facilitation and leadership
+PMT08,Leadership/Mentoring,TRUE,4,4,5,Conflict resolution
+PMT09,Manual Functional Testing,TRUE,4,3,3,Security checklist execution
+PMT09,Security Testing Basics,TRUE,3,3,2,OWASP top 10 awareness
+PMT09,Bug Tracking (Jira),TRUE,3,2,1,Defect logging
+PMT10,SQL & Database Testing,TRUE,4,3,3,Data integrity queries
+PMT10,Manual Functional Testing,TRUE,3,2,2,Verification context
+PMT10,Basic Test Execution,TRUE,2,1,1,Quick checks
+PMT11,Test Automation (Selenium),TRUE,5,5,6,Code standards enforcement
+PMT11,Python Scripting,TRUE,4,4,5,Script comprehension
+PMT11,Test Strategy & Planning,TRUE,3,3,4,Test architecture review
+PMT12,Mobile Automation (Appium),TRUE,4,3,2,Device testing procedures
+PMT12,Manual Functional Testing,TRUE,3,2,2,UI/UX observation
+PMT12,Test Case Design,TRUE,2,2,1,Scenario mapping
+PMT13,Project Management (Scrum),TRUE,5,5,6,Retrospective techniques
+PMT13,Documentation,TRUE,4,3,3,Action item tracking
+PMT13,Leadership/Mentoring,TRUE,3,4,4,Team collaboration
+PMT14,Python Scripting,TRUE,5,4,4,Complex data generation
+PMT14,API Testing (Postman),TRUE,4,3,3,JSON structure knowledge
+PMT14,Test Automation (Selenium),TRUE,3,3,3,Script integration
+PMT15,Documentation,TRUE,4,3,3,Status report formatting
+PMT15,Project Management (Scrum),TRUE,3,3,2,Progress tracking
+PMT15,Communication,TRUE,3,3,3,Stakeholder updates
+PMT16,Manual Functional Testing,TRUE,4,3,3,New user flow complexity
+PMT16,Test Case Design,TRUE,3,2,2,Edge case documentation
+PMT16,Bug Tracking (Jira),TRUE,2,2,1,Defect logging
+PMT17,Test Automation (Selenium),TRUE,5,4,4,Debugging and bug fixing
+PMT17,Manual Functional Testing,TRUE,3,3,3,Reproduction verification
+PMT17,Bug Tracking (Jira),TRUE,3,3,2,Defect investigation
+PMT18,API Testing (Postman),TRUE,5,5,6,Contract testing architecture
+PMT18,Continuous Integration (CI/CD),TRUE,4,4,5,Pipeline setup
+PMT18,DevOps,TRUE,3,4,4,Container knowledge
+PMT19,Project Management (Scrum),TRUE,4,3,3,Presentation preparation
+PMT19,Documentation,TRUE,3,3,2,Summary compilation
+PMT19,Communication,TRUE,3,3,3,Stakeholder presentation
+PMT20,Bug Tracking (Jira),TRUE,5,4,4,Triage process knowledge
+PMT20,Project Management (Scrum),TRUE,4,3,3,Prioritization techniques
+PMT20,Leadership/Mentoring,TRUE,3,3,3,Decision making
+PMT21,Performance Testing,TRUE,4,3,3,Baseline metric generation
+PMT21,Documentation,TRUE,3,3,2,Report drafting
+PMT21,Test Strategy & Planning,TRUE,3,3,3,SLO/SLA knowledge
+PMT22,Mobile Automation (Appium),TRUE,3,2,2,Environment maintenance
+PMT22,DevOps,TRUE,3,2,1,Dependency management
+PMT22,Basic Test Execution,TRUE,2,1,0,Quick verification
+PMT23,Manual Functional Testing,TRUE,3,2,1,Cross-browser specifics
+PMT23,Basic Test Execution,TRUE,2,1,0,Quick verification
+PMT23,Test Case Design,TRUE,2,1,1,Checklist usage
+PMT24,Manual Functional Testing,TRUE,4,3,2,Input validation focus
+PMT24,Test Case Design,TRUE,3,2,2,Boundary conditions
+PMT24,Basic Test Execution,TRUE,2,1,1,Test run execution
+PMT25,Test Case Design,TRUE,4,3,3,Standardization principles
+PMT25,Documentation,TRUE,3,3,2,Template creation
+PMT25,Project Management (Scrum),TRUE,3,3,3,Process documentation
+PMT26,Test Strategy & Planning,TRUE,5,5,6,Requirements review
+PMT26,Project Management (Scrum),TRUE,4,4,5,Stakeholder management
+PMT26,Documentation,TRUE,3,3,4,Formal review notes
+PMT27,API Testing (Postman),TRUE,4,3,2,Manual verification
+PMT27,Manual Functional Testing,TRUE,3,2,1,Data correlation
+PMT27,Bug Tracking (Jira),TRUE,2,2,1,Defect logging
+PMT28,Bug Tracking (Jira),TRUE,4,3,3,Fix verification
+PMT28,Manual Functional Testing,TRUE,3,2,2,Retesting procedures
+PMT28,Documentation,TRUE,3,2,1,UAT defect tracking
+PMT29,Manual Functional Testing,TRUE,5,4,4,Exploratory techniques
+PMT29,Test Strategy & Planning,TRUE,4,3,3,Risk-based testing
+PMT29,Bug Tracking (Jira),TRUE,3,3,2,Session recording
+PMT30,Python Scripting,TRUE,5,5,6,Test framework development
+PMT30,API Testing (Postman),TRUE,4,4,5,Business logic coverage
+PMT30,Test Automation (Selenium),TRUE,3,4,4,Automation tool integration
+PMT31,Test Strategy & Planning,TRUE,5,5,7,Release criteria review
+PMT31,Project Management (Scrum),TRUE,4,4,6,Stakeholder sign-off
+PMT31,Documentation,TRUE,4,4,5,Final report generation
+PMT32,Documentation,TRUE,4,3,3,Data dictionary creation
+PMT32,SQL & Database Testing,TRUE,3,3,2,Data field knowledge
+PMT32,Project Management (Scrum),TRUE,3,3,3,Governance integration
+PMT33,Bug Tracking (Jira),TRUE,3,2,1,Defect detail documentation
+PMT33,Documentation,TRUE,2,1,0,Clarity of writing
+PMT34,Basic Test Execution,TRUE,2,1,0,Checklist adherence
+PMT34,Manual Functional Testing,TRUE,2,1,0,Critical path knowledge
+PMT35,Manual Functional Testing,TRUE,4,3,3,Permission matrix testing
+PMT35,Security Testing Basics,TRUE,3,2,2,Role-based access control (RBAC)
+PMT35,Bug Tracking (Jira),TRUE,2,2,1,Defect logging
+PMT36,Documentation,TRUE,3,2,1,Test case maintenance
+PMT36,Test Case Design,TRUE,3,2,1,Step refinement
+PMT37,Project Management (Scrum),TRUE,4,4,4,Daily triage process
+PMT37,Bug Tracking (Jira),TRUE,3,3,3,Priority setting
+PMT38,Manual Functional Testing,TRUE,3,2,1,Test execution skills
+PMT38,Basic Test Execution,TRUE,2,1,0,Following test plans
+PMT39,Documentation,TRUE,3,2,1,Artifact organization
+PMT39,Bug Tracking (Jira),TRUE,2,1,0,Defect linkage
+PMT40,Project Management (Scrum),TRUE,3,3,2,Report data compilation
+PMT40,Documentation,TRUE,3,2,1,Data visualization support
+PMT41,Manual Functional Testing,TRUE,2,1,0,UI observation
+PMT41,Documentation,TRUE,2,1,0,Grammar checking
+PMT42,Bug Tracking (Jira),TRUE,4,3,3,Custom field administration
+PMT42,Project Management (Scrum),TRUE,3,2,2,Process maintenance
+PMT43,Manual Functional Testing,TRUE,3,2,1,Priority execution
+PMT43,Basic Test Execution,TRUE,2,1,0,Adherence to P1 list
+PMT44,Mobile Automation (Appium),TRUE,3,2,2,Run results analysis
+PMT44,Continuous Integration (CI/CD),TRUE,2,1,1,Pipeline status checking
+PMT45,SQL & Database Testing,TRUE,3,1,0,Data entry accuracy
+PMT45,Manual Functional Testing,TRUE,2,1,0,Preparation support
+PMT46,Manual Functional Testing,TRUE,2,1,0,Basic browser compatibility
+PMT46,Basic Test Execution,TRUE,2,1,0,Quick verification
+PMT47,Bug Tracking (Jira),TRUE,3,2,1,Bug closure process
+PMT47,Manual Functional Testing,TRUE,2,1,0,Re-verification
+PMT48,Basic Test Execution,TRUE,2,1,0,Environment setup checklist
+PMT48,Manual Functional Testing,TRUE,2,1,0,Quick verification
+PMT49,Test Case Design,TRUE,3,1,0,Simple scenario design
+PMT49,Documentation,TRUE,2,1,0,Writing skills
+PMT50,Project Management (Scrum),TRUE,3,2,1,Backlog maintenance
+PMT50,Bug Tracking (Jira),TRUE,2,1,1,Status updating
+PMT01,Leadership/Mentoring,TRUE,3,4,4,Team Alignment
+PMT02,Mobile Automation (Appium),TRUE,3,4,4,Tool Configuration
+PMT03,Bug Tracking (Jira),TRUE,2,2,1,Defect Triage
+PMT04,Test Strategy & Planning,TRUE,3,3,3,Load Test Planning
+PMT05,Documentation,TRUE,3,3,4,Risk Register Maintenance
+PMT06,Communication,TRUE,3,3,3,Stakeholder Clarity
+PMT07,Python Scripting,TRUE,3,3,2,Automation Helper Functions
+PMT08,Documentation,TRUE,2,2,1,Meeting Minutes
+PMT09,Bug Tracking (Jira),TRUE,2,2,1,Defect Logging
+PMT10,Basic Test Execution,TRUE,2,1,1,Data Verification
+PMT11,Continuous Integration (CI/CD),TRUE,3,4,4,Pipeline Integration
+PMT12,Test Case Design,TRUE,2,2,1,Mobile Scenario Mapping
+PMT13,Leadership/Mentoring,TRUE,3,4,4,Post-Sprint Follow-up
+PMT14,Test Automation (Selenium),TRUE,3,3,3,Data Input Integration
+PMT15,Communication,TRUE,3,3,3,Stakeholder Reporting
+PMT16,Bug Tracking (Jira),TRUE,2,2,1,Defect Logging
+PMT17,Python Scripting,TRUE,3,3,3,Bug Isolation
+PMT18,DevOps,TRUE,3,4,4,Pipeline Deployment
+PMT19,Communication,TRUE,3,3,3,Demo Presentation Skills
+PMT20,Documentation,TRUE,3,3,3,RCA Support
+PMT21,Test Strategy & Planning,TRUE,3,3,3,Performance Metric Analysis
+PMT22,Basic Test Execution,TRUE,2,1,1,Environment Verification
+PMT23,Documentation,TRUE,2,1,1,Defect Logging
+PMT24,Basic Test Execution,TRUE,2,1,1,Test Run Logging
+QA001,Test Automation (Cypress),TRUE,5,4,4,E2E functional coverage
+QA001,Test Automation (Selenium),TRUE,4,3,3,Legacy script compatibility
+QA001,Continuous Integration (CI/CD),TRUE,4,3,2,Pipeline integration
+QA001,Test Strategy & Planning,TRUE,3,3,3,Test scope definition
+QA001,Python Scripting,TRUE,3,3,2,Framework helper functions
+QA002,Performance Testing (JMeter),TRUE,5,5,6,High concurrency simulation
+QA002,API Testing (Postman),TRUE,4,4,4,Endpoint knowledge
+QA002,Test Strategy & Planning,TRUE,4,4,5,Risk assessment
+QA002,SQL & Database Testing,TRUE,3,3,3,Data corruption check
+QA003,Manual Regression Testing,TRUE,5,3,3,Comprehensive test execution
+QA003,Test Case Design,TRUE,4,3,2,Edge case identification
+QA003,Bug Tracking (Jira),TRUE,3,2,1,Detailed bug reporting
+QA003,Documentation,TRUE,2,2,1,Test results logging
+QA004,API Testing (Postman),TRUE,5,4,4,Test script automation
+QA004,Python Scripting,TRUE,4,3,3,Automation utilities
+QA004,Manual Functional Testing,TRUE,3,2,1,Result verification
+QA004,Continuous Integration (CI/CD),TRUE,3,3,2,Pipeline execution
+QA005,Security Testing Basics,TRUE,5,5,6,Vulnerability identification
+QA005,Test Strategy & Planning,TRUE,4,4,4,Security test planning
+QA005,API Testing (Postman),TRUE,3,3,3,Endpoint analysis
+QA005,Documentation,TRUE,2,3,2,Vulnerability logging
+QA006,Documentation,TRUE,5,3,3,Test plan creation
+QA006,Test Strategy & Planning,TRUE,4,3,3,Traceability management
+QA006,Bug Tracking (Jira),TRUE,3,2,1,Defect analysis section
+QA007,Mobile Automation (Appium),TRUE,4,2,1,Basic device handling
+QA007,Manual Functional Testing,TRUE,3,2,1,Cross-device testing
+QA007,Test Case Design,TRUE,2,2,1,Observation documentation
+QA008,SQL & Database Testing,TRUE,5,4,4,Integrity verification queries
+QA008,Manual Functional Testing,TRUE,4,3,3,Data manipulation context
+QA008,Bug Tracking (Jira),TRUE,3,3,2,Error logging
+QA009,Test Strategy & Planning,TRUE,5,5,7,Unit test quality review
+QA009,Python Scripting,TRUE,4,4,5,Code comprehension
+QA009,Continuous Integration (CI/CD),TRUE,3,3,3,Pipeline structure
+QA009,Test Automation (Selenium),TRUE,3,4,4,Framework dependency
+QA010,Continuous Integration (CI/CD),TRUE,5,5,6,Pipeline setup and maintenance
+QA010,Test Automation (Cypress),TRUE,4,4,4,Test suite execution
+QA010,DevOps,TRUE,4,4,3,Gitlab/Jenkins knowledge
+QA011,Manual Functional Testing,TRUE,4,3,2,Detailed test execution
+QA011,Test Case Design,TRUE,3,2,1,Edge case documentation
+QA011,Bug Tracking (Jira),TRUE,3,2,1,Defect logging
+QA012,Test Case Design,TRUE,5,4,4,Comprehensive coverage
+QA012,Documentation,TRUE,4,3,3,Clarity and structure
+QA012,Test Strategy & Planning,TRUE,3,3,3,Test planning principles
+QA013,Manual Functional Testing,TRUE,3,2,1,Localization specifics
+QA013,Basic Test Execution,TRUE,3,1,0,Test execution ability
+QA013,Documentation,TRUE,2,1,0,Localization bug reporting
+QA014,Performance Testing (JMeter),TRUE,5,5,6,Long duration test setup
+QA014,Test Strategy & Planning,TRUE,4,4,5,Stability criteria definition
+QA014,API Testing (Postman),TRUE,3,3,3,Endpoint knowledge
+QA014,DevOps,TRUE,3,4,4,Environment monitoring
+QA015,Accessibility (A11y) Audit,TRUE,5,4,4,WCAG standards knowledge
+QA015,Manual Functional Testing,TRUE,4,3,3,Screen reader usage
+QA015,Documentation,TRUE,3,3,2,Audit reporting
+QA016,Manual Functional Testing,TRUE,4,3,2,Browser specific issues
+QA016,Basic Test Execution,TRUE,3,2,1,Multi-platform execution
+QA016,Test Case Design,TRUE,2,2,1,Test checklist usage
+QA017,SQL & Database Testing,TRUE,5,5,5,Stress test tool usage
+QA017,Performance Testing (JMeter),TRUE,4,4,4,Load generation
+QA017,Test Strategy & Planning,TRUE,4,4,5,Breaking point analysis
+QA017,DevOps,TRUE,3,4,4,Resource monitoring
+QA018,Bug Tracking (Jira),TRUE,5,4,3,Defect analysis and categorization
+QA018,Test Strategy & Planning,TRUE,4,3,3,Root cause analysis (RCA)
+QA018,Documentation,TRUE,4,3,2,Report generation
+QA018,Communication,TRUE,3,3,3,Stakeholder reporting
+QA019,Mobile Automation (Appium),TRUE,4,3,2,Environment setup
+QA019,Basic Test Execution,TRUE,3,2,1,Device management
+QA019,DevOps,TRUE,3,3,2,Emulator management
+QA020,Python Scripting,TRUE,4,3,2,Shell/Bash command knowledge
+QA020,Test Data Generation Script,TRUE,3,3,2,Volume data creation
+QA020,SQL & Database Testing,TRUE,3,3,2,Data verification
+QA021,Manual Functional Testing,TRUE,5,4,3,Usability principles
+QA021,Documentation,TRUE,4,3,2,Session recording and reporting
+QA021,Test Case Design,TRUE,3,3,2,Scenario documentation
+QA022,API Testing (Postman),TRUE,3,2,1,Basic API calls
+QA022,Basic Test Execution,TRUE,3,1,0,Automated execution setup
+QA022,Python Scripting,TRUE,2,2,1,Script integration
+QA023,Manual Functional Testing,TRUE,4,3,2,Exploratory techniques
+QA023,Test Case Design,TRUE,3,2,1,Session charting
+QA023,Bug Tracking (Jira),TRUE,3,2,1,Defect logging
+QA024,Test Automation (Selenium),TRUE,5,4,4,Debugging and maintenance
+QA024,Continuous Integration (CI/CD),TRUE,4,3,3,Pipeline troubleshooting
+QA024,Python Scripting,TRUE,3,3,2,Automation helpers
+QA024,DevOps,TRUE,3,3,3,Pipeline monitoring
+QA025,Security Testing Basics,TRUE,5,5,6,Header implementation knowledge
+QA025,API Testing (Postman),TRUE,4,4,4,Network request analysis
+QA025,DevOps,TRUE,3,3,3,Staging environment access
+QA025,Test Strategy & Planning,TRUE,3,4,4,Security sign-off
+QA026,API Testing (Postman),TRUE,4,3,3,Notification flows
+QA026,Manual Functional Testing,TRUE,3,2,2,Integration verification
+QA026,Test Case Design,TRUE,3,3,2,Notification scenario design
+QA027,Python Scripting,TRUE,5,4,3,Complex JSON structure
+QA027,Test Data Generation Script,TRUE,4,3,3,Data masking/anonymization
+QA027,API Testing (Postman),TRUE,3,3,3,Response verification
+QA028,Accessibility (A11y) Audit,TRUE,5,5,5,Remediation best practices
+QA028,Mobile Automation (Appium),TRUE,4,4,4,UI inspection
+QA028,Python Scripting,TRUE,3,3,3,Tooling knowledge
+QA028,Documentation,TRUE,3,3,2,Remediation tracking
+QA029,Documentation,TRUE,4,3,2,Test plan structure
+QA029,Test Case Design,TRUE,3,2,1,Test case relevance
+QA029,Bug Tracking (Jira),TRUE,3,3,2,Requirement linkage
+QA030,Manual Functional Testing,TRUE,4,3,2,Mobile browser specifics
+QA030,Mobile Automation (Appium),TRUE,3,2,1,Device usage
+QA030,Test Case Design,TRUE,3,2,2,Browser matrix coverage
+QA031,SQL & Database Testing,TRUE,5,4,4,Complex data setup scripts
+QA031,Test Case Design,TRUE,4,3,3,Scenario dependency
+QA031,Python Scripting,TRUE,3,3,3,Script automation
+QA032,Performance Testing (JMeter),TRUE,5,4,4,Baseline reporting metrics
+QA032,Test Strategy & Planning,TRUE,4,3,3,Service level objectives (SLO)
+QA032,Documentation,TRUE,3,3,2,Report generation
+QA033,Manual Functional Testing,TRUE,5,3,3,Internal system knowledge
+QA033,Documentation,TRUE,4,3,2,Requirement coverage
+QA033,Test Case Design,TRUE,3,2,2,Security awareness
+QA033,Bug Tracking (Jira),TRUE,3,3,2,Defect logging
+QA034,SQL & Database Testing,TRUE,5,5,6,Query optimization techniques
+QA034,Performance Testing (JMeter),TRUE,4,4,4,Impact assessment
+QA034,Database Stress Testing,TRUE,3,3,3,Concurrency issues
+QA034,Test Strategy & Planning,TRUE,3,4,4,Optimization review
+QA035,API Testing (Postman),TRUE,5,5,5,Contract testing frameworks
+QA035,Continuous Integration (CI/CD),TRUE,4,4,4,Automated test execution
+QA035,Python Scripting,TRUE,3,3,3,Test logic scripting
+QA035,DevOps,TRUE,3,3,3,Pipeline integration
+QA036,Mobile Automation (Appium),TRUE,5,4,3,iOS SDK/version compatibility
+QA036,Test Automation (Cypress),TRUE,4,3,2,Automation architecture
+QA036,Continuous Integration (CI/CD),TRUE,3,3,2,Pipeline integration
+QA037,Bug Tracking (Jira),TRUE,4,3,2,Fix verification process
+QA037,Manual Functional Testing,TRUE,3,2,1,Retesting process
+QA037,Documentation,TRUE,3,3,2,UAT defect closure
+QA038,Python Scripting,TRUE,5,4,4,Regular expression/parsing
+QA038,Continuous Integration (CI/CD),TRUE,4,3,3,Log management systems
+QA038,DevOps,TRUE,3,3,3,Log analysis integration
+QA039,Documentation,TRUE,5,4,3,Test case lifecycle management
+QA039,Test Case Design,TRUE,4,3,2,Test relevance assessment
+QA039,Bug Tracking (Jira),TRUE,3,3,2,Defect linkage
+QA040,Manual Functional Testing,TRUE,3,2,1,Priority execution
+QA040,Basic Test Execution,TRUE,3,1,0,Adherence to steps
+QA040,Bug Tracking (Jira),TRUE,2,2,1,Defect logging
+QA041,Bug Tracking (Jira),TRUE,4,3,2,High-quality reporting
+QA041,Documentation,TRUE,3,2,1,Reproduction steps clarity
+QA041,Manual Functional Testing,TRUE,3,2,1,Reproduction skills
+QA042,SQL & Database Testing,TRUE,3,2,1,Simple data checks
+QA042,Basic Test Execution,TRUE,3,1,0,Verification speed
+QA042,Documentation,TRUE,2,1,0,Result logging
+QA043,Manual Functional Testing,TRUE,3,2,1,UI stability observation
+QA043,Basic Test Execution,TRUE,3,1,0,Cross-platform execution
+QA043,Mobile Automation (Appium),TRUE,2,1,1,Device interaction
+QA044,Documentation,TRUE,3,1,0,Data entry accuracy
+QA044,Basic Test Execution,TRUE,3,1,0,Following simple procedures
+QA044,Bug Tracking (Jira),TRUE,2,1,0,Data logging
+QA045,Manual Functional Testing,TRUE,3,2,1,Critical path validation
+QA045,Basic Test Execution,TRUE,3,1,0,Speed and efficiency
+QA045,Test Case Design,TRUE,2,1,0,Checklist usage
+QA046,Test Case Design,TRUE,3,1,0,Simple scenario design
+QA046,Documentation,TRUE,3,1,0,Clear writing
+QA046,Manual Functional Testing,TRUE,2,1,0,Requirement review
+QA047,Manual Functional Testing,TRUE,3,2,1,Deployment environment checks
+QA047,Basic Test Execution,TRUE,3,1,0,Initial pass execution
+QA047,DevOps,TRUE,2,1,1,Deployment awareness
+QA048,API Testing (Postman),TRUE,3,1,0,Tool usage
+QA048,Basic Test Execution,TRUE,3,1,0,Endpoint list checking
+QA048,Documentation,TRUE,2,1,0,Result logging
+QA049,Bug Tracking (Jira),TRUE,3,2,1,Screenshot annotation
+QA049,Documentation,TRUE,3,2,1,Clarity of visual aids
+QA049,Manual Functional Testing,TRUE,2,1,1,Reproduction steps
+QA050,Basic Test Execution,TRUE,3,1,0,Focused execution
+QA050,Manual Functional Testing,TRUE,3,1,0,Following steps accurately
+QA050,Test Case Design,TRUE,2,1,0,Test step adherence
+QA051,Test Automation (Selenium),TRUE,3,2,1,Manual result verification
+QA051,Basic Test Execution,TRUE,3,1,0,Attention to detail
+QA051,Test Automation (Cypress),TRUE,2,2,1,Automation context
+QA052,Documentation,TRUE,3,1,0,Grammar and spelling
+QA052,Manual Functional Testing,TRUE,3,1,0,Observing UI elements
+QA052,Test Case Design,TRUE,2,1,0,UI standards knowledge
+QA053,Bug Tracking (Jira),TRUE,3,2,1,Status verification
+QA053,Manual Functional Testing,TRUE,3,2,1,Retesting skills
+QA053,Documentation,TRUE,2,2,1,Closure notes
+QA054,Security Testing Basics,TRUE,4,3,2,Checklist execution
+QA054,Manual Functional Testing,TRUE,3,2,1,Observation skills
+QA054,API Testing (Postman),TRUE,2,2,1,Endpoint checking
+QA055,Documentation,TRUE,3,2,1,Procedure updating
+QA055,Test Case Design,TRUE,3,2,1,Step clarification
+QA055,Bug Tracking (Jira),TRUE,2,2,1,Defect linkage
+QA056,Basic Test Execution,TRUE,3,1,0,Data input accuracy
+QA056,Manual Functional Testing,TRUE,3,1,0,Boundary value testing
+QA056,Test Case Design,TRUE,2,1,0,Data point awareness
+QA057,Documentation,TRUE,4,3,2,Reporting standards
+QA057,Bug Tracking (Jira),TRUE,3,2,1,Format consistency
+QA057,Test Strategy & Planning,TRUE,3,3,2,Process review
+QA058,Python Scripting,TRUE,5,4,3,Code review principles
+QA058,Manual Functional Testing,TRUE,4,3,2,Contextual understanding
+QA058,Test Automation (Selenium),TRUE,3,3,3,Automation context
+QA059,Manual Functional Testing,TRUE,3,2,1,Unscripted testing ability
+QA059,Basic Test Execution,TRUE,3,1,0,Time management
+QA059,Bug Tracking (Jira),TRUE,2,2,1,Exploratory logging
+QA060,Documentation,TRUE,3,2,1,Compilation skills
+QA060,Bug Tracking (Jira),TRUE,3,2,1,Known issues tracking
+QA060,Manual Functional Testing,TRUE,2,1,1,Issue verification

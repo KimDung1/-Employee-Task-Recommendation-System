@@ -1,0 +1,69 @@
+{
+  "success": true,
+  "task_id": "TASK_20251124_011336",
+  "task_title": "Payment System Microservice",
+  "timestamp": "2025-11-24T01:13:39.695462",
+  "recommendations": [
+    {
+      "rank": 1,
+      "employee_id": "FP01",
+      "employee_name": "Chris Evans",
+      "predicted_relevance": 4.583974426707009,
+      "department": "Frontend Engineering",
+      "role_level": 5,
+      "experience_years": 7,
+      "available_hours": 12,
+      "avg_rating": 4.8,
+      "explanation": "Không thể tạo lời giải thích do lỗi hệ thống: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+    },
+    {
+      "rank": 2,
+      "employee_id": "FP02",
+      "employee_name": "Sarah Connor",
+      "predicted_relevance": 4.583974426707009,
+      "department": "Frontend Engineering",
+      "role_level": 5,
+      "experience_years": 7,
+      "available_hours": 15,
+      "avg_rating": 4.7,
+      "explanation": "Không thể tạo lời giải thích do lỗi hệ thống: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+    },
+    {
+      "rank": 3,
+      "employee_id": "FP03",
+      "employee_name": "Jason Lee",
+      "predicted_relevance": 4.579652350165424,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 6,
+      "available_hours": 18,
+      "avg_rating": 4.6,
+      "explanation": "Không thể tạo lời giải thích do lỗi hệ thống: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+    },
+    {
+      "rank": 4,
+      "employee_id": "FP04",
+      "employee_name": "Tran Duc Bo",
+      "predicted_relevance": 4.524970948293872,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 5,
+      "available_hours": 20,
+      "avg_rating": 4.5,
+      "explanation": "Không thể tạo lời giải thích do lỗi hệ thống: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+    },
+    {
+      "rank": 5,
+      "employee_id": "FP06",
+      "employee_name": "Hoang Manh",
+      "predicted_relevance": 4.507007662922393,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 5,
+      "available_hours": 25,
+      "avg_rating": 4.4,
+      "explanation": "Không thể tạo lời giải thích do lỗi hệ thống: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+    }
+  ],
+  "total_recommendations": 5
+}

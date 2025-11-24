@@ -1,0 +1,129 @@
+{
+  "success": true,
+  "task_id": "TASK_20251124_134815",
+  "task_title": "Payment System Microservice",
+  "timestamp": "2025-11-24T13:52:05.879398",
+  "recommendations": [
+    {
+      "rank": 1,
+      "employee_id": "B004",
+      "employee_name": "Pham Thanh Long",
+      "predicted_relevance": 3.218623829868498,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 12,
+      "available_hours": 52,
+      "avg_rating": 4.8,
+      "explanation": "Chắc chắn rồi. Dưới đây là phân tích và đề xuất phân công nhân sự cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n*   **Chuyên môn kỹ thuật sâu rộng:** Với 12 năm kinh nghiệm và là chuyên gia Backend (Level 5), anh Long hoàn toàn làm chủ stack công nghệ yêu cầu (Java, Spring Boot, Microservices). Kinh nghiệm thực tế của anh đảm bảo khả năng xây dựng một hệ thống ổn định và hiệu suất cao.\n*   **Năng lực xử lý hệ thống phức tạp:** Task có độ phức tạp 8/10 và thuộc domain payment trọng yếu. Cấp độ Senior cùng rating gần như tuyệt đối (4.8/5) là minh chứng cho khả năng giải quyết các bài toán khó, đòi hỏi độ tin cậy và bảo mật cao.\n*   **Mức độ tương thích cao:** Điểm phù hợp 3.21 do AI dự đoán phản ánh sự tương thích mạnh mẽ giữa kinh nghiệm dày dặn của anh Long và các yêu cầu cốt lõi của task. Anh có đủ năng lực và thời gian (52h/tuần) để hoàn thành task 100 giờ đúng deadline mà không cần giám sát nhiều.\n\n### ⚠️ Điều cần lưu ý\n*   **Tính chất quan trọng của Domain:** Domain Payment có rủi ro cao, đòi hỏi sự cẩn trọng tối đa trong thiết kế và triển khai để tránh các sai sót về tài chính hoặc bảo mật.\n*   **Khối lượng công việc:** Dù thời gian khả dụng dồi dào, cần xác nhận anh Long không đang vướng các task ưu tiên cao khác có thể gây ảnh hưởng đến sự tập trung cho nhiệm vụ này.\n\n### 💡 Khuyến nghị\n*   Giao toàn quyền cho anh Long chủ động thực thi, nhưng cần có một buổi review kiến trúc với Tech Lead/Principal Engineer để đảm bảo giải pháp tối ưu và an toàn nhất trước khi bắt đầu code."
+    },
+    {
+      "rank": 2,
+      "employee_id": "B003",
+      "employee_name": "Le Hoang Nam",
+      "predicted_relevance": 3.215815817015105,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 11,
+      "available_hours": 44,
+      "avg_rating": 4.9,
+      "explanation": "Chắc chắn rồi, đây là phân tích và đề xuất phân công cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n\n*   **Chuyên môn sâu và khớp kỹ năng:** Anh Lê Hoàng Nam có 11 năm kinh nghiệm và thuộc bộ phận Backend Engineering, hoàn toàn trùng khớp với domain của task. Các kỹ năng yêu cầu (Java, Spring Boot, Microservices, MySQL) là nền tảng trong kinh nghiệm dày dặn của một kỹ sư cấp độ 5.\n*   **Hiệu suất và độ tin cậy cao:** Với rating trung bình 4.9/5, anh Nam đã chứng tỏ được năng lực hoàn thành xuất sắc các nhiệm vụ được giao. Đối với một task quan trọng và phức tạp (8/10) như hệ thống thanh toán, sự tin cậy và chất lượng là yếu tố tiên quyết.\n*   **Phù hợp với kiến trúc phức tạp:** Điểm phù hợp dự đoán cao (3.21) cho thấy hệ thống AI đã phân tích và ghi nhận các dự án trong quá khứ của anh Nam có liên quan mật thiết đến kiến trúc microservices và xử lý logic nghiệp vụ phức tạp, đảm bảo anh có thể tự chủ triển khai task này.\n*   **Đảm bảo tiến độ:** Với 44 giờ khả dụng mỗi tuần, anh có đủ năng lực và thời gian để hoàn thành task 100 giờ này đúng deadline (2025-12-15) mà không cần thêm người hỗ trợ.\n\n### ⚠️ Điều cần lưu ý\n\n*   Do tính phức tạp cao và yêu cầu bảo mật nghiêm ngặt của hệ thống thanh toán, cần đảm bảo anh Nam có thể tập trung hoàn toàn vào task này, tránh bị phân tâm bởi các công việc khác.\n\n### 💡 Khuyến nghị\n\n*   Tổ chức một buổi họp kickoff để làm rõ các yêu cầu nghiệp vụ và tiêu chuẩn bảo mật. Giao toàn quyền thực thi cho anh Nam và sắp xếp một senior khác thực hiện code review chéo để đảm bảo chất lượng cao nhất cho module quan trọng này."
+    },
+    {
+      "rank": 3,
+      "employee_id": "B002",
+      "employee_name": "Tran Quang Minh",
+      "predicted_relevance": 3.140344782679042,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 10,
+      "available_hours": 62,
+      "avg_rating": 4.7,
+      "explanation": "Chắc chắn rồi, đây là phân tích và đề xuất phân công nhân sự cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n*   **Kinh nghiệm và Kỹ năng tương thích tuyệt đối:** Với 10 năm kinh nghiệm chuyên sâu về Java, Spring Boot và kiến trúc Microservices, anh Trần Quang Minh hoàn toàn đáp ứng các yêu cầu kỹ thuật cốt lõi. Kinh nghiệm này đảm bảo khả năng xây dựng một hệ thống thanh toán ổn định và có khả năng mở rộng.\n*   **Năng lực xử lý task phức tạp:** Cấp độ Senior (Level 5) cùng rating hiệu suất cao (4.7/5) là minh chứng cho thấy anh Minh có đủ năng lực để xử lý các task có độ phức tạp cao (8/10) và yêu cầu độ tin cậy lớn như hệ thống thanh toán, đảm bảo chất lượng và tiến độ.\n*   **Sự phù hợp đã được kiểm chứng:** Điểm phù hợp dự đoán cao (3.14) phản ánh sự tương thích mạnh mẽ giữa profile của anh Minh (thuộc bộ phận Backend Engineering) và bản chất của task (domain `backend`, `payment`). Điều này cho thấy hệ thống ghi nhận anh đã có kinh nghiệm thực chiến với các dự án tương tự.\n\n### ⚠️ Điều cần lưu ý\n*   **Quản lý khối lượng công việc:** Task này chiếm khối lượng công việc lớn (100 giờ) và có độ ưu tiên cao. Dù giờ khả dụng của anh Minh rất cao (62 giờ/tuần), cần đảm bảo anh có thể tập trung hoàn toàn để tránh rủi ro về deadline.\n\n### 💡 Khuyến nghị\n*   Giao toàn quyền thiết kế và triển khai cho anh Minh. Do tính chất quan trọng của hệ thống, nên sắp xếp một buổi review kiến trúc (architecture review) với một Senior Engineer khác để đảm bảo giải pháp tối ưu và an toàn."
+    },
+    {
+      "rank": 4,
+      "employee_id": "B001",
+      "employee_name": "Nguyen Van An",
+      "predicted_relevance": 3.1137082271385266,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 9,
+      "available_hours": 58,
+      "avg_rating": 4.8,
+      "explanation": "### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n*   **Chuyên môn sâu & Khớp kỹ năng trực tiếp:** Với 9 năm kinh nghiệm backend, anh Nguyễn Văn An có nền tảng vững chắc về **Java, Spring Boot, và Microservices**. Đây là các kỹ năng cốt lõi, khớp chính xác với yêu cầu kỹ thuật của task, đảm bảo khả năng xây dựng một hệ thống thanh toán hiệu suất cao và ổn định.\n*   **Đủ năng lực xử lý task phức tạp:** Task có độ phức tạp 8/10 và mức ưu tiên cao, đòi hỏi một kỹ sư giàu kinh nghiệm. Cấp độ 5 và rating 4.8/5 chứng tỏ anh An có khả năng tự chủ, đưa ra quyết định kiến trúc đúng đắn và xử lý các vấn đề phức tạp một cách hiệu quả.\n*   **Độ tin cậy và khả năng hoàn thành đúng hạn:** Với 100 giờ ước tính, thời gian khả dụng lên tới 58 giờ/tuần của anh An cung cấp một vùng đệm an toàn để hoàn thành task trước deadline (15/12). Điểm phù hợp dự đoán cao (3.11) cũng xác nhận dựa trên dữ liệu lịch sử rằng anh là lựa chọn tối ưu cho các task có tính chất tương tự.\n\n### ⚠️ Điều cần lưu ý\n*   **Quản lý khối lượng công việc:** Mặc dù thời gian khả dụng cao là một lợi thế, cần theo dõi để tránh tình trạng quá tải và đảm bảo chất lượng công việc luôn ở mức cao nhất.\n*   **Yêu cầu nghiệp vụ đặc thù:** Domain \"payment\" thường có các quy tắc nghiệp vụ và yêu cầu bảo mật nghiêm ngặt. Cần đảm bảo anh An được cung cấp đầy đủ tài liệu về quy trình thanh toán và các tiêu chuẩn bảo mật liên quan.\n\n### 💡 Khuyến nghị\n*   Giao toàn quyền cho anh An thiết kế và triển khai, đồng thời sắp xếp một buổi review kiến trúc với một Senior Engineer khác để đảm bảo giải pháp tối ưu và an toàn cho một module quan trọng như hệ thống thanh toán."
+    },
+    {
+      "rank": 5,
+      "employee_id": "B005",
+      "employee_name": "Vo Dang Khoa",
+      "predicted_relevance": 3.0321548915441547,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 10,
+      "available_hours": 65,
+      "avg_rating": 4.6,
+      "explanation": "Chắc chắn rồi, đây là phân tích và đề xuất phân công nhân sự cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n*   **Chuyên môn sâu và tương thích tuyệt đối:** Với 10 năm kinh nghiệm và cấp độ Senior (Level 5) trong lĩnh vực Backend, anh Võ Đăng Khoa sở hữu chuyên môn vững vàng về `Java`, `Spring Boot` và kiến trúc `Microservices`, đáp ứng chính xác các yêu cầu kỹ thuật của task.\n*   **Năng lực xử lý các hệ thống phức tạp:** Task có độ phức tạp cao (8/10) và thuộc domain thanh toán, đòi hỏi sự tin cậy và bảo mật. Kinh nghiệm dày dặn và rating hiệu suất cao (4.6/5) của anh Khoa là bảo chứng cho khả năng xây dựng các hệ thống trọng yếu, ổn định.\n*   **Cam kết và đảm bảo tiến độ:** Với số giờ khả dụng mỗi tuần lên đến 65 giờ, anh Khoa có đủ năng lực và thời gian để tập trung hoàn thành task 100 giờ này đúng deadline, đặc biệt khi đây là một task có độ ưu tiên cao.\n*   **Dữ liệu AI xác thực:** Điểm phù hợp dự đoán cao (3.03) cho thấy hệ thống đã phân tích và nhận định rằng hồ sơ năng lực, kinh nghiệm thực tế và lịch sử dự án của anh Khoa hoàn toàn phù hợp với các yêu cầu của task này.\n\n### ⚠️ Điều cần lưu ý\n*   Task đòi hỏi sự tập trung cao do tính chất quan trọng và độ phức tạp. Cần đảm bảo anh Khoa không bị phân tâm bởi các công việc khác trong thời gian thực hiện để giữ vững tiến độ.\n\n### 💡 Khuyến nghị\n*   Giao toàn quyền thiết kế và triển khai cho anh Khoa. Do tính chất quan trọng của module thanh toán, nên bố trí một Senior Engineer khác thực hiện code review chéo để đảm bảo chất lượng và bảo mật tốt nhất."
+    },
+    {
+      "rank": 6,
+      "employee_id": "B007",
+      "employee_name": "Do Thanh Phuc",
+      "predicted_relevance": 3.025532102378083,
+      "department": "Backend Engineering",
+      "role_level": 4,
+      "experience_years": 7,
+      "available_hours": 82,
+      "avg_rating": 4.4,
+      "explanation": "Chắc chắn rồi. Dưới đây là phân tích và đề xuất phân công nhân sự cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n- **Chuyên môn sâu và khớp kỹ năng:** Với 7 năm kinh nghiệm và là Kỹ sư Backend Cấp 4, anh Phúc có chuyên môn vững vàng về Java, Spring Boot và kiến trúc Microservices, đáp ứng chính xác các yêu cầu kỹ thuật cốt lõi của task.\n- **Năng lực xử lý task phức tạp:** Task có độ phức tạp cao (8/10) và thuộc domain thanh toán trọng yếu, đòi hỏi sự tin cậy. Kinh nghiệm dày dặn và rating hiệu suất xuất sắc (4.4/5) cho thấy anh Phúc có khả năng xử lý các bài toán nghiệp vụ phức tạp và đảm bảo chất lượng sản phẩm.\n- **Đảm bảo tiến độ dự án:** Điểm phù hợp dự đoán cao (3.02) cho thấy hệ thống đã xác thực sự tương thích dựa trên lịch sử dự án. Kết hợp với số giờ khả dụng lớn (82 giờ/tuần), anh có đủ năng lực và thời gian để hoàn thành task 100 giờ này đúng deadline.\n\n### ⚠️ Điều cần lưu ý\n- **Quản lý workload:** Mặc dù giờ khả dụng cao, cần theo dõi và quản lý khối lượng công việc để tránh quá tải, đảm bảo hiệu suất bền vững.\n- **Yêu cầu bảo mật:** Domain thanh toán có nhiều quy chuẩn bảo mật đặc thù (ví dụ: PCI DSS). Cần đảm bảo anh Phúc được cung cấp đầy đủ thông tin về các yêu cầu này.\n\n### 💡 Khuyến nghị\n- Do tính chất quan trọng của hệ thống thanh toán, nên sắp xếp một Kỹ sư Cấp 4 khác hoặc Tech Lead thực hiện peer review (đánh giá chéo) cho các phần logic xử lý giao dịch quan trọng."
+    },
+    {
+      "rank": 7,
+      "employee_id": "B006",
+      "employee_name": "Ho Tien Dat",
+      "predicted_relevance": 3.007604930021474,
+      "department": "Backend Engineering",
+      "role_level": 4,
+      "experience_years": 8,
+      "available_hours": 72,
+      "avg_rating": 4.5,
+      "explanation": "Chắc chắn rồi. Dưới đây là phân tích và đề xuất phân công cho task `Payment System Microservice`.\n\n---\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n- **Chuyên môn và kinh nghiệm vượt trội:** Với 8 năm kinh nghiệm và cấp độ Senior (Level 4), anh Hồ Tiến Đạt hoàn toàn nắm vững các công nghệ yêu cầu như Java, Spring Boot và Microservices. Kinh nghiệm này đảm bảo anh có khả năng thiết kế một hệ thống thanh toán ổn định, bảo mật và hiệu năng cao, phù hợp với độ phức tạp (8/10) của task.\n- **Độ tin cậy và hiệu suất đã được chứng minh:** Rating trung bình 4.5/5 cho thấy anh Đạt là một nhân viên hiệu suất cao, luôn giao sản phẩm chất lượng. Đối với một microservice quan trọng và ưu tiên cao như hệ thống thanh toán, sự tin cậy này là yếu tố then chốt để đảm bảo dự án thành công.\n- **Phù hợp với năng lực lõi:** Task này thuộc domain backend và microservices, là lĩnh vực chuyên môn chính của anh Đạt. Điểm phù hợp dự đoán cao (3.0076) từ hệ thống AI cũng xác nhận rằng hồ sơ và các dự án thành công trong quá khứ của anh có sự tương quan mạnh mẽ với các yêu cầu của task này.\n- **Nguồn lực và thời gian đảm bảo:** Với thời gian khả dụng 72 giờ/tuần, anh Đạt có đủ năng lực để hoàn thành task ước tính 100 giờ trước deadline (2025-12-15) mà không bị quá tải.\n\n### ⚠️ Điều cần lưu ý\n- **Tính chất phức tạp của Domain:** Mặc dù có kỹ thuật tốt, hệ thống thanh toán đòi hỏi kiến thức nghiệp vụ đặc thù (luồng giao dịch, xử lý lỗi, đối soát). Cần đảm bảo anh Đạt được cung cấp đầy đủ tài liệu và thông tin về nghiệp vụ.\n- **Yêu cầu bảo mật cao:** Task liên quan đến thanh toán cần tuân thủ các tiêu chuẩn bảo mật nghiêm ngặt. Cần có bước review riêng về security cho các phần xử lý nhạy cảm.\n\n### 💡 Khuyến nghị\n- Giao toàn quyền thực thi cho anh Đạt, đồng thời sắp xếp một Senior Engineer khác thực hiện code review chéo cho các module quan trọng (transaction, security) để đảm bảo chất lượng và giảm thiểu rủi ro."
+    },
+    {
+      "rank": 8,
+      "employee_id": "B010",
+      "employee_name": "Le Dinh Thang",
+      "predicted_relevance": 2.8760077052167854,
+      "department": "Backend Engineering",
+      "role_level": 2,
+      "experience_years": 3,
+      "available_hours": 118,
+      "avg_rating": 3.8,
+      "explanation": "Chắc chắn rồi. Dưới đây là phân tích và đề xuất phân công cho nhân viên Lê Đình Thắng.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n- **Khớp kỹ năng chuyên môn:** Điểm phù hợp dự đoán cao (2.87) cho thấy hệ thống đã xác định anh Thắng có kinh nghiệm thực tế với các công nghệ lõi của task như **Java, Spring Boot, và kiến trúc Microservices**, hoàn toàn đáp ứng yêu cầu kỹ thuật.\n- **Kinh nghiệm và cấp độ phù hợp:** Với 3 năm kinh nghiệm và ở cấp độ Level 2 trong bộ phận Backend, anh có nền tảng vững chắc để xử lý một microservice có độ phức tạp cao (8/10) và yêu cầu tính ổn định như hệ thống thanh toán.\n- **Năng lực và sự tin cậy:** Rating trung bình 3.8/5 chứng tỏ hiệu suất làm việc ổn định và đáng tin cậy. Thời gian khả dụng dồi dào (118 giờ/tuần) đảm bảo anh có thể tập trung toàn lực để hoàn thành task (ước tính 100 giờ) đúng deadline.\n\n### ⚠️ Điều cần lưu ý\n- Do tính chất quan trọng của hệ thống thanh toán, cần đảm bảo anh Thắng hiểu rõ các yêu cầu về bảo mật (security) và xử lý giao dịch (transaction management) để tránh các rủi ro tiềm ẩn.\n\n### 💡 Khuyến nghị\n- Giao task cho anh Thắng và sắp xếp một Senior Engineer thực hiện code review kỹ lưỡng ở các giai đoạn quan trọng, đặc biệt là phần logic xử lý giao dịch để đảm bảo chất lượng cao nhất."
+    },
+    {
+      "rank": 9,
+      "employee_id": "B008",
+      "employee_name": "Nguyen Huu Tai",
+      "predicted_relevance": 2.840048827939982,
+      "department": "Backend Engineering",
+      "role_level": 2,
+      "experience_years": 2,
+      "available_hours": 112,
+      "avg_rating": 3.9,
+      "explanation": "Chắc chắn rồi, đây là phân tích và đề xuất phân công nhân sự cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n\n*   **So khớp kỹ năng và kinh nghiệm:** Anh Nguyễn Hữu Tài có 2 năm kinh nghiệm trong bộ phận Backend, hoàn toàn phù hợp với các công nghệ yêu cầu như `Java`, `Spring Boot`, `MySQL`, và `Microservices`. Đây là những kỹ năng cốt lõi cho vị trí và cấp độ của anh.\n*   **Mức độ phù hợp với độ phức tạp:** Task có độ phức tạp 8/10, là một thử thách phù hợp cho nhân viên Cấp độ 2 (Level 2). Nhiệm vụ này vừa giúp anh phát huy năng lực hiện có, vừa là cơ hội để phát triển kỹ năng xử lý các hệ thống nghiệp vụ quan trọng.\n*   **Hiệu suất và độ tin cậy:** Với rating trung bình 3.9/5, anh Tài đã chứng tỏ được hiệu suất làm việc tốt và ổn định. Năng lực này rất quan trọng cho một task có độ ưu tiên cao, yêu cầu sự chính xác và tin cậy như hệ thống thanh toán.\n*   **Logic từ điểm phù hợp:** Điểm dự đoán 2.84 cho thấy sự tương thích tốt về mặt kỹ thuật. Mặc dù điểm số không tuyệt đối, nó phản ánh đúng năng lực của một nhân viên Level 2 đối với một task phức tạp, đòi hỏi sự giám sát nhất định nhưng hoàn toàn trong khả năng hoàn thành.\n\n### ⚠️ Điều cần lưu ý\n\n*   **Tính đặc thù của domain:** Hệ thống thanh toán yêu cầu kiến thức chuyên sâu về xử lý giao dịch, bảo mật và các quy trình tài chính. Anh Tài có thể cần thêm thời gian để nghiên cứu hoặc cần sự tư vấn về mặt nghiệp vụ.\n*   **Khối lượng công việc:** Task ước tính 100 giờ là một khối lượng công việc đáng kể, cần theo dõi tiến độ chặt chẽ để đảm bảo không ảnh hưởng đến deadline.\n\n### 💡 Khuyến nghị\n\n*   Phân công một Senior Engineer để review kiến trúc ban đầu và thực hiện code review định kỳ cho các module quan trọng (xử lý giao dịch, bảo mật) nhằm đảm bảo chất lượng và giảm thiểu rủi ro."
+    },
+    {
+      "rank": 10,
+      "employee_id": "C001",
+      "employee_name": "Le Minh Quan",
+      "predicted_relevance": 2.833335802614965,
+      "department": "Cybersecurity",
+      "role_level": 5,
+      "experience_years": 7,
+      "available_hours": 55,
+      "avg_rating": 4.8,
+      "explanation": "Chắc chắn rồi, đây là phân tích và đề xuất phân công nhân sự cho task được yêu cầu.\n\n***\n\n### Payment System Microservice\n\n### 💪 Lý do nhân viên phù hợp\n\n*   **Chuyên môn kỹ thuật và kinh nghiệm vượt trội:** Với 7 năm kinh nghiệm và ở cấp độ Senior (Level 5), anh Lê Minh Quân có chuyên môn sâu về kiến trúc Microservices, Java và Spring Boot. Nền tảng này hoàn toàn đáp ứng các yêu cầu kỹ thuật cốt lõi để xây dựng một hệ thống phức tạp (8/10).\n*   **Kiến thức về bảo mật là lợi thế chiến lược:** Anh Quân thuộc bộ phận An ninh mạng (Cybersecurity), một lợi thế cực lớn cho task xử lý thanh toán. Hệ thống này đòi hỏi tiêu chuẩn bảo mật và mã hóa cao, và kinh nghiệm của anh sẽ đảm bảo dịch vụ được xây dựng an toàn, tin cậy ngay từ đầu.\n*   **Hiệu suất và độ tin cậy cao:** Rating trung bình 4.8/5 chứng tỏ anh là một nhân sự có hiệu suất làm việc xuất sắc và đáng tin cậy. Kết hợp với số giờ khả dụng lớn (55 giờ/tuần), anh có đủ năng lực và thời gian để hoàn thành task quan trọng này đúng deadline.\n*   **Tính logic của điểm phù hợp:** Điểm phù hợp được củng cố bởi sự giao thoa hoàn hảo giữa kỹ năng backend cứng, kinh nghiệm xử lý hệ thống phức tạp, và đặc biệt là chuyên môn bảo mật — yếu tố sống còn của một dịch vụ thanh toán.\n\n### ⚠️ Điều cần lưu ý\n\n*   Đây là task có độ phức tạp và khối lượng công việc lớn (100 giờ), đòi hỏi sự tập trung cao độ và có thể cần giảm bớt các nhiệm vụ khác của anh Quân trong thời gian này.\n*   Cần đảm bảo anh được cung cấp đầy đủ tài liệu về quy trình nghiệp vụ thanh toán và API của các bên thứ ba (nếu có) để tránh sai sót.\n\n### 💡 Khuyến nghị\n\n*   Giao toàn quyền thực thi cho anh Quân. Do tính chất quan trọng của hệ thống, nên bố trí một Senior Engineer khác thực hiện code review chéo để đảm bảo chất lượng và an toàn ở mức cao nhất."
+    }
+  ],
+  "total_recommendations": 10
+}

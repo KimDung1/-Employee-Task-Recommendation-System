@@ -1,0 +1,61 @@
+{
+  "task_id": "TEST_001",
+  "task_title": "Payment System Microservice",
+  "recommendations": [
+    {
+      "rank": 1,
+      "employee_id": "B003",
+      "employee_name": "Le Hoang Nam",
+      "predicted_relevance": 4.738137827660203,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 11,
+      "available_hours": 44,
+      "avg_rating": 4.9
+    },
+    {
+      "rank": 2,
+      "employee_id": "B004",
+      "employee_name": "Pham Thanh Long",
+      "predicted_relevance": 4.605711195746961,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 12,
+      "available_hours": 52,
+      "avg_rating": 4.8
+    },
+    {
+      "rank": 3,
+      "employee_id": "B002",
+      "employee_name": "Tran Quang Minh",
+      "predicted_relevance": 4.547408199892492,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 10,
+      "available_hours": 62,
+      "avg_rating": 4.7
+    },
+    {
+      "rank": 4,
+      "employee_id": "FP04",
+      "employee_name": "Tran Duc Bo",
+      "predicted_relevance": 4.539464799792802,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 5,
+      "available_hours": 20,
+      "avg_rating": 4.5
+    },
+    {
+      "rank": 5,
+      "employee_id": "B001",
+      "employee_name": "Nguyen Van An",
+      "predicted_relevance": 4.537332839652787,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 9,
+      "available_hours": 58,
+      "avg_rating": 4.8
+    }
+  ]
+}

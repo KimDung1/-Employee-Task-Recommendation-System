@@ -1,0 +1,2501 @@
+task_id,employee_id,relevance_score,actual_hours,quality_rating,role_on_task
+T001,B001,5,35,5,Lead Developer
+T001,B003,4,30,5,Architect
+T001,B006,4,25,4,Backend Developer
+T001,B008,3,20,3,Junior Developer
+T001,B010,3,18,3,Assistant Developer
+T002,B002,5,30,5,Lead Developer
+T002,B004,4,25,5,Security Specialist
+T002,B007,4,20,4,Backend Developer
+T002,B009,3,15,3,Junior Developer
+T002,B011,3,12,3,Assistant Developer
+T003,B003,5,35,5,Lead Developer
+T003,B005,4,30,4,Backend Developer
+T003,B001,4,25,5,System Designer
+T003,B008,3,20,3,Junior Developer
+T003,B010,3,15,3,Assistant Developer
+T004,B006,5,20,4,Lead Developer
+T004,B004,4,18,5,Database Specialist
+T004,B007,4,16,4,Backend Developer
+T004,B009,3,12,3,Junior Developer
+T004,B011,3,10,3,Assistant Developer
+T005,B007,5,18,4,Lead Developer
+T005,B002,4,16,4,Security Specialist
+T005,B005,4,14,4,Backend Developer
+T005,B008,3,10,3,Junior Developer
+T005,B010,3,8,3,Assistant Developer
+T006,B004,5,25,5,Lead Developer
+T006,B001,4,22,5,Architect
+T006,B006,4,20,4,Backend Developer
+T006,B009,3,15,3,Junior Developer
+T006,B011,3,12,3,Assistant Developer
+T007,B005,5,22,4,Lead Developer
+T007,B003,4,20,5,DevOps Specialist
+T007,B007,4,18,4,Backend Developer
+T007,B010,3,12,3,Junior Developer
+T007,B008,3,10,3,Assistant Developer
+T008,B001,5,25,5,Lead Developer
+T008,B004,4,22,5,Security Architect
+T008,B002,4,20,4,Backend Developer
+T008,B009,3,15,3,Junior Developer
+T008,B011,3,12,3,Assistant Developer
+T009,B006,5,15,4,Lead Developer
+T009,B003,4,14,5,Cache Specialist
+T009,B005,4,12,4,Backend Developer
+T009,B010,3,8,3,Junior Developer
+T009,B008,3,6,3,Assistant Developer
+T010,B008,4,12,3,Lead Developer
+T010,B009,3,10,3,Documentation Specialist
+T010,B010,3,8,3,Backend Developer
+T010,B011,3,6,3,Assistant Developer
+T010,B007,3,5,4,Reviewer
+T011,B002,5,30,5,Lead Developer
+T011,B004,4,25,5,Database Architect
+T011,B001,4,22,5,System Designer
+T011,B006,4,20,4,Backend Developer
+T011,B009,3,15,3,Junior Developer
+T012,B005,5,20,4,Lead Developer
+T012,B003,4,18,5,Messaging Specialist
+T012,B007,4,16,4,Backend Developer
+T012,B010,3,12,3,Junior Developer
+T012,B011,3,10,3,Assistant Developer
+T013,B006,4,15,4,Lead Developer
+T013,B002,4,14,4,Monitoring Specialist
+T013,B004,4,12,5,Architect
+T013,B008,3,10,3,Junior Developer
+T013,B009,3,8,3,Assistant Developer
+T014,B003,5,25,5,Lead Developer
+T014,B001,4,20,5,Security Expert
+T014,B005,4,18,4,Backend Developer
+T014,B007,4,16,4,Security Developer
+T014,B010,3,12,3,Junior Developer
+T015,B004,5,22,5,Lead Developer
+T015,B002,4,18,4,Performance Tester
+T015,B006,4,16,4,Backend Developer
+T015,B008,3,12,3,Junior Developer
+T015,B011,3,10,3,Assistant Developer
+T016,B008,4,15,3,Lead Developer
+T016,B009,3,12,3,Refactoring Specialist
+T016,B010,3,10,3,Backend Developer
+T016,B011,3,8,3,Assistant Developer
+T016,B007,3,6,4,Code Reviewer
+T017,B010,4,15,3,Lead Developer
+T017,B011,3,12,3,Testing Specialist
+T017,B008,3,10,3,Backend Developer
+T017,B009,3,8,3,Assistant Developer
+T017,B006,3,6,4,Quality Assurance
+T018,B007,4,12,4,Lead Developer
+T018,B005,3,10,4,Versioning Specialist
+T018,B003,3,8,5,Architect
+T018,B010,3,6,3,Backend Developer
+T018,B008,3,5,3,Assistant Developer
+T019,B006,4,18,4,Lead Developer
+T019,B004,4,16,5,Database Specialist
+T019,B002,4,14,4,Backend Developer
+T019,B008,3,10,3,Junior Developer
+T019,B009,3,8,3,Assistant Developer
+T020,B009,3,10,3,Lead Developer
+T020,B011,3,8,3,Error Handling Specialist
+T020,B008,3,6,3,Backend Developer
+T020,B010,3,5,3,Assistant Developer
+T020,B007,3,4,4,Reviewer
+T021,B001,4,20,5,Lead Developer
+T021,B006,4,18,4,Backend Developer
+T021,B003,4,16,5,Architect
+T021,B008,3,12,3,Junior Developer
+T021,B010,3,10,3,Assistant Developer
+T022,B002,4,18,4,Lead Developer
+T022,B007,4,16,4,Search Specialist
+T022,B005,4,14,4,Backend Developer
+T022,B009,3,10,3,Junior Developer
+T022,B011,3,8,3,Assistant Developer
+T023,B003,4,22,5,Lead Developer
+T023,B005,4,20,4,Notification Specialist
+T023,B001,4,18,5,System Designer
+T023,B010,3,14,3,Junior Developer
+T023,B008,3,12,3,Assistant Developer
+T024,B004,5,18,5,Lead Developer
+T024,B001,4,15,5,Payment Specialist
+T024,B002,4,14,4,Backend Developer
+T024,B009,3,10,3,Junior Developer
+T024,B011,3,8,3,Assistant Developer
+T025,B006,4,15,4,Lead Developer
+T025,B007,4,14,4,Analytics Specialist
+T025,B005,4,12,4,Backend Developer
+T025,B010,3,8,3,Junior Developer
+T025,B008,3,6,3,Assistant Developer
+T026,B007,4,16,4,Lead Developer
+T026,B004,4,14,5,Storage Specialist
+T026,B003,4,12,5,Architect
+T026,B008,3,10,3,Junior Developer
+T026,B009,3,8,3,Assistant Developer
+T027,B009,3,10,3,Lead Developer
+T027,B011,3,8,3,Logging Specialist
+T027,B008,3,6,3,Backend Developer
+T027,B010,3,5,3,Assistant Developer
+T027,B006,3,4,4,Reviewer
+T028,B001,5,25,5,Lead Developer
+T028,B003,4,20,5,Gateway Architect
+T028,B004,4,18,5,Security Specialist
+T028,B006,4,16,4,Backend Developer
+T028,B009,3,12,3,Junior Developer
+T029,B002,5,30,5,Lead Developer
+T029,B004,5,25,5,Database Architect
+T029,B001,4,22,5,System Designer
+T029,B003,4,20,5,Infrastructure Specialist
+T029,B007,4,18,4,Backend Developer
+T030,B005,4,18,4,Lead Developer
+T030,B007,4,16,4,Messaging Specialist
+T030,B002,4,14,4,Backend Developer
+T030,B010,3,10,3,Junior Developer
+T030,B011,3,8,3,Assistant Developer
+T031,B006,4,14,4,Lead Developer
+T031,B003,4,12,5,Session Specialist
+T031,B005,4,10,4,Backend Developer
+T031,B008,3,8,3,Junior Developer
+T031,B009,3,6,3,Assistant Developer
+T032,B008,3,8,3,Lead Developer
+T032,B009,3,6,3,Health Check Specialist
+T032,B010,3,5,3,Backend Developer
+T032,B011,3,4,3,Assistant Developer
+T032,B007,3,3,4,Reviewer
+T033,B007,4,16,4,Lead Developer
+T033,B005,4,14,4,Configuration Specialist
+T033,B003,4,12,5,Architect
+T033,B010,3,8,3,Junior Developer
+T033,B008,3,6,3,Assistant Developer
+T034,B006,4,18,4,Lead Developer
+T034,B004,4,16,5,Data Specialist
+T034,B002,4,14,4,Backend Developer
+T034,B011,3,10,3,Junior Developer
+T034,B009,3,8,3,Assistant Developer
+T035,B003,4,20,5,Lead Developer
+T035,B001,4,18,5,Security Expert
+T035,B005,4,16,4,Backend Developer
+T035,B007,4,14,4,Audit Specialist
+T035,B010,3,10,3,Junior Developer
+T036,B004,4,22,5,Lead Developer
+T036,B002,4,20,4,Batch Specialist
+T036,B006,4,18,4,Backend Developer
+T036,B008,3,12,3,Junior Developer
+T036,B011,3,10,3,Assistant Developer
+T037,B005,4,16,4,Lead Developer
+T037,B007,4,14,4,Throttling Specialist
+T037,B003,4,12,5,Architect
+T037,B010,3,8,3,Junior Developer
+T037,B009,3,6,3,Assistant Developer
+T038,B006,4,14,4,Lead Developer
+T038,B004,4,12,5,Validation Specialist
+T038,B002,4,10,4,Backend Developer
+T038,B008,3,8,3,Junior Developer
+T038,B011,3,6,3,Assistant Developer
+T039,B001,5,25,5,Lead Developer
+T039,B003,5,22,5,Discovery Architect
+T039,B004,4,20,5,Infrastructure Specialist
+T039,B006,4,18,4,Backend Developer
+T039,B009,3,12,3,Junior Developer
+T040,B002,4,18,4,Lead Developer
+T040,B004,4,16,5,Resilience Specialist
+T040,B001,4,14,5,System Designer
+T040,B007,4,12,4,Backend Developer
+T040,B010,3,8,3,Junior Developer
+T041,B003,5,23,5,Lead Developer
+T041,B001,4,20,5,Infrastructure Specialist
+T041,B004,4,18,5,Load Balancer Expert
+T041,B002,4,16,4,Backend Developer
+T041,B006,4,14,4,Network Specialist
+T042,B004,5,28,5,Lead Developer
+T042,B002,4,25,4,Database Specialist
+T042,B001,4,22,5,System Architect
+T042,B003,4,20,5,Replication Expert
+T042,B007,4,18,4,Backend Developer
+T043,B006,4,14,4,Lead Developer
+T043,B005,4,12,4,Cache Specialist
+T043,B003,4,10,5,Performance Expert
+T043,B008,3,8,3,Junior Developer
+T043,B010,3,6,3,Assistant Developer
+T044,B009,3,10,3,Lead Developer
+T044,B011,3,8,3,Mocking Specialist
+T044,B008,3,6,3,Backend Developer
+T044,B010,3,5,3,Assistant Developer
+T044,B007,3,4,4,Reviewer
+T045,B005,4,20,4,Lead Developer
+T045,B007,4,18,4,Monitoring Specialist
+T045,B004,4,16,5,Performance Expert
+T045,B002,4,14,4,Backend Developer
+T045,B009,3,10,3,Junior Developer
+T046,B008,3,8,3,Lead Developer
+T046,B009,3,6,3,Cleanup Specialist
+T046,B010,3,5,3,Backend Developer
+T046,B011,3,4,3,Assistant Developer
+T046,B006,3,3,4,Reviewer
+T047,B006,4,16,4,Lead Developer
+T047,B005,4,14,4,Testing Specialist
+T047,B003,4,12,5,Quality Architect
+T047,B010,3,8,3,Junior Developer
+T047,B008,3,6,3,Assistant Developer
+T048,B007,4,18,4,Lead Developer
+T048,B004,4,16,5,Database Specialist
+T048,B002,4,14,4,Backend Developer
+T048,B005,4,12,4,Indexing Expert
+T048,B009,3,8,3,Junior Developer
+T049,B004,4,20,5,Lead Developer
+T049,B002,4,18,4,Logging Specialist
+T049,B003,4,16,5,Architect
+T049,B006,4,14,4,Backend Developer
+T049,B010,3,10,3,Junior Developer
+T050,B003,4,16,5,Lead Developer
+T050,B001,4,14,5,Error Tracking Expert
+T050,B005,4,12,4,Backend Developer
+T050,B007,4,10,4,Monitoring Specialist
+T050,B008,3,8,3,Junior Developer
+T051,B002,5,22,5,Lead Developer
+T051,B004,5,20,5,Security Specialist
+T051,B001,4,18,5,Security Architect
+T051,B003,4,16,5,API Security Expert
+T051,B006,4,14,4,Backend Developer
+T052,B006,4,18,4,Lead Developer
+T052,B007,4,16,4,Database Monitor
+T052,B004,4,14,5,Database Expert
+T052,B002,4,12,4,Backend Developer
+T052,B009,3,8,3,Junior Developer
+T053,B008,3,10,3,Lead Developer
+T053,B009,3,8,3,Backup Specialist
+T053,B010,3,6,3,Backend Developer
+T053,B011,3,5,3,Assistant Developer
+T053,B007,3,4,4,Reviewer
+T054,B005,4,16,4,Lead Developer
+T054,B003,4,14,5,Analytics Expert
+T054,B001,4,12,5,System Designer
+T054,B010,3,8,3,Junior Developer
+T054,B008,3,6,3,Assistant Developer
+T055,B003,5,30,5,Lead Developer
+T055,B001,5,28,5,Mesh Architect
+T055,B004,5,26,5,Infrastructure Expert
+T055,B002,4,24,4,Backend Developer
+T055,B006,4,22,4,Service Specialist
+T056,B004,5,26,5,Lead Developer
+T056,B002,4,24,4,Database Specialist
+T056,B001,4,22,5,System Architect
+T056,B003,4,20,5,Partitioning Expert
+T056,B007,4,18,4,Backend Developer
+T057,B009,3,8,3,Lead Developer
+T057,B011,3,6,3,Documentation Specialist
+T057,B008,3,5,3,Backend Developer
+T057,B010,3,4,3,Assistant Developer
+T057,B005,3,3,4,Reviewer
+T058,B005,4,20,4,Lead Developer
+T058,B007,4,18,4,Profiling Specialist
+T058,B003,4,16,5,Performance Expert
+T058,B001,4,14,5,System Analyst
+T058,B010,3,10,3,Junior Developer
+T059,B006,4,16,4,Lead Developer
+T059,B004,4,14,5,Database Expert
+T059,B002,4,12,4,Connection Specialist
+T059,B008,3,8,3,Junior Developer
+T059,B009,3,6,3,Assistant Developer
+T060,B007,4,14,4,Lead Developer
+T060,B005,4,12,4,Cache Specialist
+T060,B003,4,10,5,Performance Expert
+T060,B010,3,8,3,Junior Developer
+T060,B011,3,6,3,Assistant Developer
+T061,B002,4,12,4,Lead Developer
+T061,B004,4,10,5,Security Specialist
+T061,B001,4,8,5,Security Architect
+T061,B006,4,6,4,Backend Developer
+T061,B008,3,5,3,Junior Developer
+T062,B003,5,25,5,Lead Developer
+T062,B001,5,22,5,Security Expert
+T062,B004,5,20,5,Encryption Specialist
+T062,B002,4,18,4,Backend Developer
+T062,B005,4,16,4,Database Security
+T063,B005,4,18,4,Lead Developer
+T063,B006,4,16,4,Testing Specialist
+T063,B003,4,14,5,Performance Expert
+T063,B002,4,12,4,Load Testing
+T063,B009,3,8,3,Junior Developer
+T064,B008,3,8,3,Lead Developer
+T064,B009,3,6,3,Logging Specialist
+T064,B010,3,5,3,Backend Developer
+T064,B011,3,4,3,Assistant Developer
+T064,B007,3,3,4,Reviewer
+T065,B007,4,12,4,Lead Developer
+T065,B005,4,10,4,Validation Specialist
+T065,B003,4,8,5,API Expert
+T065,B006,4,6,4,Backend Developer
+T065,B008,3,5,3,Junior Developer
+T066,B004,4,16,5,Lead Developer
+T066,B002,4,14,4,Security Specialist
+T066,B001,4,12,5,Encryption Expert
+T066,B003,4,10,5,Backup Security
+T066,B007,4,8,4,Backend Developer
+T067,B001,5,22,5,Lead Developer
+T067,B003,5,20,5,Performance Specialist
+T067,B004,4,18,5,API Expert
+T067,B002,4,16,4,Backend Developer
+T067,B005,4,14,4,Optimization Specialist
+T068,B006,4,12,4,Lead Developer
+T068,B005,4,10,4,Health Specialist
+T068,B003,4,8,5,Monitoring Expert
+T068,B007,4,6,4,Backend Developer
+T068,B010,3,5,3,Junior Developer
+T069,B007,4,18,4,Lead Developer
+T069,B004,4,16,5,Database Expert
+T069,B002,4,14,4,Query Specialist
+T069,B008,3,10,3,Junior Developer
+T069,B009,3,8,3,Assistant Developer
+T070,B009,3,10,3,Lead Developer
+T070,B011,3,8,3,Documentation Specialist
+T070,B008,3,6,3,Backend Developer
+T070,B010,3,5,3,Assistant Developer
+T070,B005,3,4,4,Reviewer
+T071,B005,4,16,4,Lead Developer
+T071,B002,4,14,4,Monitoring Specialist
+T071,B003,4,12,5,Kafka Expert
+T071,B006,4,10,4,Backend Developer
+T071,B009,3,8,3,Junior Developer
+T072,B006,4,14,4,Lead Developer
+T072,B004,4,12,5,Database Expert
+T072,B002,4,10,4,Connection Specialist
+T072,B010,3,8,3,Junior Developer
+T072,B008,3,6,3,Assistant Developer
+T073,B007,4,12,4,Lead Developer
+T073,B005,4,10,4,Error Handling Specialist
+T073,B003,4,8,5,API Expert
+T073,B001,4,6,5,System Designer
+T073,B010,3,5,3,Junior Developer
+T074,B003,4,16,5,Lead Developer
+T074,B001,4,14,5,Logging Specialist
+T074,B005,4,12,4,Backend Developer
+T074,B007,4,10,4,Service Expert
+T074,B008,3,8,3,Junior Developer
+T075,B004,5,25,5,Lead Developer
+T075,B002,4,22,4,Database Specialist
+T075,B001,4,20,5,Performance Architect
+T075,B003,4,18,5,Tuning Expert
+T075,B006,4,16,4,Backend Developer
+T076,B001,4,20,5,Lead Developer
+T076,B003,4,18,5,Security Tester
+T076,B004,4,16,5,Security Expert
+T076,B002,4,14,4,Testing Specialist
+T076,B005,4,12,4,Backend Developer
+T077,B006,4,14,4,Lead Developer
+T077,B007,4,12,4,Configuration Specialist
+T077,B003,4,10,5,Architect
+T077,B005,4,8,4,Backend Developer
+T077,B009,3,6,3,Junior Developer
+T078,B005,4,18,4,Lead Developer
+T078,B004,4,16,5,Database Expert
+T078,B002,4,14,4,Migration Specialist
+T078,B010,3,10,3,Junior Developer
+T078,B008,3,8,3,Assistant Developer
+T079,B008,4,8,3,Lead Developer
+T079,B009,3,6,3,CRUD Specialist
+T079,B010,3,5,3,Backend Developer
+T079,B011,3,4,3,Assistant Developer
+T079,B007,3,3,4,Reviewer
+T080,B009,4,10,3,Lead Developer
+T080,B008,3,8,3,Formatting Specialist
+T080,B010,3,6,3,Backend Developer
+T080,B011,3,5,3,Assistant Developer
+T080,B006,3,4,4,Reviewer
+T081,B010,4,12,3,Lead Developer
+T081,B009,3,10,3,Auth Specialist
+T081,B008,3,8,3,Backend Developer
+T081,B011,3,6,3,Assistant Developer
+T081,B005,3,5,4,Reviewer
+T082,B011,4,8,3,Lead Developer
+T082,B010,3,6,3,File Specialist
+T082,B009,3,5,3,Backend Developer
+T082,B008,3,4,3,Assistant Developer
+T082,B007,3,3,4,Reviewer
+T083,B008,3,5,3,Lead Developer
+T083,B009,3,4,3,Health Specialist
+T083,B010,3,3,3,Backend Developer
+T083,B011,3,2,3,Assistant Developer
+T083,B006,3,2,4,Reviewer
+T084,B009,4,10,3,Lead Developer
+T084,B008,3,8,3,Configuration Specialist
+T084,B010,3,6,3,Backend Developer
+T084,B011,3,5,3,Assistant Developer
+T084,B005,3,4,4,Reviewer
+T085,B010,4,8,3,Lead Developer
+T085,B009,3,6,3,Validation Specialist
+T085,B008,3,5,3,Backend Developer
+T085,B011,3,4,3,Assistant Developer
+T085,B007,3,3,4,Reviewer
+T086,B011,3,5,3,Lead Developer
+T086,B010,3,4,3,Logging Specialist
+T086,B009,3,3,3,Backend Developer
+T086,B008,3,2,3,Assistant Developer
+T086,B006,3,2,4,Reviewer
+T087,B008,4,10,3,Lead Developer
+T087,B009,3,8,3,Mock Data Specialist
+T087,B010,3,6,3,Backend Developer
+T087,B011,3,5,3,Assistant Developer
+T087,B005,3,4,4,Reviewer
+T088,B009,4,8,3,Lead Developer
+T088,B008,3,6,3,Error Handling Specialist
+T088,B010,3,5,3,Backend Developer
+T088,B011,3,4,3,Assistant Developer
+T088,B007,3,3,4,Reviewer
+T089,B010,4,12,3,Lead Developer
+T089,B009,3,10,3,Export Specialist
+T089,B008,3,8,3,Backend Developer
+T089,B011,3,6,3,Assistant Developer
+T089,B006,3,5,4,Reviewer
+T090,B011,4,10,3,Lead Developer
+T090,B010,3,8,3,Preferences Specialist
+T090,B009,3,6,3,Backend Developer
+T090,B008,3,5,3,Assistant Developer
+T090,B005,3,4,4,Reviewer
+T091,B008,4,8,3,Lead Developer
+T091,B009,3,6,3,Template Specialist
+T091,B010,3,5,3,Backend Developer
+T091,B011,3,4,3,Assistant Developer
+T091,B007,3,3,4,Reviewer
+T092,B009,4,10,3,Lead Developer
+T092,B008,3,8,3,Ratelimit Specialist
+T092,B010,3,6,3,Backend Developer
+T092,B011,3,5,3,Assistant Developer
+T092,B006,3,4,4,Reviewer
+T093,B010,4,8,3,Lead Developer
+T093,B009,3,6,3,Cleanup Specialist
+T093,B008,3,5,3,Backend Developer
+T093,B011,3,4,3,Assistant Developer
+T093,B007,3,3,4,Reviewer
+T094,B011,3,5,3,Lead Developer
+T094,B010,3,4,3,Validation Specialist
+T094,B009,3,3,3,Backend Developer
+T094,B008,3,2,3,Assistant Developer
+T094,B006,3,2,4,Reviewer
+T095,B008,4,8,3,Lead Developer
+T095,B009,3,6,3,Documentation Specialist
+T095,B010,3,5,3,Backend Developer
+T095,B011,3,4,3,Assistant Developer
+T095,B005,3,3,4,Reviewer
+T096,B009,4,12,3,Lead Developer
+T096,B008,3,10,3,Import Specialist
+T096,B010,3,8,3,Backend Developer
+T096,B011,3,6,3,Assistant Developer
+T096,B007,3,5,4,Reviewer
+T097,B010,4,10,3,Lead Developer
+T097,B009,3,8,3,Session Specialist
+T097,B008,3,6,3,Backend Developer
+T097,B011,3,5,3,Assistant Developer
+T097,B006,3,4,4,Reviewer
+T098,B011,4,8,3,Lead Developer
+T098,B010,3,6,3,Response Specialist
+T098,B009,3,5,3,Backend Developer
+T098,B008,3,4,3,Assistant Developer
+T098,B005,3,3,4,Reviewer
+T099,B008,3,5,3,Lead Developer
+T099,B009,3,4,3,Logging Specialist
+T099,B010,3,3,3,Backend Developer
+T099,B011,3,2,3,Assistant Developer
+T099,B007,3,2,4,Reviewer
+T100,B009,4,8,3,Lead Developer
+T100,B008,3,6,3,Validation Specialist
+T100,B010,3,5,3,Backend Developer
+T100,B011,3,4,3,Assistant Developer
+T100,B006,3,3,4,Reviewer
+T101,B010,4,10,3,Lead Developer
+T101,B009,3,8,3,Backup Specialist
+T101,B008,3,6,3,Backend Developer
+T101,B011,3,5,3,Assistant Developer
+T101,B005,3,4,4,Reviewer
+T102,B011,4,12,3,Lead Developer
+T102,B010,3,10,3,Testing Specialist
+T102,B009,3,8,3,Backend Developer
+T102,B008,3,6,3,Assistant Developer
+T102,B007,3,5,4,Reviewer
+T103,B008,4,10,3,Lead Developer
+T103,B009,3,8,3,Roles Specialist
+T103,B010,3,6,3,Backend Developer
+T103,B011,3,5,3,Assistant Developer
+T103,B006,3,4,4,Reviewer
+T104,B009,4,8,3,Lead Developer
+T104,B008,3,6,3,Filtering Specialist
+T104,B010,3,5,3,Backend Developer
+T104,B011,3,4,3,Assistant Developer
+T104,B005,3,3,4,Reviewer
+T105,B010,4,10,3,Lead Developer
+T105,B009,3,8,3,Pagination Specialist
+T105,B008,3,6,3,Backend Developer
+T105,B011,3,5,3,Assistant Developer
+T105,B007,3,4,4,Reviewer
+T106,B011,4,12,3,Lead Developer
+T106,B010,3,10,3,Backup Specialist
+T106,B009,3,8,3,Backend Developer
+T106,B008,3,6,3,Assistant Developer
+T106,B006,3,5,4,Reviewer
+T107,B008,4,8,3,Lead Developer
+T107,B009,3,6,3,Error Logging Specialist
+T107,B010,3,5,3,Backend Developer
+T107,B011,3,4,3,Assistant Developer
+T107,B005,3,3,4,Reviewer
+T108,B009,4,10,3,Lead Developer
+T108,B008,3,8,3,Validation Specialist
+T108,B010,3,6,3,Backend Developer
+T108,B011,3,5,3,Assistant Developer
+T108,B007,3,4,4,Reviewer
+T109,B010,4,8,3,Lead Developer
+T109,B009,3,6,3,Transformation Specialist
+T109,B008,3,5,3,Backend Developer
+T109,B011,3,4,3,Assistant Developer
+T109,B006,3,3,4,Reviewer
+T110,B011,4,12,3,Lead Developer
+T110,B010,3,10,3,Profile Specialist
+T110,B009,3,8,3,Backend Developer
+T110,B008,3,6,3,Assistant Developer
+T110,B005,3,5,4,Reviewer
+T111,B008,4,10,3,Lead Developer
+T111,B009,3,8,3,Security Specialist
+T111,B010,3,6,3,Backend Developer
+T111,B011,3,5,3,Assistant Developer
+T111,B007,3,4,4,Reviewer
+T112,B009,4,8,3,Lead Developer
+T112,B008,3,6,3,Query Specialist
+T112,B010,3,5,3,Backend Developer
+T112,B011,3,4,3,Assistant Developer
+T112,B006,3,3,4,Reviewer
+T113,B010,4,10,3,Lead Developer
+T113,B009,3,8,3,Storage Specialist
+T113,B008,3,6,3,Backend Developer
+T113,B011,3,5,3,Assistant Developer
+T113,B005,3,4,4,Reviewer
+T114,B011,4,12,3,Lead Developer
+T114,B010,3,10,3,Monitoring Specialist
+T114,B009,3,8,3,Backend Developer
+T114,B008,3,6,3,Assistant Developer
+T114,B007,3,5,4,Reviewer
+T115,B008,4,8,3,Lead Developer
+T115,B009,3,6,3,Validation Specialist
+T115,B010,3,5,3,Backend Developer
+T115,B011,3,4,3,Assistant Developer
+T115,B006,3,3,4,Reviewer
+T116,B009,4,10,3,Lead Developer
+T116,B008,3,8,3,Authentication Specialist
+T116,B010,3,6,3,Backend Developer
+T116,B011,3,5,3,Assistant Developer
+T116,B005,3,4,4,Reviewer
+T117,B010,4,8,3,Lead Developer
+T117,B009,3,6,3,Documentation Specialist
+T117,B008,3,5,3,Backend Developer
+T117,B011,3,4,3,Assistant Developer
+T117,B007,3,3,4,Reviewer
+T118,B011,4,12,3,Lead Developer
+T118,B010,3,10,3,Maintenance Specialist
+T118,B009,3,8,3,Backend Developer
+T118,B008,3,6,3,Assistant Developer
+T118,B006,3,5,4,Reviewer
+T119,B008,4,10,3,Lead Developer
+T119,B009,3,8,3,Error Handling Specialist
+T119,B010,3,6,3,Backend Developer
+T119,B011,3,5,3,Assistant Developer
+T119,B005,3,4,4,Reviewer
+T120,B009,4,8,3,Lead Developer
+T120,B008,3,6,3,Response Specialist
+T120,B010,3,5,3,Backend Developer
+T120,B011,3,4,3,Assistant Developer
+T120,B007,3,3,4,Reviewer
+TF001,FP01,5,24,5,Tech Lead
+TF001,FP02,4,19,4,Feature Implementer
+TF001,FP03,4,9,4,Code Auditor
+TF001,FP04,4,7,4,Reviewer/Mentor
+TF001,FJ01,4,5,3,Trainee/Shadow
+TF002,FP02,5,22,5,Tech Lead
+TF002,FP03,4,16,5,Feature Implementer
+TF002,FP04,5,9,5,Code Auditor
+TF002,FP05,5,5,5,Reviewer/Mentor
+TF002,FJ02,4,6,3,Trainee/Shadow
+TF003,FP03,4,23,5,Tech Lead
+TF003,FP04,4,17,4,Feature Implementer
+TF003,FP05,4,9,4,Code Auditor
+TF003,FP06,5,8,5,Reviewer/Mentor
+TF003,FJ03,3,6,4,Trainee/Shadow
+TF004,FP04,4,25,5,Tech Lead
+TF004,FP05,5,18,4,Feature Implementer
+TF004,FP06,4,10,5,Code Auditor
+TF004,FP01,4,7,4,Reviewer/Mentor
+TF004,FJ04,3,7,3,Trainee/Shadow
+TF005,FP05,5,20,5,Tech Lead
+TF005,FP06,5,16,5,Feature Implementer
+TF005,FP01,4,9,5,Code Auditor
+TF005,FP02,5,8,4,Reviewer/Mentor
+TF005,FJ01,3,8,4,Trainee/Shadow
+TF006,FP06,5,22,5,Tech Lead
+TF006,FP01,5,18,5,Feature Implementer
+TF006,FP02,5,12,5,Code Auditor
+TF006,FP03,4,6,4,Reviewer/Mentor
+TF006,FJ02,3,7,4,Trainee/Shadow
+TF007,FP01,5,25,5,Tech Lead
+TF007,FP02,5,20,5,Feature Implementer
+TF007,FP03,5,10,5,Code Auditor
+TF007,FP04,4,7,4,Reviewer/Mentor
+TF007,FJ03,4,5,4,Trainee/Shadow
+TF008,FP02,5,17,4,Tech Lead
+TF008,FP03,5,15,5,Feature Implementer
+TF008,FP04,5,8,5,Code Auditor
+TF008,FP05,4,6,4,Reviewer/Mentor
+TF008,FJ04,3,8,3,Trainee/Shadow
+TF009,FP03,5,15,5,Tech Lead
+TF009,FP04,5,12,5,Feature Implementer
+TF009,FP05,5,9,5,Code Auditor
+TF009,FP06,5,5,5,Reviewer/Mentor
+TF009,FJ01,3,6,4,Trainee/Shadow
+TF010,FP04,5,12,5,Tech Lead
+TF010,FP05,5,10,5,Feature Implementer
+TF010,FP06,5,6,5,Code Auditor
+TF010,FP01,4,7,4,Reviewer/Mentor
+TF010,FJ02,4,7,3,Trainee/Shadow
+TF011,FP05,5,20,5,Tech Lead
+TF011,FP06,5,16,5,Feature Implementer
+TF011,FP01,4,11,5,Code Auditor
+TF011,FP02,5,7,5,Reviewer/Mentor
+TF011,FJ03,3,6,4,Trainee/Shadow
+TF012,FP06,5,10,5,Tech Lead
+TF012,FP01,5,18,5,Feature Implementer
+TF012,FP02,5,9,5,Code Auditor
+TF012,FP03,4,7,4,Reviewer/Mentor
+TF012,FJ04,3,8,3,Trainee/Shadow
+TF013,FP01,5,24,5,Tech Lead
+TF013,FP02,5,15,5,Feature Implementer
+TF013,FP03,4,10,4,Code Auditor
+TF013,FP04,4,6,4,Reviewer/Mentor
+TF013,FJ01,3,7,4,Trainee/Shadow
+TF014,FP02,5,20,5,Tech Lead
+TF014,FP03,4,17,4,Feature Implementer
+TF014,FP04,5,10,5,Code Auditor
+TF014,FP05,5,7,5,Reviewer/Mentor
+TF014,FJ02,4,8,3,Trainee/Shadow
+TF015,FP03,5,20,5,Tech Lead
+TF015,FP04,5,15,5,Feature Implementer
+TF015,FP05,4,8,4,Code Auditor
+TF015,FP06,5,6,5,Reviewer/Mentor
+TF015,FJ03,4,5,4,Trainee/Shadow
+TF016,FP04,5,25,5,Tech Lead
+TF016,FP05,5,17,5,Feature Implementer
+TF016,FP06,5,12,5,Code Auditor
+TF016,FP01,5,7,5,Reviewer/Mentor
+TF016,FJ04,3,7,4,Trainee/Shadow
+TF017,FP05,5,16,4,Tech Lead
+TF017,FP06,5,14,5,Feature Implementer
+TF017,FP01,5,11,5,Code Auditor
+TF017,FP02,5,9,4,Reviewer/Mentor
+TF017,FJ01,3,8,3,Trainee/Shadow
+TF018,FP06,5,12,5,Tech Lead
+TF018,FP01,5,20,5,Feature Implementer
+TF018,FP02,5,10,5,Code Auditor
+TF018,FP03,4,6,4,Reviewer/Mentor
+TF018,FJ02,3,7,3,Trainee/Shadow
+TF019,FP01,5,19,5,Tech Lead
+TF019,FP02,5,16,5,Feature Implementer
+TF019,FP03,5,9,5,Code Auditor
+TF019,FP04,5,5,5,Reviewer/Mentor
+TF019,FJ03,4,6,4,Trainee/Shadow
+TF020,FP02,5,25,4,Tech Lead
+TF020,FP03,5,17,5,Feature Implementer
+TF020,FP04,5,12,5,Code Auditor
+TF020,FP05,5,8,4,Reviewer/Mentor
+TF020,FJ04,3,7,4,Trainee/Shadow
+TF021,FP03,5,14,5,Tech Lead
+TF021,FP04,5,10,5,Feature Implementer
+TF021,FP05,5,8,4,Code Auditor
+TF021,FP06,5,6,5,Reviewer/Mentor
+TF021,FJ01,4,7,4,Trainee/Shadow
+TF022,FP04,5,15,5,Tech Lead
+TF022,FP05,5,12,5,Feature Implementer
+TF022,FP06,5,9,5,Code Auditor
+TF022,FP01,5,7,5,Reviewer/Mentor
+TF022,FJ02,4,8,3,Trainee/Shadow
+TF023,FP05,5,16,5,Tech Lead
+TF023,FP06,5,13,5,Feature Implementer
+TF023,FP01,5,9,4,Code Auditor
+TF023,FP02,5,6,5,Reviewer/Mentor
+TF023,FJ03,4,7,4,Trainee/Shadow
+TF024,FP06,5,10,5,Tech Lead
+TF024,FP01,5,20,5,Feature Implementer
+TF024,FP02,5,10,5,Code Auditor
+TF024,FP03,5,5,5,Reviewer/Mentor
+TF024,FJ04,4,6,3,Trainee/Shadow
+TF025,FP01,5,16,4,Tech Lead
+TF025,FP02,5,14,5,Feature Implementer
+TF025,FP03,5,8,4,Code Auditor
+TF025,FP04,5,6,5,Reviewer/Mentor
+TF025,FJ01,3,7,4,Trainee/Shadow
+TF026,FP02,5,15,5,Tech Lead
+TF026,FP03,5,12,5,Feature Implementer
+TF026,FP04,5,9,5,Code Auditor
+TF026,FP05,5,5,5,Reviewer/Mentor
+TF026,FJ02,4,8,3,Trainee/Shadow
+TF027,FP03,5,20,4,Tech Lead
+TF027,FP04,5,16,5,Feature Implementer
+TF027,FP05,5,10,5,Code Auditor
+TF027,FP06,5,8,4,Reviewer/Mentor
+TF027,FJ03,4,6,4,Trainee/Shadow
+TF028,FP04,5,25,5,Tech Lead
+TF028,FP05,5,17,5,Feature Implementer
+TF028,FP06,5,12,5,Code Auditor
+TF028,FP01,5,7,5,Reviewer/Mentor
+TF028,FJ04,3,8,3,Trainee/Shadow
+TF029,FP05,5,16,5,Tech Lead
+TF029,FP06,5,14,5,Feature Implementer
+TF029,FP01,5,8,4,Code Auditor
+TF029,FP02,5,6,5,Reviewer/Mentor
+TF029,FJ01,3,7,4,Trainee/Shadow
+TF030,FP06,5,12,4,Tech Lead
+TF030,FP01,5,19,5,Feature Implementer
+TF030,FP02,5,9,4,Code Auditor
+TF030,FP03,5,5,5,Reviewer/Mentor
+TF030,FJ02,4,6,3,Trainee/Shadow
+TF031,FP01,5,16,5,Tech Lead
+TF031,FP02,5,14,5,Feature Implementer
+TF031,FP03,5,11,5,Code Auditor
+TF031,FP04,5,7,5,Reviewer/Mentor
+TF031,FJ03,4,5,4,Trainee/Shadow
+TF032,FP02,5,22,4,Tech Lead
+TF032,FP03,5,17,5,Feature Implementer
+TF032,FP04,5,12,5,Code Auditor
+TF032,FP05,5,8,4,Reviewer/Mentor
+TF032,FJ04,3,6,3,Trainee/Shadow
+TF033,FP03,5,20,5,Tech Lead
+TF033,FP04,5,16,5,Feature Implementer
+TF033,FP05,5,9,5,Code Auditor
+TF033,FP06,5,6,5,Reviewer/Mentor
+TF033,FJ01,4,7,4,Trainee/Shadow
+TF034,FP04,5,25,4,Tech Lead
+TF034,FP05,5,18,5,Feature Implementer
+TF034,FP06,5,12,5,Code Auditor
+TF034,FP01,5,8,4,Reviewer/Mentor
+TF034,FJ02,3,8,3,Trainee/Shadow
+TF035,FP05,5,15,5,Tech Lead
+TF035,FP06,5,10,5,Feature Implementer
+TF035,FP01,5,9,5,Code Auditor
+TF035,FP02,5,7,5,Reviewer/Mentor
+TF035,FJ03,4,6,4,Trainee/Shadow
+TF036,FP06,5,12,5,Tech Lead
+TF036,FP01,5,20,5,Feature Implementer
+TF036,FP02,5,10,5,Code Auditor
+TF036,FP03,5,6,5,Reviewer/Mentor
+TF036,FJ04,3,7,3,Trainee/Shadow
+TF037,FP01,5,19,4,Tech Lead
+TF037,FP02,5,16,5,Feature Implementer
+TF037,FP03,5,10,5,Code Auditor
+TF037,FP04,5,7,4,Reviewer/Mentor
+TF037,FJ01,3,5,4,Trainee/Shadow
+TF038,FP02,5,24,5,Tech Lead
+TF038,FP03,5,17,5,Feature Implementer
+TF038,FP04,5,12,5,Code Auditor
+TF038,FP05,5,8,4,Reviewer/Mentor
+TF038,FJ02,4,7,3,Trainee/Shadow
+TF039,FP03,5,15,4,Tech Lead
+TF039,FP04,5,12,5,Feature Implementer
+TF039,FP05,5,9,5,Code Auditor
+TF039,FP06,5,5,5,Reviewer/Mentor
+TF039,FJ03,4,5,4,Trainee/Shadow
+TF040,FP04,5,22,5,Tech Lead
+TF040,FP05,5,17,5,Feature Implementer
+TF040,FP06,5,10,5,Code Auditor
+TF040,FP01,5,7,5,Reviewer/Mentor
+TF040,FJ04,3,8,3,Trainee/Shadow
+TF041,FP05,5,16,4,Tech Lead
+TF041,FP06,5,14,5,Feature Implementer
+TF041,FP01,5,11,5,Code Auditor
+TF041,FP02,5,9,4,Reviewer/Mentor
+TF041,FJ01,3,6,4,Trainee/Shadow
+TF042,FP06,5,15,5,Tech Lead
+TF042,FP01,5,12,5,Feature Implementer
+TF042,FP02,5,8,4,Code Auditor
+TF042,FP03,5,6,5,Reviewer/Mentor
+TF042,FJ02,4,7,3,Trainee/Shadow
+TF043,FP01,5,14,4,Tech Lead
+TF043,FP02,5,11,5,Feature Implementer
+TF043,FP03,5,9,5,Code Auditor
+TF043,FP04,5,5,5,Reviewer/Mentor
+TF043,FJ03,4,6,4,Trainee/Shadow
+TF044,FP02,5,20,5,Tech Lead
+TF044,FP03,5,17,5,Feature Implementer
+TF044,FP04,5,10,5,Code Auditor
+TF044,FP05,5,7,5,Reviewer/Mentor
+TF044,FJ04,3,8,3,Trainee/Shadow
+TF045,FP03,5,16,4,Tech Lead
+TF045,FP04,5,13,5,Feature Implementer
+TF045,FP05,5,8,4,Code Auditor
+TF045,FP06,5,6,5,Reviewer/Mentor
+TF045,FJ01,3,7,4,Trainee/Shadow
+TF046,FP04,5,12,5,Tech Lead
+TF046,FP05,5,19,5,Feature Implementer
+TF046,FP06,5,9,5,Code Auditor
+TF046,FP01,5,5,5,Reviewer/Mentor
+TF046,FJ02,4,6,3,Trainee/Shadow
+TF047,FP05,5,17,4,Tech Lead
+TF047,FP06,5,14,5,Feature Implementer
+TF047,FP01,5,11,5,Code Auditor
+TF047,FP02,5,7,4,Reviewer/Mentor
+TF047,FJ03,4,5,4,Trainee/Shadow
+TF048,FP06,5,25,5,Tech Lead
+TF048,FP01,5,17,5,Feature Implementer
+TF048,FP02,5,12,5,Code Auditor
+TF048,FP03,5,8,4,Reviewer/Mentor
+TF048,FJ04,3,6,3,Trainee/Shadow
+TF049,FP01,5,16,5,Tech Lead
+TF049,FP02,5,14,5,Feature Implementer
+TF049,FP03,5,10,5,Code Auditor
+TF049,FP04,5,6,5,Reviewer/Mentor
+TF049,FJ01,3,7,4,Trainee/Shadow
+TF050,FP02,5,22,5,Tech Lead
+TF050,FP03,5,17,5,Feature Implementer
+TF050,FP04,5,10,5,Code Auditor
+TF050,FP05,5,7,5,Reviewer/Mentor
+TF050,FJ02,4,8,3,Trainee/Shadow
+TF051,FP03,5,15,4,Tech Lead
+TF051,FP04,5,12,5,Feature Implementer
+TF051,FP05,5,9,5,Code Auditor
+TF051,FP06,5,5,5,Reviewer/Mentor
+TF051,FJ03,4,6,4,Trainee/Shadow
+TF052,FP04,5,20,5,Tech Lead
+TF052,FP05,5,16,5,Feature Implementer
+TF052,FP06,5,11,5,Code Auditor
+TF052,FP01,5,7,5,Reviewer/Mentor
+TF052,FJ04,3,7,3,Trainee/Shadow
+TF053,FP05,5,14,4,Tech Lead
+TF053,FP06,5,11,5,Feature Implementer
+TF053,FP01,5,9,4,Code Auditor
+TF053,FP02,5,5,5,Reviewer/Mentor
+TF053,FJ01,3,6,4,Trainee/Shadow
+TF054,FP06,5,15,5,Tech Lead
+TF054,FP01,5,12,5,Feature Implementer
+TF054,FP02,5,8,4,Code Auditor
+TF054,FP03,5,6,5,Reviewer/Mentor
+TF054,FJ02,4,8,3,Trainee/Shadow
+TF055,FP01,5,20,4,Tech Lead
+TF055,FP02,5,16,5,Feature Implementer
+TF055,FP03,5,9,5,Code Auditor
+TF055,FP04,5,5,5,Reviewer/Mentor
+TF055,FJ03,4,7,4,Trainee/Shadow
+TF056,FP02,5,25,5,Tech Lead
+TF056,FP03,5,18,5,Feature Implementer
+TF056,FP04,5,12,5,Code Auditor
+TF056,FP05,5,8,4,Reviewer/Mentor
+TF056,FJ04,3,6,3,Trainee/Shadow
+TF057,FP03,5,16,4,Tech Lead
+TF057,FP04,5,13,5,Feature Implementer
+TF057,FP05,5,9,5,Code Auditor
+TF057,FP06,5,5,5,Reviewer/Mentor
+TF057,FJ01,3,7,4,Trainee/Shadow
+TF058,FP04,5,14,5,Tech Lead
+TF058,FP05,5,11,5,Feature Implementer
+TF058,FP06,5,8,4,Code Auditor
+TF058,FP01,5,6,5,Reviewer/Mentor
+TF058,FJ02,4,8,3,Trainee/Shadow
+TF059,FP05,5,17,4,Tech Lead
+TF059,FP06,5,14,5,Feature Implementer
+TF059,FP01,5,10,5,Code Auditor
+TF059,FP02,5,7,4,Reviewer/Mentor
+TF059,FJ03,4,6,4,Trainee/Shadow
+TF060,FP06,5,20,5,Tech Lead
+TF060,FP01,5,16,5,Feature Implementer
+TF060,FP02,5,11,5,Code Auditor
+TF060,FP03,5,7,5,Reviewer/Mentor
+TF060,FJ04,3,7,3,Trainee/Shadow
+TF061,FP01,5,15,5,Tech Lead
+TF061,FP02,5,12,5,Feature Implementer
+TF061,FP03,5,9,5,Code Auditor
+TF061,FP04,5,6,5,Reviewer/Mentor
+TF061,FJ01,3,5,4,Trainee/Shadow
+TF062,FP02,5,24,5,Tech Lead
+TF062,FP03,5,17,5,Feature Implementer
+TF062,FP04,5,12,5,Code Auditor
+TF062,FP05,5,8,4,Reviewer/Mentor
+TF062,FJ02,3,6,3,Trainee/Shadow
+TF063,FP03,5,16,5,Tech Lead
+TF063,FP04,5,13,5,Feature Implementer
+TF063,FP05,5,8,4,Code Auditor
+TF063,FP06,5,6,5,Reviewer/Mentor
+TF063,FJ03,4,7,4,Trainee/Shadow
+TF064,FP04,5,20,5,Tech Lead
+TF064,FP05,5,16,5,Feature Implementer
+TF064,FP06,5,11,5,Code Auditor
+TF064,FP01,5,7,5,Reviewer/Mentor
+TF064,FJ04,3,8,3,Trainee/Shadow
+TF065,FP05,5,14,4,Tech Lead
+TF065,FP06,5,11,5,Feature Implementer
+TF065,FP01,5,8,4,Code Auditor
+TF065,FP02,5,6,5,Reviewer/Mentor
+TF065,FJ01,3,7,4,Trainee/Shadow
+TF066,FJ01,4,13,4,Feature Implementer
+TF066,FJ02,3,10,3,Trainee/Shadow
+TF066,FP01,5,4,5,Reviewer/Mentor
+TF066,FP02,4,4,4,QA Specialist
+TF066,FJ03,4,4,4,Code Auditor
+TF067,FJ02,4,15,4,Feature Implementer
+TF067,FJ03,3,8,3,Trainee/Shadow
+TF067,FP02,5,5,5,Reviewer/Mentor
+TF067,FP03,4,4,4,QA Specialist
+TF067,FJ04,4,4,4,Code Auditor
+TF068,FJ03,4,10,5,Feature Implementer
+TF068,FJ04,3,11,3,Trainee/Shadow
+TF068,FP03,5,3,5,Reviewer/Mentor
+TF068,FP04,4,5,4,QA Specialist
+TF068,FJ01,3,4,4,Code Auditor
+TF069,FJ04,4,15,4,Feature Implementer
+TF069,FJ01,3,10,3,Trainee/Shadow
+TF069,FP04,5,4,5,Reviewer/Mentor
+TF069,FP05,4,3,4,QA Specialist
+TF069,FJ02,4,5,4,Code Auditor
+TF070,FJ01,4,13,4,Feature Implementer
+TF070,FJ02,3,8,3,Trainee/Shadow
+TF070,FP05,5,4,5,Reviewer/Mentor
+TF070,FP06,4,5,4,QA Specialist
+TF070,FJ03,4,5,4,Code Auditor
+TF071,FJ02,4,10,4,Feature Implementer
+TF071,FJ03,3,11,3,Trainee/Shadow
+TF071,FP06,5,3,5,Reviewer/Mentor
+TF071,FP01,4,4,4,QA Specialist
+TF071,FJ04,3,4,3,Code Auditor
+TF072,FJ03,4,15,4,Feature Implementer
+TF072,FJ04,3,10,3,Trainee/Shadow
+TF072,FP01,5,4,5,Reviewer/Mentor
+TF072,FP02,4,3,4,QA Specialist
+TF072,FJ01,4,5,4,Code Auditor
+TF073,FJ04,4,13,3,Feature Implementer
+TF073,FJ01,3,8,4,Trainee/Shadow
+TF073,FP02,5,4,5,Reviewer/Mentor
+TF073,FP03,4,5,4,QA Specialist
+TF073,FJ02,4,4,4,Code Auditor
+TF074,FJ01,4,10,5,Feature Implementer
+TF074,FJ02,3,11,3,Trainee/Shadow
+TF074,FP03,5,4,5,Reviewer/Mentor
+TF074,FP04,4,3,4,QA Specialist
+TF074,FJ03,4,4,4,Code Auditor
+TF075,FJ02,4,15,4,Feature Implementer
+TF075,FJ03,3,10,3,Trainee/Shadow
+TF075,FP04,5,3,5,Reviewer/Mentor
+TF075,FP05,4,5,4,QA Specialist
+TF075,FJ04,4,4,4,Code Auditor
+TF076,FJ03,4,13,3,Feature Implementer
+TF076,FJ04,3,8,4,Trainee/Shadow
+TF076,FP05,5,4,5,Reviewer/Mentor
+TF076,FP06,4,3,4,QA Specialist
+TF076,FJ01,4,5,4,Code Auditor
+TF077,FJ04,4,10,4,Feature Implementer
+TF077,FJ01,3,11,3,Trainee/Shadow
+TF077,FP06,5,4,5,Reviewer/Mentor
+TF077,FP01,4,5,4,QA Specialist
+TF077,FJ02,4,4,4,Code Auditor
+TF078,FJ01,4,15,4,Feature Implementer
+TF078,FJ02,3,10,3,Trainee/Shadow
+TF078,FP01,5,3,5,Reviewer/Mentor
+TF078,FP02,4,5,4,QA Specialist
+TF078,FJ03,4,4,4,Code Auditor
+TF079,FJ02,4,13,5,Feature Implementer
+TF079,FJ03,3,8,4,Trainee/Shadow
+TF079,FP02,5,4,5,Reviewer/Mentor
+TF079,FP03,4,3,4,QA Specialist
+TF079,FJ04,4,5,4,Code Auditor
+TF080,FJ03,4,10,3,Feature Implementer
+TF080,FJ04,3,11,4,Trainee/Shadow
+TF080,FP03,5,3,5,Reviewer/Mentor
+TF080,FP04,4,4,4,QA Specialist
+TF080,FJ01,4,4,4,Code Auditor
+TF081,FJ04,4,15,4,Feature Implementer
+TF081,FJ01,3,10,3,Trainee/Shadow
+TF081,FP04,5,4,5,Reviewer/Mentor
+TF081,FP05,4,5,4,QA Specialist
+TF081,FJ02,4,5,4,Code Auditor
+TF082,FJ01,4,13,4,Feature Implementer
+TF082,FJ02,3,8,3,Trainee/Shadow
+TF082,FP05,5,4,5,Reviewer/Mentor
+TF082,FP06,4,3,4,QA Specialist
+TF082,FJ03,4,4,4,Code Auditor
+TF083,FJ02,4,10,5,Feature Implementer
+TF083,FJ03,3,11,3,Trainee/Shadow
+TF083,FP06,5,3,5,Reviewer/Mentor
+TF083,FP01,4,4,4,QA Specialist
+TF083,FJ04,4,5,4,Code Auditor
+TF084,FJ03,4,15,3,Feature Implementer
+TF084,FJ04,3,10,4,Trainee/Shadow
+TF084,FP01,5,4,5,Reviewer/Mentor
+TF084,FP02,4,5,4,QA Specialist
+TF084,FJ01,4,5,4,Code Auditor
+TF085,FJ04,4,13,4,Feature Implementer
+TF085,FJ01,3,8,3,Trainee/Shadow
+TF085,FP02,5,4,5,Reviewer/Mentor
+TF085,FP03,4,3,4,QA Specialist
+TF085,FJ02,4,4,4,Code Auditor
+TF086,FJ01,4,10,4,Feature Implementer
+TF086,FJ02,3,11,3,Trainee/Shadow
+TF086,FP03,5,4,5,Reviewer/Mentor
+TF086,FP04,4,5,4,QA Specialist
+TF086,FJ03,4,4,4,Code Auditor
+TF087,FJ02,4,15,5,Feature Implementer
+TF087,FJ03,3,10,3,Trainee/Shadow
+TF087,FP04,5,3,5,Reviewer/Mentor
+TF087,FP05,4,5,4,QA Specialist
+TF087,FJ04,4,4,4,Code Auditor
+TF088,FJ03,4,13,3,Feature Implementer
+TF088,FJ04,3,8,4,Trainee/Shadow
+TF088,FP05,5,4,5,Reviewer/Mentor
+TF088,FP06,4,3,4,QA Specialist
+TF088,FJ01,4,5,4,Code Auditor
+TF089,FJ04,4,10,4,Feature Implementer
+TF089,FJ01,3,11,3,Trainee/Shadow
+TF089,FP06,5,3,5,Reviewer/Mentor
+TF089,FP01,4,4,4,QA Specialist
+TF089,FJ02,4,4,4,Code Auditor
+TF090,FJ01,4,15,4,Feature Implementer
+TF090,FJ02,3,10,3,Trainee/Shadow
+TF090,FP01,5,4,5,Reviewer/Mentor
+TF090,FP02,4,5,4,QA Specialist
+TF090,FJ03,4,4,4,Code Auditor
+TF091,FJ02,4,13,5,Feature Implementer
+TF091,FJ03,3,8,4,Trainee/Shadow
+TF091,FP02,5,4,5,Reviewer/Mentor
+TF091,FP03,4,3,4,QA Specialist
+TF091,FJ04,4,5,4,Code Auditor
+TF092,FJ03,4,10,3,Feature Implementer
+TF092,FJ04,3,11,4,Trainee/Shadow
+TF092,FP03,5,3,5,Reviewer/Mentor
+TF092,FP04,4,4,4,QA Specialist
+TF092,FJ01,4,4,4,Code Auditor
+TF093,FJ04,4,15,4,Feature Implementer
+TF093,FJ01,3,10,3,Trainee/Shadow
+TF093,FP04,5,4,5,Reviewer/Mentor
+TF093,FP05,4,5,4,QA Specialist
+TF093,FJ02,4,5,4,Code Auditor
+TF094,FJ01,4,13,4,Feature Implementer
+TF094,FJ02,3,8,3,Trainee/Shadow
+TF094,FP05,5,4,5,Reviewer/Mentor
+TF094,FP06,4,3,4,QA Specialist
+TF094,FJ03,4,4,4,Code Auditor
+TF095,FJ02,4,10,5,Feature Implementer
+TF095,FJ03,3,11,3,Trainee/Shadow
+TF095,FP06,5,3,5,Reviewer/Mentor
+TF095,FP01,4,4,4,QA Specialist
+TF095,FJ04,4,5,4,Code Auditor
+TF096,FJ03,4,15,3,Feature Implementer
+TF096,FJ04,3,10,4,Trainee/Shadow
+TF096,FP01,5,4,5,Reviewer/Mentor
+TF096,FP02,4,5,4,QA Specialist
+TF096,FJ01,4,5,4,Code Auditor
+TF097,FJ04,4,13,4,Feature Implementer
+TF097,FJ01,3,8,3,Trainee/Shadow
+TF097,FP02,5,4,5,Reviewer/Mentor
+TF097,FP03,4,3,4,QA Specialist
+TF097,FJ02,4,4,4,Code Auditor
+TF098,FJ01,4,10,5,Feature Implementer
+TF098,FJ02,3,11,3,Trainee/Shadow
+TF098,FP03,5,3,5,Reviewer/Mentor
+TF098,FP04,4,4,4,QA Specialist
+TF098,FJ03,4,4,4,Code Auditor
+TF099,FJ02,4,15,3,Feature Implementer
+TF099,FJ03,3,10,4,Trainee/Shadow
+TF099,FP04,5,4,5,Reviewer/Mentor
+TF099,FP05,4,5,4,QA Specialist
+TF099,FJ04,4,5,4,Code Auditor
+TF100,FJ03,4,13,4,Feature Implementer
+TF100,FJ04,3,8,3,Trainee/Shadow
+TF100,FP05,5,4,5,Reviewer/Mentor
+TF100,FP06,4,3,4,QA Specialist
+TF100,FJ01,4,5,4,Code Auditor
+A001,A001,5,50,4.8,AI Lead
+A001,A002,4,35,4.7,Cloud Architect
+A001,A003,4,30,4.6,ML Specialist
+A001,A004,3,25,4.5,Infrastructure Engineer
+A001,A005,2,20,4.3,Data Engineer
+A002,A002,5,60,4.7,Cloud Lead
+A002,A001,4,45,4.8,AI Architect
+A002,A004,4,40,4.5,Cloud Engineer
+A002,A003,3,35,4.6,ML Specialist
+A002,A006,2,25,4.2,Data Engineer
+A003,A003,5,50,4.6,NLP Lead
+A003,A001,4,40,4.8,AI Expert
+A003,A005,3,30,4.3,ML Engineer
+A003,A006,3,25,4.2,Data Specialist
+A003,A004,2,20,4.5,Cloud Support
+A004,A004,5,45,4.5,K8s Lead
+A004,A002,4,35,4.7,Cloud Architect
+A004,A006,3,30,4.2,Infrastructure Engineer
+A004,A003,2,25,4.6,ML Support
+A004,A005,2,20,4.3,Engineering Support
+A005,A001,5,55,4.8,MLOps Lead
+A005,A003,4,40,4.6,ML Engineer
+A005,A002,4,35,4.7,Cloud Architect
+A005,A004,3,30,4.5,DevOps Engineer
+A005,A006,2,25,4.2,Data Engineer
+A006,A002,5,50,4.7,Data Lake Lead
+A006,A004,4,40,4.5,Cloud Engineer
+A006,A006,4,35,4.2,Data Engineer
+A006,A001,3,30,4.8,AI Architect
+A006,A003,2,25,4.6,ML Specialist
+A007,A003,5,45,4.6,Time Series Lead
+A007,A001,4,35,4.8,AI Expert
+A007,A005,3,30,4.3,ML Engineer
+A007,A006,3,25,4.2,Data Analyst
+A007,A004,2,20,4.5,Infrastructure Support
+A008,A004,5,40,4.5,Microservices Lead
+A008,A002,4,35,4.7,Cloud Architect
+A008,A001,3,30,4.8,AI Advisor
+A008,A003,3,25,4.6,ML Specialist
+A008,A006,2,20,4.2,Engineering Support
+A009,A003,5,50,4.6,Recommendation Lead
+A009,A001,4,40,4.8,AI Expert
+A009,A005,3,30,4.3,ML Engineer
+A009,A006,3,25,4.2,Data Specialist
+A009,A004,2,20,4.5,Cloud Support
+A010,A002,5,45,4.7,Disaster Recovery Lead
+A010,A004,4,35,4.5,Cloud Engineer
+A010,A001,3,30,4.8,Architecture Advisor
+A010,A003,3,25,4.6,ML Specialist
+A010,A006,2,20,4.2,Implementation Support
+A011,A005,4,35,4.3,Anomaly Detection Lead
+A011,A003,4,30,4.6,ML Specialist
+A011,A001,3,25,4.8,AI Advisor
+A011,A006,3,20,4.2,Data Engineer
+A011,A004,2,15,4.5,Infrastructure Support
+A012,A004,4,30,4.5,CI/CD Lead
+A012,A002,4,25,4.7,Cloud Architect
+A012,A006,3,20,4.2,Automation Engineer
+A012,A003,2,15,4.6,ML Support
+A012,A005,2,10,4.3,Engineering Support
+A013,A005,4,25,4.3,Data Preprocessing Lead
+A013,A003,4,20,4.6,ML Specialist
+A013,A006,3,15,4.2,Data Engineer
+A013,A001,2,10,4.8,AI Advisor
+A013,A004,2,8,4.5,Cloud Support
+A014,A006,4,22,4.2,Monitoring Lead
+A014,A004,4,18,4.5,Cloud Engineer
+A014,A002,3,15,4.7,Architecture Advisor
+A014,A005,3,12,4.3,Engineering Support
+A014,A003,2,10,4.6,ML Advisor
+A015,A005,4,30,4.3,Optimization Lead
+A015,A003,4,25,4.6,ML Specialist
+A015,A001,3,20,4.8,AI Expert
+A015,A006,3,15,4.2,Data Engineer
+A015,A004,2,10,4.5,Infrastructure Support
+A016,A004,4,25,4.5,Backup Strategy Lead
+A016,A002,3,20,4.7,Cloud Architect
+A016,A006,3,15,4.2,Automation Engineer
+A016,A005,2,10,4.3,Engineering Support
+A016,A003,2,8,4.6,Quality Advisor
+A017,A005,4,22,4.3,Feature Engineering Lead
+A017,A003,4,18,4.6,ML Specialist
+A017,A006,3,15,4.2,Data Engineer
+A017,A001,2,10,4.8,AI Advisor
+A017,A004,2,8,4.5,Cloud Support
+A018,A004,4,35,4.5,Security Lead
+A018,A002,4,30,4.7,Cloud Architect
+A018,A006,3,25,4.2,Infrastructure Engineer
+A018,A003,2,20,4.6,ML Specialist
+A018,A005,2,15,4.3,Engineering Support
+A019,A005,4,25,4.3,Deployment Lead
+A019,A003,4,20,4.6,ML Specialist
+A019,A004,3,15,4.5,Cloud Engineer
+A019,A006,3,12,4.2,Automation Support
+A019,A001,2,10,4.8,AI Advisor
+A020,A006,4,18,4.2,Cost Optimization Lead
+A020,A004,4,15,4.5,Cloud Engineer
+A020,A002,3,12,4.7,Architecture Advisor
+A020,A005,3,10,4.3,Analysis Support
+A020,A003,2,8,4.6,Quality Reviewer
+A021,A007,4,15,3.8,Data Validation Lead
+A021,A005,3,12,4.3,ML Engineer
+A021,A006,3,10,4.2,Data Specialist
+A021,A004,2,8,4.5,Cloud Support
+A021,A003,2,6,4.6,Quality Advisor
+A022,A007,4,14,3.8,Log Analysis Lead
+A022,A006,3,12,4.2,Data Engineer
+A022,A005,3,10,4.3,Analysis Support
+A022,A004,2,8,4.5,Infrastructure Support
+A022,A003,2,6,4.6,Quality Reviewer
+A023,A007,4,12,3.8,Documentation Lead
+A023,A005,3,10,4.3,Technical Writer
+A023,A006,3,8,4.2,Content Specialist
+A023,A004,2,6,4.5,Technical Advisor
+A023,A003,2,5,4.6,Quality Reviewer
+A024,A007,4,16,3.8,Training Lead
+A024,A005,3,14,4.3,Training Specialist
+A024,A006,3,12,4.2,Content Developer
+A024,A004,2,10,4.5,Technical Advisor
+A024,A003,2,8,4.6,Quality Reviewer
+A025,A007,4,13,3.8,Backup Testing Lead
+A025,A006,3,11,4.2,Testing Specialist
+A025,A005,3,9,4.3,QA Engineer
+A025,A004,2,7,4.5,Technical Support
+A025,A003,2,6,4.6,Quality Advisor
+A026,A007,4,15,3.8,Data Backup Lead
+A026,A006,3,13,4.2,Automation Specialist
+A026,A005,3,11,4.3,Engineering Support
+A026,A004,2,9,4.5,Infrastructure Advisor
+A026,A003,2,7,4.6,Quality Reviewer
+A027,A007,4,14,3.8,Code Review Lead
+A027,A005,3,12,4.3,Code Specialist
+A027,A006,3,10,4.2,Quality Engineer
+A027,A004,2,8,4.5,Technical Advisor
+A027,A003,2,6,4.6,Senior Reviewer
+A028,A007,4,11,3.8,Monitoring Lead
+A028,A006,3,9,4.2,Monitoring Specialist
+A028,A005,3,7,4.3,Analysis Support
+A028,A004,2,6,4.5,Technical Advisor
+A028,A003,2,5,4.6,Quality Reviewer
+A029,A007,4,13,3.8,Testing Lead
+A029,A005,3,11,4.3,QA Specialist
+A029,A006,3,9,4.2,Test Engineer
+A029,A004,2,7,4.5,Technical Support
+A029,A003,2,6,4.6,Quality Advisor
+A030,A007,4,9,3.7,Documentation Lead
+A030,A005,3,7,4.3,Technical Writer
+A030,A006,3,6,4.2,Content Specialist
+A030,A004,2,5,4.5,Technical Advisor
+A030,A003,2,4,4.6,Quality Reviewer
+A031,A007,4,12,3.7,Data Cleaning Lead
+A031,A005,3,10,4.3,Data Specialist
+A031,A006,3,8,4.2,Data Engineer
+A031,A004,2,6,4.5,Technical Support
+A031,A003,2,5,4.6,Quality Advisor
+A032,A007,4,8,3.7,Alert Setup Lead
+A032,A006,3,6,4.2,Configuration Specialist
+A032,A005,3,5,4.3,Automation Support
+A032,A004,2,4,4.5,Technical Advisor
+A032,A003,2,3,4.6,Quality Reviewer
+A033,A007,4,9,3.7,API Testing Lead
+A033,A005,3,7,4.3,Testing Specialist
+A033,A006,3,6,4.2,QA Engineer
+A033,A004,2,5,4.5,Technical Support
+A033,A003,2,4,4.6,Quality Reviewer
+A034,A007,4,11,3.7,User Guide Lead
+A034,A005,3,9,4.3,Content Specialist
+A034,A006,3,7,4.2,Technical Writer
+A034,A004,2,6,4.5,Technical Advisor
+A034,A003,2,5,4.6,Quality Reviewer
+A035,A007,4,13,3.7,Data Export Lead
+A035,A006,3,11,4.2,Data Specialist
+A035,A005,3,9,4.3,Engineering Support
+A035,A004,2,7,4.5,Technical Advisor
+A035,A003,2,6,4.6,Quality Reviewer
+A036,A007,4,9,3.7,Log Rotation Lead
+A036,A006,3,7,4.2,Configuration Specialist
+A036,A005,3,6,4.3,Automation Support
+A036,A004,2,5,4.5,Technical Advisor
+A036,A003,2,4,4.6,Quality Reviewer
+A037,A007,4,11,3.7,Model Packaging Lead
+A037,A005,3,9,4.3,ML Engineer
+A037,A006,3,7,4.2,Deployment Specialist
+A037,A004,2,6,4.5,Technical Support
+A037,A003,2,5,4.6,Quality Advisor
+A038,A007,4,8,3.7,Health Checks Lead
+A038,A006,3,6,4.2,Monitoring Specialist
+A038,A005,3,5,4.3,Automation Support
+A038,A004,2,4,4.5,Technical Advisor
+A038,A003,2,3,4.6,Quality Reviewer
+A039,A007,4,9,3.7,Data Sampling Lead
+A039,A005,3,7,4.3,Data Specialist
+A039,A006,3,6,4.2,Analysis Support
+A039,A004,2,5,4.5,Technical Advisor
+A039,A003,2,4,4.6,Quality Reviewer
+A040,A007,4,6,3.7,Configuration Backup Lead
+A040,A006,3,5,4.2,Automation Specialist
+A040,A005,3,4,4.3,Engineering Support
+A040,A004,2,3,4.5,Technical Advisor
+A040,A003,2,2,4.6,Quality Reviewer
+A041,A001,5,55,4.8,Predictive Maintenance Lead
+A041,A003,4,45,4.6,ML Specialist
+A041,A002,4,40,4.7,Cloud Architect
+A041,A004,3,35,4.5,Infrastructure Engineer
+A041,A005,2,30,4.3,Data Engineer
+A042,A002,5,65,4.7,Multi-Cloud Lead
+A042,A001,4,55,4.8,AI Architect
+A042,A004,4,50,4.5,Cloud Engineer
+A042,A003,3,45,4.6,ML Specialist
+A042,A006,2,40,4.2,Data Engineer
+A043,A003,5,50,4.6,Computer Vision Lead
+A043,A001,4,45,4.8,AI Expert
+A043,A005,3,40,4.3,ML Engineer
+A043,A006,3,35,4.2,Data Specialist
+A043,A004,2,30,4.5,Cloud Support
+A044,A004,5,45,4.5,Auto Scaling Lead
+A044,A002,4,40,4.7,Cloud Architect
+A044,A006,3,35,4.2,Infrastructure Engineer
+A044,A003,2,30,4.6,ML Support
+A044,A005,2,25,4.3,Engineering Support
+A045,A001,5,60,4.8,RL Lead
+A045,A003,4,50,4.6,ML Specialist
+A045,A002,4,45,4.7,Cloud Architect
+A045,A005,3,40,4.3,ML Engineer
+A045,A004,2,35,4.5,Infrastructure Support
+A046,A004,5,45,4.5,Streaming Lead
+A046,A002,4,40,4.7,Cloud Architect
+A046,A006,4,35,4.2,Data Engineer
+A046,A003,3,30,4.6,ML Specialist
+A046,A001,2,25,4.8,AI Advisor
+A047,A003,5,45,4.6,Speech Recognition Lead
+A047,A001,4,40,4.8,AI Expert
+A047,A005,3,35,4.3,ML Engineer
+A047,A006,3,30,4.2,Data Specialist
+A047,A004,2,25,4.5,Cloud Support
+A048,A004,4,35,4.5,Load Balancing Lead
+A048,A002,4,30,4.7,Cloud Architect
+A048,A006,3,25,4.2,Infrastructure Engineer
+A048,A003,2,20,4.6,ML Support
+A048,A005,2,15,4.3,Engineering Support
+A049,A005,4,25,4.3,Data Augmentation Lead
+A049,A003,4,20,4.6,ML Specialist
+A049,A001,3,15,4.8,AI Advisor
+A049,A006,3,12,4.2,Data Engineer
+A049,A004,2,10,4.5,Cloud Support
+A050,A004,4,30,4.5,Database Optimization Lead
+A050,A002,4,25,4.7,Cloud Architect
+A050,A006,3,20,4.2,Data Engineer
+A050,A003,2,15,4.6,ML Specialist
+A050,A005,2,10,4.3,Engineering Support
+A051,A005,4,22,4.3,Interpretability Lead
+A051,A003,4,18,4.6,ML Specialist
+A051,A001,3,15,4.8,AI Expert
+A051,A006,3,12,4.2,Data Analyst
+A051,A004,2,10,4.5,Technical Support
+A052,A004,4,25,4.5,Network Security Lead
+A052,A002,4,20,4.7,Cloud Architect
+A052,A006,3,15,4.2,Infrastructure Engineer
+A052,A003,2,12,4.6,ML Support
+A052,A005,2,10,4.3,Engineering Support
+A053,A005,4,30,4.3,Transfer Learning Lead
+A053,A003,4,25,4.6,ML Specialist
+A053,A001,3,20,4.8,AI Expert
+A053,A006,3,15,4.2,Data Engineer
+A053,A004,2,12,4.5,Cloud Support
+A054,A004,4,18,4.5,Backup Automation Lead
+A054,A002,3,15,4.7,Cloud Architect
+A054,A006,3,12,4.2,Automation Engineer
+A054,A005,2,10,4.3,Engineering Support
+A054,A003,2,8,4.6,Quality Advisor
+A055,A005,4,25,4.3,Ensemble Methods Lead
+A055,A003,4,20,4.6,ML Specialist
+A055,A001,3,15,4.8,AI Advisor
+A055,A006,3,12,4.2,Data Engineer
+A055,A004,2,10,4.5,Technical Support
+A056,A006,4,22,4.2,Cost Monitoring Lead
+A056,A004,4,18,4.5,Cloud Engineer
+A056,A002,3,15,4.7,Architecture Advisor
+A056,A005,3,12,4.3,Analysis Support
+A056,A003,2,10,4.6,Quality Reviewer
+A057,A007,4,16,3.8,Data Labeling Lead
+A057,A005,3,14,4.3,ML Engineer
+A057,A006,3,12,4.2,Data Specialist
+A057,A004,2,10,4.5,Cloud Support
+A057,A003,2,8,4.6,Quality Advisor
+A058,A007,4,14,3.8,User Management Lead
+A058,A006,3,12,4.2,Security Specialist
+A058,A005,3,10,4.3,Automation Support
+A058,A004,2,8,4.5,Technical Advisor
+A058,A003,2,6,4.6,Quality Reviewer
+A059,A007,4,13,3.8,Model Versioning Lead
+A059,A005,3,11,4.3,ML Engineer
+A059,A006,3,9,4.2,Version Control Specialist
+A059,A004,2,7,4.5,Technical Support
+A059,A003,2,6,4.6,Quality Advisor
+A060,A007,4,11,3.8,Log Archiving Lead
+A060,A006,3,9,4.2,Data Management Specialist
+A060,A005,3,7,4.3,Automation Support
+A060,A004,2,6,4.5,Technical Advisor
+A060,A003,2,5,4.6,Quality Reviewer
+A061,A007,4,15,3.8,Data Profiling Lead
+A061,A005,3,13,4.3,Data Analyst
+A061,A006,3,11,4.2,Data Engineer
+A061,A004,2,9,4.5,Technical Support
+A061,A003,2,7,4.6,Quality Advisor
+A062,A007,4,13,3.8,Compliance Check Lead
+A062,A006,3,11,4.2,Security Specialist
+A062,A005,3,9,4.3,Compliance Analyst
+A062,A004,2,7,4.5,Technical Advisor
+A062,A003,2,6,4.6,Quality Reviewer
+A063,A007,4,9,3.7,API Documentation Lead
+A063,A005,3,7,4.3,Technical Writer
+A063,A006,3,6,4.2,Content Specialist
+A063,A004,2,5,4.5,Technical Advisor
+A063,A003,2,4,4.6,Quality Reviewer
+A064,A007,4,11,3.7,Performance Testing Lead
+A064,A006,3,9,4.2,Testing Specialist
+A064,A005,3,7,4.3,QA Engineer
+A064,A004,2,6,4.5,Technical Support
+A064,A003,2,5,4.6,Quality Reviewer
+A065,A007,4,12,3.7,Data Import Lead
+A065,A005,3,10,4.3,Data Specialist
+A065,A006,3,8,4.2,Data Engineer
+A065,A004,2,6,4.5,Technical Support
+A065,A003,2,5,4.6,Quality Advisor
+A066,A007,4,9,3.7,Configuration Management Lead
+A066,A006,3,7,4.2,Configuration Specialist
+A066,A005,3,6,4.3,Automation Support
+A066,A004,2,5,4.5,Technical Advisor
+A066,A003,2,4,4.6,Quality Reviewer
+A067,A007,4,8,3.7,Error Handling Lead
+A067,A005,3,6,4.3,Code Specialist
+A067,A006,3,5,4.2,QA Engineer
+A067,A004,2,4,4.5,Technical Support
+A067,A003,2,3,4.6,Quality Reviewer
+A068,A007,4,6,3.7,Monitoring Alerts Lead
+A068,A006,3,5,4.2,Monitoring Specialist
+A068,A005,3,4,4.3,Automation Support
+A068,A004,2,3,4.5,Technical Advisor
+A068,A003,2,2,4.6,Quality Reviewer
+A069,A007,4,9,3.7,Data Validation Lead
+A069,A005,3,7,4.3,Data Specialist
+A069,A006,3,6,4.2,QA Engineer
+A069,A004,2,5,4.5,Technical Support
+A069,A003,2,4,4.6,Quality Reviewer
+A070,A007,4,8,3.7,Backup Verification Lead
+A070,A006,3,6,4.2,Verification Specialist
+A070,A005,3,5,4.3,QA Engineer
+A070,A004,2,4,4.5,Technical Advisor
+A070,A003,2,3,4.6,Quality Reviewer
+C001,C001,5,35,4.8,Lead Security Assessor
+C001,C002,4,25,4.5,Vulnerability Specialist
+C001,C003,3,15,4.0,Security Analyst
+C001,C004,3,12,4.4,Testing Support
+C001,C004,2,10,4.0,Documentation Support
+C002,C002,5,45,4.9,Lead Pentester
+C002,C001,4,30,4.6,Security Specialist
+C002,C003,3,20,4.1,Testing Analyst
+C002,C004,3,15,4.0,Junior Pentester
+C002,C004,2,10,3.8,Documentation Support
+C003,C003,5,30,4.8,Lead Auditor
+C003,C002,4,22,4.5,Compliance Specialist
+C003,C001,3,12,4.0,Documentation Lead
+C003,C004,3,10,4.0,Audit Support
+C003,C004,2,8,3.5,Junior Support
+C004,C004,5,30,4.4,Lead Incident Responder
+C004,C001,4,20,4.8,Security Advisor
+C004,C003,3,15,4.1,Procedure Developer
+C004,C002,3,12,4.5,Incident Analyst
+C004,C002,2,10,4.2,Support Analyst
+C005,C001,5,35,4.7,Lead SIEM Implementation
+C005,C002,4,28,4.9,Security Architect
+C005,C003,4,22,4.2,Monitoring Specialist
+C005,C004,3,18,4.1,Implementation Support
+C005,C004,2,15,3.6,Junior Analyst
+C006,C002,5,20,4.2,Lead Firewall Engineer
+C006,C003,4,15,4.3,Security Reviewer
+C006,C001,3,8,4.8,Technical Validator
+C006,C004,3,7,4.0,Configuration Support
+C006,C004,2,5,3.7,Junior Analyst
+C007,C003,5,50,4.9,Lead Architecture Analyst
+C007,C001,4,35,4.6,Security Architect
+C007,C002,3,20,4.1,Security Designer
+C007,C004,3,15,4.0,Analyst Support
+C007,C004,2,10,3.6,Documentation Support
+C008,C004,5,28,4.5,Lead Threat Modeling
+C008,C001,4,25,4.8,Security Expert
+C008,C002,3,18,4.0,Modeling Analyst
+C008,C003,3,15,4.1,Developer Support
+C008,C003,2,12,3.8,Documentation
+C009,C001,5,35,4.9,Lead Code Reviewer
+C009,C002,4,25,4.5,Security Reviewer
+C009,C003,3,15,4.1,Code Analyst
+C009,C004,3,12,4.0,Review Support
+C009,C004,2,10,3.5,Junior Support
+C010,C002,5,35,4.6,Lead Cloud Security
+C010,C001,4,28,4.8,Cloud Architect
+C010,C003,3,20,4.0,Security Analyst
+C010,C004,3,15,3.8,Configuration Analyst
+C010,C004,2,12,3.6,Junior Support
+C011,C003,5,25,4.2,Lead Container Security
+C011,C002,4,20,4.4,Security Specialist
+C011,C001,3,15,4.7,Technical Advisor
+C011,C004,3,12,4.1,Support Specialist
+C011,C004,2,10,3.7,Junior Support
+C012,C004,5,28,4.5,Lead Mobile Security
+C012,C001,4,25,4.8,Security Expert
+C012,C002,3,18,4.1,Testing Analyst
+C012,C003,3,15,4.0,Testing Support
+C012,C003,2,12,3.8,Documentation
+C013,C001,5,35,4.9,Lead API Security
+C013,C002,4,25,4.5,Security Specialist
+C013,C003,3,15,4.1,Security Analyst
+C013,C004,3,12,4.0,Testing Support
+C013,C004,2,10,3.5,Junior Support
+C014,C002,5,50,4.9,Lead Red Team
+C014,C001,4,35,4.6,Attack Specialist
+C014,C003,3,22,4.0,Monitoring Analyst
+C014,C004,3,18,4.1,Support Analyst
+C014,C004,2,15,3.6,Junior Support
+C015,C003,5,28,4.5,Lead Blue Team
+C015,C001,4,25,4.8,Defense Strategist
+C015,C002,3,18,4.1,Incident Analyst
+C015,C004,3,15,4.0,Support Analyst
+C015,C004,2,12,3.7,Junior Support
+C016,C004,5,20,4.2,Lead Tool Evaluation
+C016,C002,4,15,4.3,Technology Specialist
+C016,C001,3,8,4.8,Strategic Advisor
+C016,C003,3,7,4.0,Technical Analyst
+C016,C003,2,5,3.6,Documentation Support
+C017,C001,5,40,4.9,Lead Incident Commander
+C017,C002,4,30,4.6,Response Specialist
+C017,C003,3,20,4.1,Forensics Analyst
+C017,C004,3,15,4.0,Incident Support
+C017,C004,2,10,3.5,Junior Support
+C018,C002,5,22,4.2,Lead Metrics Development
+C018,C003,4,18,4.3,Data Analyst
+C018,C001,3,8,4.7,KPI Advisor
+C018,C004,3,7,4.0,Reporting Support
+C018,C004,2,5,3.7,Junior Support
+C019,C003,5,25,4.5,Lead Vendor Assessment
+C019,C001,4,20,4.8,Risk Advisor
+C019,C002,3,15,4.0,Compliance Analyst
+C019,C004,3,12,3.8,Documentation Support
+C019,C004,2,10,3.6,Junior Support
+C020,C004,5,35,4.7,Lead DLP Implementation
+C020,C001,4,28,4.8,Data Protection Architect
+C020,C002,3,20,4.1,Monitoring Specialist
+C020,C003,3,15,4.0,Policy Analyst
+C020,C003,2,10,3.5,Documentation Support
+C021,C001,4,45,4.9,Threat Hunting Specialist
+C021,C002,3,30,4.6,Analyst
+C021,C003,3,20,4.1,Analysis Specialist
+C021,C004,3,15,3.9,Support
+C021,C004,2,10,3.7,Junior Support
+C022,C001,4,50,4.9,Architect Designer
+C022,C002,3,35,4.6,Security Designer
+C022,C003,3,25,4.1,Implementation Specialist
+C022,C004,3,20,4.0,Support
+C022,C004,2,15,3.6,Junior Support
+C023,C002,4,40,4.7,Automation Developer
+C023,C001,3,30,4.8,Automation Architect
+C023,C003,3,20,4.1,Integration Specialist
+C023,C004,3,15,4.0,Support
+C023,C004,2,10,3.7,Junior Support
+C024,C002,4,35,4.6,Cloud Security Specialist
+C024,C001,3,28,4.8,Kubernetes Architect
+C024,C003,3,20,4.1,Security Analyst
+C024,C004,3,15,4.0,Support
+C024,C004,2,10,3.5,Junior Support
+C025,C002,4,45,4.7,Security Architect
+C025,C001,3,35,4.8,DevSecOps Specialist
+C025,C003,3,25,4.1,Integration Specialist
+C025,C004,3,20,4.0,Support
+C025,C004,2,15,3.6,Junior Support
+C026,C001,4,55,4.9,OT Security Expert
+C026,C002,3,40,4.6,OT Specialist
+C026,C003,3,30,4.1,Protocol Analyst
+C026,C004,3,25,4.0,Support
+C026,C004,2,20,3.7,Junior Support
+C027,C004,4,12,3.7,Policy Developer
+C027,C003,3,8,4.0,Documentation Support
+C027,C002,3,7,4.2,Reviewer
+C027,C001,3,6,4.5,Advisor
+C027,C001,2,5,4.1,Junior Support
+C028,C004,4,14,3.6,Review Analyst
+C028,C003,3,10,4.1,Review Specialist
+C028,C002,3,8,4.2,Reviewer
+C028,C001,3,6,4.5,Advisor
+C028,C001,2,5,4.0,Junior Support
+C029,C004,4,16,3.7,Training Coordinator
+C029,C003,3,12,4.0,Material Developer
+C029,C002,3,10,4.2,Reviewer
+C029,C001,3,8,4.5,Advisor
+C029,C001,2,6,4.1,Junior Support
+C030,C004,4,18,3.6,Monitoring Specialist
+C030,C003,3,14,4.1,Log Analyst
+C030,C002,3,12,4.2,Reviewer
+C030,C001,3,10,4.5,Advisor
+C030,C001,2,8,4.0,Junior Support
+C031,C004,4,13,3.7,Patch Process Analyst
+C031,C003,3,9,4.0,Technical Support
+C031,C002,3,7,4.2,Reviewer
+C031,C001,3,6,4.5,Advisor
+C031,C001,2,5,4.1,Junior Support
+C032,C004,4,11,3.6,Verification Specialist
+C032,C003,3,7,4.1,Support Specialist
+C032,C002,3,6,4.2,Reviewer
+C032,C001,3,5,4.5,Advisor
+C032,C001,2,4,4.0,Junior Support
+C033,C004,4,9,3.5,Writing Specialist
+C033,C003,3,6,4.0,Documentation Analyst
+C033,C002,3,5,4.2,Reviewer
+C033,C001,3,4,4.5,Advisor
+C033,C001,2,3,4.1,Junior Support
+C034,C004,4,8,3.5,Compliance Analyst
+C034,C003,3,5,4.0,Advisor
+C034,C002,3,4,4.2,Reviewer
+C034,C001,3,3,4.5,Advisor
+C034,C001,2,2,4.0,Junior Support
+C035,C004,4,15,3.6,Inventory Analyst
+C035,C003,3,11,4.1,Data Specialist
+C035,C002,3,9,4.2,Reviewer
+C035,C001,3,7,4.5,Advisor
+C035,C001,2,6,4.0,Junior Support
+C036,C004,4,12,3.7,Compliance Analyst
+C036,C003,3,8,4.0,Documentation Support
+C036,C002,3,6,4.2,Reviewer
+C036,C001,3,5,4.5,Advisor
+C036,C001,2,4,4.1,Junior Support
+C037,C004,4,13,3.6,Reporting Analyst
+C037,C003,3,9,4.1,Data Analyst
+C037,C002,3,7,4.2,Reviewer
+C037,C001,3,6,4.5,Advisor
+C037,C001,2,5,4.0,Junior Support
+C038,C004,4,16,3.7,Training Coordinator
+C038,C003,3,12,4.0,Material Developer
+C038,C002,3,10,4.2,Reviewer
+C038,C001,3,8,4.5,Advisor
+C038,C001,2,6,4.1,Junior Support
+C039,C004,4,11,3.6,Tool Maintenance
+C039,C003,3,7,4.1,Technical Support
+C039,C002,3,6,4.2,Reviewer
+C039,C001,3,5,4.5,Advisor
+C039,C001,2,4,4.0,Junior Support
+C040,C004,4,9,3.5,Writing Specialist
+C040,C003,3,6,4.0,Policy Analyst
+C040,C002,3,5,4.2,Reviewer
+C040,C001,3,4,4.5,Advisor
+C040,C001,2,3,4.0,Junior Support
+D001,DE001,5,82,5,Lead Architect
+D001,DE002,4,78,5,Senior Developer
+D001,DE003,4,75,4,Developer
+D001,DE005,3,60,3,Junior Assistant
+D001,DE006,3,55,3,Data Analyst Support
+D002,DE002,5,73,5,Lead Architect
+D002,DE004,4,68,4,Data Developer
+D002,DE001,4,65,5,Technical Consultant
+D002,DE003,3,50,4,Developer
+D002,DE005,3,50,3,Documentation Support
+D003,DE003,5,55,5,Lead Optimization Specialist
+D003,DE001,4,52,5,Database Architect
+D003,DE004,4,48,4,Developer
+D003,DE002,3,45,4,Senior Reviewer
+D003,DE006,3,35,3,SQL Assistant
+D004,DE001,5,60,5,Lead Governance Specialist
+D004,DE002,4,55,5,Policy Implementer
+D004,DE003,4,50,4,Developer
+D004,DE004,3,45,4,Developer
+D004,DE005,3,30,3,Research Assistant
+D005,DE002,5,95,5,Lead Migration Specialist
+D005,DE003,4,90,4,Migration Developer
+D005,DE004,4,88,4,Support Developer
+D005,DE005,3,70,3,Junior Data Validator
+D005,DE006,3,65,3,Data Clerk
+D006,DE001,5,78,5,Lead MLOps Engineer
+D006,DE004,4,72,4,Feature Engineer
+D006,DE003,4,68,4,Python Developer
+D006,DE002,3,65,4,Code Reviewer
+D006,DE005,3,55,3,Script Assistant
+D007,DE003,5,48,5,Lead Modeler
+D007,DE004,4,45,4,Modeler
+D007,DE002,4,40,5,Design Reviewer
+D007,DE001,3,38,4,Developer
+D007,DE005,3,30,3,SQL Assistant
+D008,DE002,5,68,5,Lead CDC Engineer
+D008,DE003,4,65,4,Developer
+D008,DE001,4,60,5,Architecture Consultant
+D008,DE004,3,55,4,Developer
+D008,DE006,3,45,3,Monitoring Assistant
+D009,DE001,5,43,5,Lead Orchestration Specialist
+D009,DE004,4,40,4,Developer
+D009,DE003,4,38,4,Python Specialist
+D009,DE002,3,35,4,Senior Reviewer
+D009,DE005,3,30,3,Script Assistant
+D010,DE002,5,58,5,Lead QA Engineer
+D010,DE003,4,55,4,Developer
+D010,DE004,4,50,4,Testing Developer
+D010,DE001,3,45,5,Code Reviewer
+D010,DE006,3,40,3,Validation Assistant
+D011,DE004,5,48,5,Lead Optimization Specialist
+D011,DE001,4,45,4,Reviewer
+D011,DE003,4,40,4,Developer
+D011,DE002,3,35,4,Cloud Consultant
+D011,DE005,3,30,3,SQL Assistant
+D012,DE001,5,62,5,Lead Data Scientist/Engineer
+D012,DE002,4,60,4,Developer
+D012,DE004,4,55,4,Data Validation
+D012,DE003,3,50,4,Python Specialist
+D012,DE005,3,40,3,Python Assistant
+D013,DE003,5,53,5,Lead Security Engineer
+D013,DE004,4,50,4,Auditor
+D013,DE002,4,45,4,Compliance Reviewer
+D013,DE001,3,40,5,Architect Reviewer
+D013,DE006,3,35,3,Security Support
+D014,DE002,5,75,5,Lead Architect
+D014,DE001,4,70,4,DR Developer
+D014,DE003,4,65,4,Documentation Lead
+D014,DE004,3,60,4,Infrastructure Specialist
+D014,DE006,3,50,3,Documentation Assistant
+D015,DE004,5,42,5,Lead API Developer
+D015,DE003,4,40,4,Developer
+D015,DE001,4,38,5,Performance Reviewer
+D015,DE002,3,35,4,Developer
+D015,DE005,3,30,3,Testing Assistant
+D016,DE001,5,58,5,Lead Refactor Specialist
+D016,DE002,4,55,4,Developer
+D016,DE003,4,50,4,SQL Developer
+D016,DE004,3,45,4,Developer
+D016,DE006,3,35,3,Documentation Assistant
+D017,DE003,5,38,5,Lead Modeler
+D017,DE004,4,35,4,Developer
+D017,DE002,4,30,5,Senior Reviewer
+D017,DE001,3,28,4,Developer
+D017,DE005,3,20,3,SQL Assistant
+D018,DE002,5,65,5,Lead DevOps Engineer
+D018,DE001,4,60,4,DevOps Developer
+D018,DE004,4,55,4,Deployment Specialist
+D018,DE003,3,50,4,Developer
+D018,DE005,3,40,3,Configuration Assistant
+D019,DE004,5,48,5,Lead Integration Engineer
+D019,DE003,4,45,4,Developer
+D019,DE001,4,40,4,Consultant
+D019,DE002,3,35,4,Senior Reviewer
+D019,DE006,3,30,3,Data Validator
+D020,DE001,5,43,5,Lead Performance Specialist
+D020,DE002,4,40,4,Developer
+D020,DE003,4,38,4,Linux Specialist
+D020,DE004,3,35,4,Developer
+D020,DE005,3,25,3,Monitoring Assistant
+D021,DE003,5,52,5,Lead Data Quality Engineer
+D021,DE004,4,50,4,Developer
+D021,DE001,4,45,4,Algorithm Reviewer
+D021,DE002,3,40,4,Developer
+D021,DE005,3,35,3,Testing Assistant
+D022,DE004,5,48,5,Lead DevOps
+D022,DE001,4,45,4,Developer
+D022,DE002,4,40,4,Infrastructure Specialist
+D022,DE003,3,35,4,Developer
+D022,DE006,3,25,3,Support
+D023,DE002,5,38,5,Lead Monitoring Specialist
+D023,DE003,4,35,4,Developer
+D023,DE004,4,30,4,Dashboard Developer
+D023,DE001,3,28,4,Reviewer
+D023,DE005,3,20,3,Support
+D024,DE001,5,53,5,Lead Governance Specialist
+D024,DE002,4,50,4,Developer
+D024,DE003,4,45,4,Documentation Specialist
+D024,DE004,3,40,4,Developer
+D024,DE005,3,30,3,Research Assistant
+D025,DE003,5,43,5,Lead Optimization Specialist
+D025,DE004,4,40,4,Developer
+D025,DE001,4,38,5,Reviewer
+D025,DE002,3,35,4,Developer
+D025,DE006,3,25,3,SQL Assistant
+D026,DE004,5,33,5,Lead Developer
+D026,DE003,4,30,4,Developer
+D026,DE001,3,28,4,Reviewer
+D026,DE002,3,25,4,Developer
+D026,DE006,3,20,3,SQL Assistant
+D027,DE001,5,48,5,Lead Archival Engineer
+D027,DE002,4,45,4,Developer
+D027,DE004,4,40,4,Cloud Specialist
+D027,DE003,3,35,4,Developer
+D027,DE006,3,30,3,Archival Assistant
+D028,DE003,5,38,5,Lead Governance Specialist
+D028,DE004,4,35,4,Developer
+D028,DE005,3,25,3,Metadata Assistant
+D028,DE001,3,20,4,Reviewer
+D028,DE002,3,18,4,Developer
+D029,DE002,5,53,5,Lead Big Data Engineer
+D029,DE001,4,50,4,Developer
+D029,DE003,4,45,4,Algorithm Developer
+D029,DE004,4,40,4,Spark Developer
+D029,DE005,3,30,3,Support
+D030,DE001,5,43,5,Lead Security Engineer
+D030,DE003,4,40,4,Developer
+D030,DE002,4,35,5,Cloud Security Specialist
+D030,DE004,3,30,4,Developer
+D030,DE006,3,25,3,Documentation Assistant
+D031,DE004,5,33,5,Lead Data Modeler
+D031,DE002,4,30,4,Developer
+D031,DE003,4,28,4,SQL Specialist
+D031,DE001,3,25,4,Reviewer
+D031,DE005,3,15,3,SQL Assistant
+D032,DE002,5,63,5,Lead Lineage Specialist
+D032,DE001,4,60,4,Developer
+D032,DE004,4,55,4,Tool Integrator
+D032,DE003,3,50,4,Developer
+D032,DE005,3,40,3,Python Assistant
+D033,DE003,5,43,5,Lead Python Developer
+D033,DE004,4,40,4,Developer
+D033,DE001,4,38,5,Optimization Reviewer
+D033,DE002,3,35,4,Developer
+D033,DE006,3,25,3,Support
+D034,DE001,5,68,5,Lead DevOps Engineer
+D034,DE002,4,65,4,Developer
+D034,DE003,4,60,4,Kubernetes Specialist
+D034,DE004,4,55,4,Containerization Developer
+D034,DE005,3,40,3,Support
+D035,DE004,5,38,5,Lead Visualization Specialist
+D035,DE003,4,35,4,Developer
+D035,DE006,3,25,3,Data Analyst
+D035,DE001,3,20,4,Reviewer
+D035,DE002,3,18,4,Developer
+D036,DE002,5,48,5,Lead Security Engineer
+D036,DE001,4,45,4,Developer
+D036,DE003,4,40,4,SQL Specialist
+D036,DE004,3,35,4,Developer
+D036,DE005,3,25,3,Support
+D037,DE003,5,43,5,Lead ETL Developer
+D037,DE004,4,40,4,Developer
+D037,DE001,4,38,4,Reviewer
+D037,DE002,3,35,4,Developer
+D037,DE006,3,25,3,Support
+D038,DE001,5,33,5,Lead Cost Specialist
+D038,DE002,4,30,4,Developer
+D038,DE004,4,28,4,Reporting Developer
+D038,DE003,3,25,4,Developer
+D038,DE006,3,15,3,Support
+D039,DE003,5,28,5,Lead (Mentoring)
+D039,DE004,4,25,4,Developer (Code Review)
+D039,DE005,3,15,3,Junior Member
+D039,DE006,3,12,3,Junior Member
+D039,DE001,3,10,4,Reviewer
+D040,DE004,5,22,4,Lead Developer
+D040,DE005,4,20,4,Developer
+D040,DE006,3,18,3,Assistant Developer
+D040,DE003,3,15,4,Reviewer
+D040,DE002,3,12,3,Support
+D041,DE006,5,32,4,Lead Developer
+D041,DE005,4,30,3,Assistant Developer
+D041,DE004,3,25,4,Reviewer
+D041,DE001,3,20,3,Support
+D041,DE003,3,18,3,Developer
+D042,DE005,5,18,4,Lead Developer
+D042,DE006,4,15,3,Support
+D042,DE004,3,12,4,Reviewer
+D042,DE003,3,10,3,Developer
+D042,DE001,3,8,3,Support
+D043,DE006,5,12,4,Lead Developer
+D043,DE005,4,10,3,Developer
+D043,DE004,3,8,4,Reviewer
+D043,DE002,3,6,3,Support
+D043,DE001,3,5,3,Support
+D044,DE005,5,7,4,Lead Developer
+D044,DE006,4,6,4,Assistant Developer
+D044,DE003,3,5,3,Reviewer
+D044,DE002,3,4,3,Support
+D044,DE001,3,3,3,Support
+D045,DE006,5,12,4,Lead Developer
+D045,DE005,4,10,3,Developer
+D045,DE004,3,8,4,Reviewer
+D045,DE003,3,6,3,Support
+D045,DE002,3,5,3,Support
+D046,DE005,5,28,4,Lead Developer
+D046,DE006,4,25,3,Assistant Developer
+D046,DE004,3,20,4,Reviewer
+D046,DE001,3,18,3,Support
+D046,DE002,3,15,3,Developer
+D047,DE006,5,22,4,Lead Developer
+D047,DE005,4,20,3,Assistant Developer
+D047,DE004,3,15,4,Reviewer
+D047,DE003,3,12,3,Developer
+D047,DE001,3,10,3,Support
+D048,DE005,5,18,4,Lead Developer
+D048,DE006,4,15,3,Assistant Developer
+D048,DE003,3,12,4,Reviewer
+D048,DE002,3,10,3,Support
+D048,DE004,3,8,3,Developer
+D049,DE006,5,32,4,Lead Developer
+D049,DE005,4,28,3,Assistant Developer
+D049,DE002,3,25,4,Reviewer
+D049,DE001,3,20,3,Support
+D049,DE004,3,18,3,Developer
+D050,DE005,5,7,4,Lead Support
+D050,DE006,4,6,3,Support
+D050,DE004,3,5,4,Reviewer
+D050,DE003,3,4,3,Support
+D050,DE002,3,3,3,Support
+D051,DE006,5,18,4,Lead Developer
+D051,DE005,4,15,3,Assistant Developer
+D051,DE001,3,12,4,Reviewer
+D051,DE004,3,10,3,Support
+D051,DE002,3,8,3,Support
+D052,DE005,5,12,4,Lead Developer
+D052,DE006,4,10,3,Assistant Developer
+D052,DE003,3,8,4,Reviewer
+D052,DE001,3,6,3,Support
+D052,DE004,3,5,3,Support
+D053,DE006,5,28,4,Lead Developer
+D053,DE005,4,25,3,Assistant Developer
+D053,DE002,3,20,4,Reviewer
+D053,DE004,3,18,3,Support
+D053,DE001,3,15,3,Support
+D054,DE005,5,18,4,Lead Developer
+D054,DE006,4,15,3,Assistant Developer
+D054,DE003,3,12,4,Reviewer
+D054,DE002,3,10,3,Support
+D054,DE001,3,8,3,Support
+D055,DE006,5,12,4,Lead Developer
+D055,DE005,4,10,3,Assistant Developer
+D055,DE001,3,8,4,Reviewer
+D055,DE003,3,6,3,Support
+D055,DE004,3,5,3,Support
+D056,DE005,5,7,4,Lead Developer
+D056,DE006,4,6,3,Assistant Developer
+D056,DE002,3,5,4,Reviewer
+D056,DE003,3,4,3,Support
+D056,DE004,3,3,3,Support
+D057,DE006,5,7,4,Lead Support
+D057,DE005,4,6,3,Support
+D057,DE004,3,5,4,Reviewer
+D057,DE001,3,4,3,Support
+D057,DE002,3,3,3,Support
+D058,DE005,5,22,4,Lead Developer
+D058,DE006,4,20,3,Assistant Developer
+D058,DE003,3,15,4,Reviewer
+D058,DE002,3,12,3,Support
+D058,DE001,3,10,3,Support
+D059,DE006,5,18,4,Lead Developer
+D059,DE005,4,15,3,Assistant Developer
+D059,DE004,3,12,4,Reviewer
+D059,DE003,3,10,3,Support
+D059,DE002,3,8,3,Support
+D060,DE005,5,12,4,Lead Developer
+D060,DE006,4,10,3,Assistant Developer
+D060,DE002,3,8,4,Reviewer
+D060,DE001,3,6,3,Support
+D060,DE004,3,5,3,Support
+PMT01,P001,5,42,5,Lead Project Manager
+PMT01,P002,4,38,5,QA Strategy Consultant
+PMT01,P003,4,35,4,Automation Planning Support
+PMT01,P004,3,30,4,Junior Support
+PMT01,P005,3,25,3,Documentation Support
+PMT02,P002,5,55,5,Lead Automation Architect
+PMT02,P003,4,50,4,Developer
+PMT02,P001,4,45,4,PM Consultant
+PMT02,P004,3,40,3,Testing Support
+PMT02,P005,3,35,3,Support Analyst
+PMT03,P003,5,32,4,Lead Regression Tester
+PMT03,P004,4,30,4,Tester
+PMT03,P005,4,28,3,Junior Tester
+PMT03,P002,3,25,4,Senior Reviewer
+PMT03,P001,3,20,4,Review Support
+PMT04,P004,5,38,5,Lead Performance Tester
+PMT04,P003,4,35,4,Developer
+PMT04,P001,4,30,4,Reviewer
+PMT04,P005,3,25,3,Testing Support
+PMT04,P002,3,20,4,Support Analyst
+PMT05,P005,5,28,5,Lead Risk Manager
+PMT05,P002,4,25,4,Consultant
+PMT05,P003,4,20,4,Support
+PMT05,P004,3,15,3,Assistant
+PMT05,P001,3,12,4,Reviewer
+PMT06,P001,5,22,5,Lead Test Planner
+PMT06,P002,4,20,4,PM Reviewer
+PMT06,P004,3,18,4,Documentation Support
+PMT06,P003,3,15,4,Support
+PMT06,P005,3,10,4,Junior Support
+PMT07,P002,5,32,5,Lead Automation Developer
+PMT07,P003,4,30,4,Reviewer
+PMT07,P004,3,25,4,Testing Support
+PMT07,P005,3,20,3,Junior Assistant
+PMT07,P001,3,15,4,Support Review
+PMT08,P003,5,18,5,Lead Scrum Master
+PMT08,P001,4,15,4,Facilitator Support
+PMT08,P002,4,12,4,Support
+PMT08,P004,3,10,4,Participant
+PMT08,P005,3,8,4,Participant
+PMT09,P004,5,28,4,Lead Security Tester
+PMT09,P002,4,25,4,Reviewer
+PMT09,P003,3,20,4,Support
+PMT09,P005,3,15,3,Assistant
+PMT09,P001,3,10,4,Review Support
+PMT10,P005,5,18,4,Lead DB Tester
+PMT10,P004,4,15,3,Tester
+PMT10,P003,3,12,4,Reviewer
+PMT10,P001,3,10,4,Support Analyst
+PMT10,P002,3,8,4,Reviewer
+PMT11,P001,5,22,5,Lead Code Reviewer
+PMT11,P002,4,20,4,Reviewer
+PMT11,P003,4,18,4,Consultant
+PMT11,P004,3,15,4,Support
+PMT11,P005,3,12,4,Support
+PMT12,P002,5,23,4,Lead Mobile Tester
+PMT12,P005,4,20,3,Tester
+PMT12,P003,3,18,4,Reviewer
+PMT12,P001,3,15,4,Support Analyst
+PMT12,P004,3,12,4,Support
+PMT13,P003,5,12,5,Lead Facilitator
+PMT13,P001,4,10,4,Participant
+PMT13,P002,4,8,4,Participant
+PMT13,P004,3,7,4,Support
+PMT13,P005,3,6,4,Support
+PMT14,P004,5,33,5,Lead Data Scripting
+PMT14,P003,4,30,4,Developer
+PMT14,P005,3,25,3,Testing Support
+PMT14,P002,3,20,4,Assistant
+PMT14,P001,3,15,4,Reviewer
+PMT15,P005,5,12,5,Lead Reporting
+PMT15,P001,4,10,4,PM Reviewer
+PMT15,P004,3,8,4,Data Support
+PMT15,P002,3,7,4,Support Analyst
+PMT15,P003,3,6,4,Reviewer
+PMT16,P001,5,28,4,Lead Manual Tester
+PMT16,P004,4,25,4,Tester
+PMT16,P003,3,20,4,Reviewer
+PMT16,P002,3,18,4,Support
+PMT16,P005,3,15,4,Junior Tester
+PMT17,P002,5,38,5,Lead Automation Bug Fix
+PMT17,P003,4,35,4,Reviewer
+PMT17,P004,3,30,4,Reproduction Support
+PMT17,P005,3,25,3,Support
+PMT17,P001,3,20,4,Documentation
+PMT18,P003,5,48,5,Lead Contract Tester
+PMT18,P002,4,45,4,Developer
+PMT18,P001,4,40,4,Architecture Reviewer
+PMT18,P004,3,35,3,Testing Support
+PMT18,P005,3,30,4,Support Analyst
+PMT19,P004,5,18,4,Lead Review Preparation
+PMT19,P001,4,15,4,Content Preparation
+PMT19,P002,4,12,4,Demo Support
+PMT19,P003,3,10,4,Support
+PMT19,P005,3,8,4,Junior Support
+PMT20,P005,5,23,5,Lead Defect Triage
+PMT20,P002,4,20,4,Triage Support
+PMT20,P003,4,18,4,Support
+PMT20,P004,3,15,4,Junior Triage
+PMT20,P001,3,12,4,Reviewer
+PMT21,P001,5,28,4,Lead Performance Reporter
+PMT21,P002,4,25,4,Analyst
+PMT21,P004,3,20,4,Data Support
+PMT21,P003,3,18,4,Reviewer
+PMT21,P005,3,15,4,Support
+PMT22,P002,5,12,4,Lead Environment Updater
+PMT22,P004,4,10,3,Support
+PMT22,P005,3,8,3,Support
+PMT22,P001,3,7,4,Reviewer
+PMT22,P003,3,6,4,Support
+PMT23,P003,5,13,4,Lead Sanity Tester
+PMT23,P004,4,10,3,Tester
+PMT23,P002,3,8,4,Reviewer
+PMT23,P001,3,7,4,Support
+PMT23,P005,3,6,4,Support
+PMT24,P004,5,23,4,Lead Input Tester
+PMT24,P005,4,20,4,Tester
+PMT24,P003,3,18,4,Reviewer
+PMT24,P002,3,15,4,Support
+PMT24,P001,3,12,4,Reviewer
+PMT25,P005,5,18,5,Lead Standardization
+PMT25,P001,4,15,4,PM Reviewer
+PMT25,P004,3,12,4,Documentation Support
+PMT25,P003,3,10,4,Support
+PMT25,P002,3,8,4,Reviewer
+PMT26,P001,4,23,5,Reviewer
+PMT26,P002,4,20,4,Developer
+PMT26,P003,4,18,4,Developer
+PMT26,P004,3,15,3,Support
+PMT26,P005,3,12,3,Assistant
+PMT27,P001,4,18,4,Reviewer
+PMT27,P002,3,12,4,Reviewer
+PMT27,P003,3,10,4,Support
+PMT27,P004,4,15,3,Developer
+PMT27,P005,3,10,3,Tester
+PMT28,P001,3,18,4,Support
+PMT28,P002,3,18,4,Support
+PMT28,P003,3,20,4,Reviewer
+PMT28,P004,4,28,4,Developer
+PMT28,P005,3,25,4,Tester
+PMT29,P001,3,18,4,Reviewer
+PMT29,P002,4,28,5,Developer
+PMT29,P003,3,18,4,Reviewer
+PMT29,P004,4,25,4,Tester
+PMT29,P005,3,20,3,Assistant
+PMT30,P001,4,35,4,Consultant
+PMT30,P002,4,40,4,Reviewer
+PMT30,P003,4,43,5,Developer
+PMT30,P004,3,30,3,Testing Support
+PMT30,P005,3,25,3,Assistant
+PMT31,P001,4,18,5,Reviewer
+PMT31,P002,4,15,4,QA Reviewer
+PMT31,P003,4,12,4,Documentation Check
+PMT31,P004,3,10,4,Support
+PMT31,P005,3,8,4,Support
+PMT32,P001,4,20,4,PM Reviewer
+PMT32,P002,4,23,4,Developer
+PMT32,P003,3,15,4,Support
+PMT32,P004,3,18,4,Data Support
+PMT32,P005,3,15,4,Support
+PMT33,P001,3,10,4,Support
+PMT33,P002,3,10,4,Support
+PMT33,P003,3,12,4,Reviewer
+PMT33,P004,4,15,4,Tester
+PMT33,P005,4,18,4,Developer
+PMT34,P001,3,8,4,Support
+PMT34,P002,3,10,4,Tester
+PMT34,P003,3,8,4,Reviewer
+PMT34,P004,4,10,4,Tester
+PMT34,P005,4,12,4,Tester
+PMT35,P001,3,15,4,Support
+PMT35,P002,3,18,4,Reviewer
+PMT35,P003,3,15,4,Support
+PMT35,P004,4,23,4,Developer
+PMT35,P005,4,20,4,Tester
+PMT36,P001,3,10,4,Support
+PMT36,P002,3,12,4,Support
+PMT36,P003,3,12,4,Reviewer
+PMT36,P004,4,15,4,Support
+PMT36,P005,4,18,4,Developer
+PMT37,P001,4,7,5,Triage Analyst
+PMT37,P002,3,5,4,Triage Support
+PMT37,P003,3,4,4,Support
+PMT37,P004,3,3,4,Support
+PMT37,P005,3,2,4,Support
+PMT38,P001,3,15,4,Support
+PMT38,P002,3,15,4,Support
+PMT38,P003,3,18,4,Reviewer
+PMT38,P004,4,23,4,Developer
+PMT38,P005,4,20,4,Tester
+PMT39,P001,3,8,4,Support
+PMT39,P002,3,10,4,Support
+PMT39,P003,3,8,4,Reviewer
+PMT39,P004,4,10,4,Support
+PMT39,P005,4,13,4,Developer
+PMT40,P001,4,13,5,Developer
+PMT40,P002,3,8,4,Reviewer
+PMT40,P003,3,8,4,Reviewer
+PMT40,P004,4,10,4,Data Compilation
+PMT40,P005,3,12,5,Developer
+PMT41,P001,3,8,4,Support
+PMT41,P002,3,10,4,Reviewer
+PMT41,P003,3,8,4,Support
+PMT41,P004,4,10,4,Reviewer
+PMT41,P005,4,13,4,Developer
+PMT42,P001,4,5,4,Reviewer
+PMT42,P002,5,7,5,Developer
+PMT42,P003,3,4,4,Support
+PMT42,P004,3,4,4,Support
+PMT42,P005,3,3,4,Support
+PMT43,P001,4,15,4,Tester
+PMT43,P002,3,12,4,Reviewer
+PMT43,P003,3,12,4,Reviewer
+PMT43,P004,4,18,4,Developer
+PMT43,P005,4,15,4,Tester
+PMT44,P001,3,3,3,Support
+PMT44,P002,3,5,4,Support
+PMT44,P003,4,7,4,Developer
+PMT44,P004,4,5,4,Support
+PMT44,P005,3,3,3,Support
+PMT45,P001,3,8,4,Reviewer
+PMT45,P002,3,10,4,Support
+PMT45,P003,3,8,4,Reviewer
+PMT45,P004,4,10,4,Support
+PMT45,P005,4,13,4,Developer
+PMT46,P001,3,8,4,Reviewer
+PMT46,P002,3,10,4,Tester
+PMT46,P003,3,8,4,Reviewer
+PMT46,P004,4,13,4,Developer
+PMT46,P005,4,10,4,Tester
+PMT47,P001,3,8,4,Reviewer
+PMT47,P002,3,10,4,Tester
+PMT47,P003,3,8,4,Reviewer
+PMT47,P004,4,10,4,Tester
+PMT47,P005,4,13,4,Developer
+PMT48,P001,3,3,4,Reviewer
+PMT48,P002,3,5,4,Tester
+PMT48,P003,3,3,4,Reviewer
+PMT48,P004,4,5,4,Tester
+PMT48,P005,4,7,4,Tester
+PMT49,P001,3,8,4,Reviewer
+PMT49,P002,3,10,4,Designer
+PMT49,P003,3,8,4,Reviewer
+PMT49,P004,4,10,4,Designer
+PMT49,P005,4,13,4,Developer
+PMT50,P001,4,5,4,PM Reviewer
+PMT50,P002,5,7,5,Developer
+PMT50,P003,3,3,4,Support
+PMT50,P004,3,2,4,Support
+PMT50,P005,3,1,4,Support
+QA001,Q001,5,38,5,Lead Automation Developer
+QA001,Q002,4,35,4,Developer
+QA001,Q003,4,30,5,Senior Reviewer
+QA001,Q004,3,25,4,Testing Support
+QA001,Q005,3,20,3,Junior Assistant
+QA002,Q002,5,48,5,Lead Performance Engineer
+QA002,Q001,4,45,4,Developer
+QA002,Q003,4,40,4,Reviewer
+QA002,Q004,3,35,4,Data Analyst
+QA002,Q005,3,30,3,Scripting Support
+QA003,Q003,5,43,5,Lead Test Execution
+QA003,Q004,4,40,4,Tester
+QA003,Q005,4,38,3,Tester
+QA003,Q006,3,30,3,Junior Assistant
+QA003,Q001,3,25,4,Reviewer
+QA004,Q004,5,33,5,Lead API Automation
+QA004,Q002,4,30,4,Developer
+QA004,Q003,4,28,4,Developer
+QA004,Q001,3,25,4,Reviewer
+QA004,Q005,3,20,3,Testing Support
+QA005,Q005,5,55,5,Lead Security Specialist
+QA005,Q001,4,50,4,Reviewer
+QA005,Q003,4,45,4,Scripting Developer
+QA005,Q002,3,40,4,Reviewer
+QA005,Q004,3,35,4,Analysis Support
+QA006,Q006,5,28,5,Lead Test Planner
+QA006,Q003,4,25,4,Strategy Reviewer
+QA006,Q004,3,20,4,Documentation Support
+QA006,Q005,3,18,3,Documentation Support
+QA006,Q001,3,15,4,Reviewer
+QA007,Q001,5,18,4,Lead Mobile Tester
+QA007,Q005,4,15,4,Tester
+QA007,Q006,3,12,3,Junior Assistant
+QA007,Q004,3,10,4,Reviewer
+QA007,Q003,3,8,4,Support
+QA008,Q002,5,38,5,Lead DB Tester
+QA008,Q001,4,35,4,Reviewer
+QA008,Q003,4,30,4,SQL Specialist
+QA008,Q004,3,25,4,Testing Support
+QA008,Q005,3,20,3,SQL Assistant
+QA009,Q003,5,22,5,Lead Code Reviewer
+QA009,Q001,4,20,4,Reviewer
+QA009,Q002,4,18,4,Developer Context
+QA009,Q004,3,15,4,Junior Reviewer
+QA009,Q005,3,12,3,Support
+QA010,Q004,5,43,5,Lead DevOps QA
+QA010,Q003,4,40,4,Consultant
+QA010,Q001,4,38,4,Developer
+QA010,Q002,3,35,4,Reviewer
+QA010,Q005,3,30,3,Support
+QA011,Q005,5,28,4,Lead Functional Tester
+QA011,Q004,4,25,3,Tester
+QA011,Q006,3,20,3,Assistant
+QA011,Q003,3,18,4,Reviewer
+QA011,Q002,3,15,4,Support
+QA012,Q006,5,33,5,Lead Test Designer
+QA012,Q001,4,30,4,Designer
+QA012,Q002,4,28,4,Designer
+QA012,Q004,3,20,4,Documentation Support
+QA012,Q003,3,18,4,Reviewer
+QA013,Q001,5,18,5,Lead Functional Tester
+QA013,Q004,4,15,4,Tester
+QA013,Q005,3,12,3,Assistant
+QA013,Q003,3,10,4,Reviewer
+QA013,Q002,3,8,4,Support
+QA014,Q002,5,65,5,Lead Performance Engineer
+QA014,Q001,4,60,4,Reviewer
+QA014,Q003,4,55,4,Scripting
+QA014,Q004,3,45,4,Data Analyst
+QA014,Q005,3,40,3,Support
+QA015,Q003,5,33,5,Lead Accessibility Auditor
+QA015,Q002,4,30,4,Reviewer
+QA015,Q004,3,25,4,Tester
+QA015,Q005,3,20,3,Tester
+QA015,Q001,3,18,4,Reviewer
+QA016,Q004,5,23,5,Lead Tester
+QA016,Q003,4,20,4,Reviewer
+QA016,Q005,3,18,3,Assistant
+QA016,Q006,3,15,3,Assistant
+QA016,Q002,3,12,4,Support
+QA017,Q005,5,60,5,Lead Performance Engineer
+QA017,Q001,4,55,4,Reviewer
+QA017,Q003,4,50,4,Developer
+QA017,Q004,3,40,4,Analysis Support
+QA017,Q006,3,35,3,Scripting Support
+QA018,Q006,5,28,5,Lead Defect Analyst
+QA018,Q002,4,25,4,Reviewer
+QA018,Q003,4,20,4,Developer Context
+QA018,Q005,3,15,3,Documentation Support
+QA018,Q004,3,12,4,Support
+QA019,Q001,5,18,5,Lead Environment Setup
+QA019,Q003,4,15,4,Setup Support
+QA019,Q004,3,12,4,Support
+QA019,Q005,3,10,3,Support
+QA019,Q006,3,8,3,Support
+QA020,Q002,5,23,5,Lead Scripting Developer
+QA020,Q004,4,20,4,Developer
+QA020,Q005,3,18,3,Assistant
+QA020,Q006,3,15,3,Assistant
+QA020,Q001,3,12,4,Reviewer
+QA021,Q003,5,33,5,Lead Usability Planner
+QA021,Q001,4,30,4,Observer
+QA021,Q002,3,25,4,Tester
+QA021,Q004,3,20,4,Tester
+QA021,Q005,3,15,3,Support
+QA022,Q004,5,13,4,Lead Script Execution
+QA022,Q005,4,10,3,Tester
+QA022,Q006,3,8,3,Assistant
+QA022,Q003,3,6,4,Reviewer
+QA022,Q002,3,5,4,Support
+QA023,Q005,5,28,4,Lead Exploratory Tester
+QA023,Q004,4,25,3,Tester
+QA023,Q006,3,20,3,Tester
+QA023,Q003,3,18,4,Reviewer
+QA023,Q002,3,15,4,Support
+QA024,Q006,5,43,5,Lead Automation Maintenance
+QA024,Q003,4,40,4,Developer
+QA024,Q002,4,38,4,Reviewer
+QA024,Q004,3,30,4,Support
+QA024,Q005,3,25,3,Junior Support
+QA025,Q001,5,33,5,Lead Security Engineer
+QA025,Q002,4,30,4,Developer
+QA025,Q003,4,28,4,Developer
+QA025,Q004,3,25,4,Reviewer
+QA025,Q005,3,20,3,Support
+QA026,Q002,5,38,5,Lead Integration Tester
+QA026,Q004,4,35,4,Tester
+QA026,Q005,3,30,3,Tester
+QA026,Q006,3,25,3,Assistant
+QA026,Q003,3,20,4,Reviewer
+QA027,Q003,5,33,5,Lead Python Developer
+QA027,Q004,4,30,4,Developer
+QA027,Q005,3,25,3,Assistant
+QA027,Q001,3,20,4,Reviewer
+QA027,Q002,3,18,4,Support
+QA028,Q004,5,48,5,Lead Accessibility Remediation
+QA028,Q001,4,45,4,Consultant
+QA028,Q002,4,40,4,Developer
+QA028,Q003,3,35,4,Developer
+QA028,Q005,3,30,3,Support
+QA029,Q005,5,18,4,Lead Documentation
+QA029,Q004,4,15,3,Documentation Support
+QA029,Q006,3,12,3,Documentation Support
+QA029,Q003,3,10,4,Reviewer
+QA029,Q002,3,8,4,Support
+QA030,Q006,5,28,5,Lead Mobile Tester
+QA030,Q005,4,25,4,Tester
+QA030,Q004,3,20,4,Reviewer
+QA030,Q003,3,18,4,Support
+QA030,Q002,3,15,4,Support
+QA031,Q001,5,23,5,Lead SQL Specialist
+QA031,Q002,4,20,4,Developer
+QA031,Q003,4,18,4,Reviewer
+QA031,Q004,3,15,4,Support
+QA031,Q005,3,12,3,Assistant
+QA032,Q002,5,38,5,Lead Performance Analyst
+QA032,Q001,4,35,4,Reviewer
+QA032,Q003,4,30,4,Scripting
+QA032,Q004,3,25,4,Analysis Support
+QA032,Q005,3,20,3,Support
+QA033,Q003,5,43,5,Lead Manual Tester
+QA033,Q004,4,40,4,Tester
+QA033,Q005,4,38,3,Tester
+QA033,Q006,3,30,3,Assistant
+QA033,Q001,3,25,4,Reviewer
+QA034,Q004,5,33,5,Lead Optimization Reviewer
+QA034,Q001,4,30,4,Consultant
+QA034,Q002,4,28,4,Developer
+QA034,Q003,3,25,4,SQL Support
+QA034,Q005,3,20,3,Support
+QA035,Q005,5,53,5,Lead Contract Tester
+QA035,Q002,4,50,4,Developer
+QA035,Q003,4,45,4,Reviewer
+QA035,Q001,3,40,4,Support
+QA035,Q004,3,35,4,Developer
+QA036,Q006,5,28,5,Lead Mobile Automation
+QA036,Q003,4,25,4,Developer
+QA036,Q002,3,20,4,Support
+QA036,Q005,3,15,3,Assistant
+QA036,Q004,3,12,4,Reviewer
+QA037,Q001,5,33,5,Lead Defect Retester
+QA037,Q004,4,30,4,Tester
+QA037,Q005,3,25,3,Assistant
+QA037,Q006,3,20,3,Assistant
+QA037,Q003,3,15,4,Reviewer
+QA038,Q002,5,38,5,Lead Python Specialist
+QA038,Q001,4,35,4,Developer
+QA038,Q003,4,30,4,Reviewer
+QA038,Q004,3,25,4,Support
+QA038,Q005,3,20,3,Support
+QA039,Q003,5,33,5,Lead Documentation Reviewer
+QA039,Q001,4,30,4,Reviewer
+QA039,Q002,4,28,4,Documentation Support
+QA039,Q004,3,25,4,Junior Reviewer
+QA039,Q005,3,20,3,Assistant
+QA040,Q004,5,23,4,Lead Tester
+QA040,Q005,4,20,4,Tester
+QA040,Q006,3,18,3,Assistant
+QA040,Q003,3,15,4,Senior Reviewer
+QA040,Q002,3,12,3,Support
+QA041,Q005,5,18,4,Lead Bug Reporter
+QA041,Q004,4,15,4,Investigator
+QA041,Q006,3,12,3,Documentation Support
+QA041,Q003,3,10,4,Reviewer
+QA041,Q001,3,8,3,Support
+QA042,Q006,5,13,4,Lead DB Tester
+QA042,Q005,4,10,3,Tester
+QA042,Q004,3,8,4,Reviewer
+QA042,Q003,3,6,3,Support
+QA042,Q002,3,5,3,Support
+QA043,Q001,5,13,4,Lead Mobile Tester
+QA043,Q006,4,10,3,Tester
+QA043,Q005,3,8,3,Assistant
+QA043,Q004,3,6,4,Reviewer
+QA043,Q003,3,5,4,Support
+QA044,Q002,5,8,5,Lead Documentation
+QA044,Q005,4,5,4,Assistant
+QA044,Q006,3,3,4,Reviewer
+QA044,Q003,3,2,4,Support
+QA044,Q001,3,1,4,Support
+QA045,Q003,5,13,4,Lead Smoke Tester
+QA045,Q004,4,10,4,Tester
+QA045,Q005,3,8,3,Assistant
+QA045,Q006,3,6,3,Assistant
+QA045,Q001,3,5,4,Reviewer
+QA046,Q004,5,18,4,Lead Test Designer
+QA046,Q005,4,15,3,Assistant
+QA046,Q006,3,12,4,Reviewer
+QA046,Q002,3,10,4,Support
+QA046,Q001,3,8,4,Support
+QA047,Q005,5,23,4,Lead Tester
+QA047,Q004,4,20,4,Tester
+QA047,Q006,3,18,3,Assistant
+QA047,Q003,3,15,4,Reviewer
+QA047,Q002,3,12,4,Support
+QA048,Q006,5,13,4,Lead API Tester
+QA048,Q005,4,10,3,Tester
+QA048,Q004,3,8,4,Reviewer
+QA048,Q003,3,6,4,Support
+QA048,Q002,3,5,4,Support
+QA049,Q001,5,18,5,Lead Documentation Support
+QA049,Q004,4,15,4,Documentation Support
+QA049,Q005,3,12,3,Assistant
+QA049,Q006,3,10,3,Assistant
+QA049,Q003,3,8,4,Reviewer
+QA050,Q002,5,18,5,Lead Tester
+QA050,Q005,4,15,4,Tester
+QA050,Q006,3,12,3,Tester
+QA050,Q003,3,10,4,Reviewer
+QA050,Q004,3,8,4,Support
+QA051,Q003,5,23,5,Lead Manual Verification
+QA051,Q005,4,20,3,Tester
+QA051,Q004,3,18,4,Reviewer
+QA051,Q006,3,15,3,Assistant
+QA051,Q001,3,12,4,Support
+QA052,Q004,5,13,4,Lead Reviewer
+QA052,Q005,4,10,3,Assistant
+QA052,Q006,3,8,4,Reviewer
+QA052,Q003,3,6,4,Support
+QA052,Q002,3,5,4,Support
+QA053,Q005,5,18,4,Lead Retester
+QA053,Q004,4,15,4,Tester
+QA053,Q006,3,12,3,Assistant
+QA053,Q001,3,10,4,Reviewer
+QA053,Q002,3,8,4,Support
+QA054,Q006,5,23,4,Lead Security Tester
+QA054,Q005,4,20,4,Tester
+QA054,Q004,3,18,3,Assistant
+QA054,Q003,3,15,4,Reviewer
+QA054,Q002,3,12,4,Support
+QA055,Q001,5,18,5,Lead Documentation Maintenance
+QA055,Q004,4,15,4,Documentation Support
+QA055,Q006,3,12,3,Junior Assistant
+QA055,Q003,3,10,4,Reviewer
+QA055,Q002,3,8,4,Support
+QA056,Q002,5,13,5,Lead Tester
+QA056,Q006,4,10,3,Tester
+QA056,Q005,3,8,4,Reviewer
+QA056,Q003,3,6,4,Support
+QA056,Q001,3,5,4,Support
+QA057,Q003,5,13,5,Lead Documentation Reviewer
+QA057,Q004,4,10,3,Support
+QA057,Q005,3,8,3,Support
+QA057,Q006,3,6,3,Support
+QA057,Q002,3,5,4,Reviewer
+QA058,Q004,5,23,5,Lead Code Reviewer
+QA058,Q003,4,20,4,Reviewer
+QA058,Q005,3,18,3,Support
+QA058,Q006,3,15,3,Support
+QA058,Q001,3,12,4,Reviewer
+QA059,Q005,5,18,4,Lead Tester
+QA059,Q004,4,15,4,Tester
+QA059,Q006,3,12,3,Assistant
+QA059,Q003,3,10,4,Reviewer
+QA059,Q002,3,8,4,Support
+QA060,Q006,5,13,4,Lead Documentation
+QA060,Q005,4,10,3,Assistant
+QA060,Q004,3,8,4,Reviewer
+QA060,Q003,3,6,4,Reviewer
+QA060,Q002,3,5,4,Support

@@ -1,0 +1,83 @@
+{
+    "task_id": "TEST_001",
+    "title": "Payment System Microservice",
+    "description": "Develop microservice for payment processing",
+    "domain": "backend",
+    "priority": "high",
+    "estimated_hours": 100.0,
+    "required_role_level": "Senior",
+    "complexity_score": 8,
+    "deadline": "2025-12-15",
+    "tags": "microservices,payment,backend",
+    "required_skills": [
+        {
+            "skill": "java",
+            "required": true,
+            "importance": 5,
+            "min_level": "mid",
+            "years_experience_required": 3
+        },
+        {
+            "skill": "Spring Boot",
+            "required": true,
+            "importance": 4,
+            "min_level": "mid",
+            "years_experience_required": 2
+        },
+        {
+            "skill": "MySQL",
+            "required": true,
+            "importance": 4,
+            "min_level": "mid",
+            "years_experience_required": 4
+        },
+        {
+            "skill": "Microservices",
+            "required": true,
+            "importance": 4,
+            "min_level": "mid",
+            "years_experience_required": 3
+        }
+    ],
+
+    "task_id": "TEST_FE_001",
+    "title": "Landing Page UI Development",
+    "description": "Develop a responsive landing page with animations and reusable components",
+    "domain": "frontend",
+    "priority": "high",
+    "estimated_hours": 60.0,
+    "required_role_level": "Mid",
+    "complexity_score": 6,
+    "deadline": "2025-11-30",
+    "tags": "frontend,react,ui,landing-page",
+    "required_skills": [
+        {
+            "skill": "ReactJS",
+            "required": true,
+            "importance": 5,
+            "min_level": "mid",
+            "years_experience_required": 2
+        },
+        {
+            "skill": "JavaScript",
+            "required": true,
+            "importance": 5,
+            "min_level": "mid",
+            "years_experience_required": 3
+        },
+        {
+            "skill": "HTML/CSS",
+            "required": true,
+            "importance": 4,
+            "min_level": "mid",
+            "years_experience_required": 2
+        },
+        {
+            "skill": "Figma",
+            "required": false,
+            "importance": 3,
+            "min_level": "junior",
+            "years_experience_required": 1
+        }
+    ]
+}

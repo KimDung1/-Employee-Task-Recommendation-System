@@ -1,0 +1,116 @@
+{
+  "task_id": "TEST_001",
+  "task_title": "Payment System Microservice",
+  "recommendations": [
+    {
+      "rank": 1,
+      "employee_id": "B003",
+      "employee_name": "Le Hoang Nam",
+      "predicted_relevance": 4.776298276240044,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 11,
+      "available_hours": 44,
+      "avg_rating": 4.9
+    },
+    {
+      "rank": 2,
+      "employee_id": "B004",
+      "employee_name": "Pham Thanh Long",
+      "predicted_relevance": 4.673382533135814,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 12,
+      "available_hours": 52,
+      "avg_rating": 4.8
+    },
+    {
+      "rank": 3,
+      "employee_id": "B001",
+      "employee_name": "Nguyen Van An",
+      "predicted_relevance": 4.6026224104977675,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 9,
+      "available_hours": 58,
+      "avg_rating": 4.8
+    },
+    {
+      "rank": 4,
+      "employee_id": "B002",
+      "employee_name": "Tran Quang Minh",
+      "predicted_relevance": 4.60074990812799,
+      "department": "Backend Engineering",
+      "role_level": 5,
+      "experience_years": 10,
+      "available_hours": 62,
+      "avg_rating": 4.7
+    },
+    {
+      "rank": 5,
+      "employee_id": "FP01",
+      "employee_name": "Chris Evans",
+      "predicted_relevance": 4.583974426707009,
+      "department": "Frontend Engineering",
+      "role_level": 5,
+      "experience_years": 7,
+      "available_hours": 12,
+      "avg_rating": 4.8
+    },
+    {
+      "rank": 6,
+      "employee_id": "FP02",
+      "employee_name": "Sarah Connor",
+      "predicted_relevance": 4.583974426707009,
+      "department": "Frontend Engineering",
+      "role_level": 5,
+      "experience_years": 7,
+      "available_hours": 15,
+      "avg_rating": 4.7
+    },
+    {
+      "rank": 7,
+      "employee_id": "FP03",
+      "employee_name": "Jason Lee",
+      "predicted_relevance": 4.579652350165424,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 6,
+      "available_hours": 18,
+      "avg_rating": 4.6
+    },
+    {
+      "rank": 8,
+      "employee_id": "FP04",
+      "employee_name": "Tran Duc Bo",
+      "predicted_relevance": 4.524970948293872,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 5,
+      "available_hours": 20,
+      "avg_rating": 4.5
+    },
+    {
+      "rank": 9,
+      "employee_id": "FP06",
+      "employee_name": "Hoang Manh",
+      "predicted_relevance": 4.507007662922393,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 5,
+      "available_hours": 25,
+      "avg_rating": 4.4
+    },
+    {
+      "rank": 10,
+      "employee_id": "FP05",
+      "employee_name": "Vo Thi Hong",
+      "predicted_relevance": 4.505077894093302,
+      "department": "Frontend Engineering",
+      "role_level": 4,
+      "experience_years": 5,
+      "available_hours": 22,
+      "avg_rating": 4.4
+    }
+  ]
+}

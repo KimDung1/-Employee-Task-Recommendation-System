@@ -1,0 +1,501 @@
+task_id,title,description,domain,priority,estimated_hours,status,required_role_level,deadline,tags,complexity_score
+T001,Payment System Microservice,Develop microservice for payment processing,backend,high,140,completed,4,10/15/2025,"microservices,payment,backend",8
+T002,User Authentication API,Build secure JWT-based authentication system,backend,high,90,completed,4,9/30/2025,"authentication,security,api",7
+T003,Order Management System,Create order processing system,backend,high,115,completed,4,10/10/2025,"orders,inventory,backend",7
+T004,Database Optimization,Optimize MySQL queries and indexing,backend,medium,55,completed,3,9/25/2025,"database,optimization",5
+T005,API Rate Limiting,Implement Redis-based rate limiting,backend,medium,50,completed,3,9/28/2025,"redis,api,security",6
+T006,Logging System,Build centralized ELK logging,backend,medium,80,completed,4,10/5/2025,"logging,monitoring",6
+T007,Docker Containerization,Containerize backend services,backend,medium,60,completed,3,10/1/2025,"docker,devops",5
+T008,CI/CD Pipeline,Setup Jenkins pipeline,backend,high,85,completed,4,10/8/2025,"ci/cd,devops",7
+T009,Cache Implementation,Redis cache implementation,backend,medium,45,completed,3,9/20/2025,"redis,cache",4
+T010,API Documentation,Swagger documentation,backend,low,35,completed,2,9/15/2025,"documentation,api",3
+T011,Database Migration,Migrate MySQL to PostgreSQL,backend,high,100,completed,4,10/12/2025,"database,migration",7
+T012,Message Queue Setup,Kafka for async processing,backend,medium,60,completed,3,9/30/2025,"kafka,messaging",6
+T013,Monitoring Dashboard,Build metrics dashboard,backend,medium,50,completed,3,9/25/2025,"monitoring,dashboard",5
+T014,Security Audit,Security audit and fixes,backend,high,80,completed,4,10/5/2025,"security,audit",7
+T015,Performance Testing,Load testing optimization,backend,medium,65,completed,3,9/28/2025,"performance,testing",6
+T016,Code Refactoring,Refactor legacy code,backend,low,45,completed,2,9/18/2025,refactoring,4
+T017,Unit Test Coverage,Increase test coverage to 90%,backend,medium,50,completed,2,9/22/2025,"testing,quality",4
+T018,API Versioning,API versioning strategy,backend,medium,40,completed,3,9/20/2025,"api,versioning",4
+T019,Database Backup System,Automate backups,backend,medium,55,completed,3,9/30/2025,"database,backup",5
+T020,Error Handling,Global error handling,backend,low,30,completed,2,9/15/2025,error-handling,3
+T021,User Profile Service,User profile management,backend,medium,60,completed,3,10/3/2025,"microservices,user",5
+T022,Search API,Product search API,backend,medium,50,completed,3,9/27/2025,"search,api",5
+T023,Notification System,Email/SMS notifications,backend,medium,70,completed,4,10/7/2025,notifications,6
+T024,Payment Gateway,Stripe integration,backend,high,60,completed,4,10/2/2025,"payment,integration",7
+T025,Analytics API,Data analytics endpoints,backend,medium,45,completed,3,9/23/2025,"analytics,api",4
+T026,File Upload Service,File handling service,backend,medium,50,completed,3,9/26/2025,"file,upload",5
+T027,Authentication Logs,Login activity tracking,backend,low,35,completed,2,9/17/2025,"authentication,logs",3
+T028,API Gateway,API gateway setup,backend,high,95,completed,4,10/9/2025,"api,gateway",7
+T029,Database Sharding,Shard MySQL database,backend,high,115,completed,5,10/14/2025,"database,sharding",9
+T030,Message Broker,RabbitMQ setup,backend,medium,55,completed,3,9/29/2025,"messaging,rabbitmq",6
+T031,Session Management,Redis session storage,backend,medium,40,completed,3,9/21/2025,"session,redis",4
+T032,Health Check API,System health monitoring,backend,low,30,completed,2,9/16/2025,"health,monitoring",3
+T033,Configuration Service,Centralized configuration,backend,medium,50,completed,3,9/24/2025,configuration,5
+T034,Data Export API,Export data to CSV/Excel,backend,medium,55,completed,3,9/28/2025,"export,api",5
+T035,Audit Trail,System audit trail,backend,medium,60,completed,4,10/4/2025,"audit,security",6
+T036,Batch Processing,Batch job processing,backend,medium,70,completed,4,10/6/2025,"batch,processing",6
+T037,API Throttling,Request throttling,backend,medium,50,completed,3,9/26/2025,"api,throttling",5
+T038,Data Validation,Input validation service,backend,medium,40,completed,3,9/22/2025,validation,4
+T039,Service Discovery,Eureka service discovery,backend,high,85,completed,4,10/8/2025,"microservices,discovery",7
+T040,Circuit Breaker,Resilience4j implementation,backend,medium,55,completed,4,10/1/2025,"microservices,resilience",6
+T041,Load Balancer,Load balancing setup,backend,high,80,completed,4,10/5/2025,"loadbalancer,infrastructure",8
+T042,Database Replication,MySQL replication,backend,high,100,completed,4,10/11/2025,"database,replication",7
+T043,Cache Warming,Cache pre-loading,backend,medium,40,completed,3,9/20/2025,"cache,performance",4
+T044,API Mocking,Mock API responses,backend,low,35,completed,2,9/15/2025,"api,mocking",3
+T045,Performance Monitoring,Application performance monitoring,backend,medium,60,completed,4,10/3/2025,"monitoring,performance",6
+T046,Database Cleanup,Data cleanup scripts,backend,low,30,completed,2,9/16/2025,"database,cleanup",3
+T047,API Testing,Automated API tests,backend,medium,50,completed,3,9/25/2025,"testing,api",5
+T048,Database Indexing,Add database indexes,backend,medium,55,completed,3,9/27/2025,"database,indexing",5
+T049,Log Aggregation,Centralized log aggregation,backend,medium,60,completed,4,10/4/2025,"logging,aggregation",6
+T050,Error Tracking,Error tracking system,backend,medium,50,completed,3,9/23/2025,"error,tracking",5
+T051,API Security,API security enhancements,backend,high,80,completed,4,10/5/2025,"security,api",7
+T052,Database Monitoring,Database performance monitoring,backend,medium,55,completed,3,9/29/2025,"database,monitoring",5
+T053,Backup Verification,Verify backup integrity,backend,low,35,completed,2,9/18/2025,"backup,verification",3
+T054,API Analytics,API usage analytics,backend,medium,50,completed,3,9/24/2025,"analytics,api",5
+T055,Service Mesh,Istio service mesh,backend,high,125,completed,5,10/13/2025,"microservices,mesh",9
+T056,Database Partitioning,Table partitioning,backend,high,95,completed,4,10/10/2025,"database,partitioning",7
+T057,API Documentation Update,Update API docs,backend,low,30,completed,2,9/17/2025,documentation,3
+T058,Performance Profiling,Code performance profiling,backend,medium,60,completed,4,10/4/2025,"performance,profiling",6
+T059,Database Connection Pool,Connection pool optimization,backend,medium,50,completed,3,9/26/2025,"database,connection",5
+T060,API Response Caching,Response caching,backend,medium,40,completed,3,9/21/2025,"cache,api",4
+T061,Security Headers,Security headers implementation,backend,medium,35,completed,3,9/19/2025,"security,headers",4
+T062,Database Encryption,Data encryption at rest,backend,high,85,completed,4,10/7/2025,"security,encryption",8
+T063,API Load Testing,API load testing,backend,medium,55,completed,3,9/28/2025,"testing,load",5
+T064,Log Rotation,Log rotation setup,backend,low,30,completed,2,9/16/2025,"logging,rotation",3
+T065,API Validation,Request validation,backend,medium,40,completed,3,9/22/2025,"api,validation",4
+T066,Database Backup Encryption,Encrypt backups,backend,medium,50,completed,3,9/24/2025,"security,backup",5
+T067,API Performance,API performance optimization,backend,high,80,completed,4,10/5/2025,"performance,api",7
+T068,Service Health Checks,Service health monitoring,backend,medium,35,completed,3,9/19/2025,"health,monitoring",4
+T069,Database Query Optimization,Query performance,backend,medium,55,completed,3,9/27/2025,"database,optimization",5
+T070,API Documentation Generator,Auto-generate API docs,backend,low,35,completed,2,9/18/2025,"documentation,api",3
+T071,Message Queue Monitoring,Kafka monitoring,backend,medium,50,completed,3,9/23/2025,"monitoring,kafka",5
+T072,Database Connection Monitoring,DB connection monitoring,backend,medium,40,completed,3,9/21/2025,"database,monitoring",4
+T073,API Error Handling,API error responses,backend,medium,35,completed,3,9/19/2025,"api,error",4
+T074,Service Logging,Service-level logging,backend,medium,50,completed,3,9/24/2025,"logging,service",5
+T075,Database Performance Tuning,DB performance tuning,backend,high,85,completed,4,10/7/2025,"database,performance",7
+T076,API Security Testing,Security testing,backend,medium,60,completed,4,10/3/2025,"security,testing",6
+T077,Service Configuration,Service configuration management,backend,medium,40,completed,3,9/22/2025,configuration,4
+T078,Database Migration Scripts,Migration scripts,backend,medium,55,completed,3,9/28/2025,"database,migration",5
+T079,Simple CRUD API,Basic CRUD operations,backend,low,25,completed,1,9/10/2025,"crud,api",1
+T080,Data Formatting,Data formatting service,backend,low,20,completed,1,9/12/2025,"data,formatting",1
+T081,Basic Authentication,Simple auth implementation,backend,low,30,completed,1,9/14/2025,"authentication,basic",2
+T082,File Download,File download endpoint,backend,low,20,completed,1,9/11/2025,"file,download",1
+T083,Health Check,Basic health check,backend,low,12,completed,1,9/8/2025,health,1
+T084,Configuration Update,Update config values,backend,low,20,completed,1,9/12/2025,configuration,1
+T085,Data Validation Rules,Simple validation rules,backend,low,18,completed,1,9/10/2025,validation,1
+T086,Log Cleanup,Clean old log files,backend,low,12,completed,1,9/8/2025,"logging,cleanup",1
+T087,API Mock Data,Mock data generation,backend,low,20,completed,1,9/13/2025,"api,mock",1
+T088,Basic Error Handling,Simple error handling,backend,low,18,completed,1,9/11/2025,error,1
+T089,Data Export Basic,Simple data export,backend,low,28,completed,1,9/14/2025,export,2
+T090,User Preferences,User preferences API,backend,low,20,completed,1,9/12/2025,"user,preferences",1
+T091,Notification Templates,Email templates,backend,low,18,completed,1,9/10/2025,notifications,1
+T092,API Rate Limit Basic,Basic rate limiting,backend,low,20,completed,1,9/13/2025,"api,ratelimit",1
+T093,Database Cleanup Basic,Simple cleanup scripts,backend,low,18,completed,1,9/11/2025,"database,cleanup",1
+T094,File Validation,File type validation,backend,low,12,completed,1,9/8/2025,"file,validation",1
+T095,API Documentation Basic,Basic API docs,backend,low,18,completed,1,9/10/2025,documentation,1
+T096,Data Import Basic,Simple data import,backend,low,28,completed,1,9/14/2025,import,2
+T097,User Session Basic,Basic session management,backend,low,20,completed,1,9/13/2025,session,1
+T098,API Response Format,Response formatting,backend,low,18,completed,1,9/11/2025,"api,response",1
+T099,Logging Basic,Basic logging setup,backend,low,12,completed,1,9/9/2025,logging,1
+T100,Configuration Validation,Config validation,backend,low,18,completed,1,9/11/2025,configuration,1
+T101,Data Backup Basic,Simple data backup,backend,low,20,completed,1,9/13/2025,backup,1
+T102,API Testing Basic,Basic API tests,backend,low,28,completed,1,9/14/2025,"testing,api",2
+T103,User Roles Basic,Basic role management,backend,low,20,completed,1,9/12/2025,"user,roles",1
+T104,Data Filtering,Simple data filtering,backend,low,18,completed,1,9/10/2025,"data,filtering",1
+T105,API Pagination,Basic pagination,backend,low,20,completed,1,9/13/2025,"api,pagination",1
+T106,Database Backup Basic,Simple DB backup,backend,low,28,completed,1,9/14/2025,"database,backup",2
+T107,Error Logging,Error logging setup,backend,low,18,completed,1,9/11/2025,"error,logging",1
+T108,API Validation Basic,Basic API validation,backend,low,20,completed,1,9/12/2025,"api,validation",1
+T109,Data Transformation,Simple data transformation,backend,low,18,completed,1,9/10/2025,"data,transformation",1
+T110,User Profile Basic,Basic user profile,backend,low,28,completed,1,9/14/2025,"user,profile",2
+T111,API Security Basic,Basic API security,backend,low,20,completed,1,9/13/2025,"security,api",1
+T112,Database Query Basic,Simple DB queries,backend,low,18,completed,1,9/11/2025,"database,query",1
+T113,File Storage Basic,Basic file storage,backend,low,20,completed,1,9/12/2025,"file,storage",1
+T114,API Monitoring Basic,Basic API monitoring,backend,low,28,completed,1,9/14/2025,"api,monitoring",2
+T115,Data Validation Basic,Basic data validation,backend,low,18,completed,1,9/11/2025,"data,validation",1
+T116,User Authentication Basic,Basic user auth,backend,low,20,completed,1,9/13/2025,authentication,1
+T117,API Documentation Simple,Simple API docs,backend,low,18,completed,1,9/10/2025,documentation,1
+T118,Database Maintenance,Basic DB maintenance,backend,low,28,completed,1,9/14/2025,"database,maintenance",2
+T119,Error Handling Basic,Basic error handling,backend,low,20,completed,1,9/12/2025,error,1
+T120,API Response Basic,Basic API response,backend,low,20,completed,1,9/11/2025,"api,response",1
+TF001,Implement Global State Management,"Integrate Redux/VueX for global state across application, ensure async data flow",frontend,high,15,completed,5,3/1/2024,"state_management,redux,vuex,performance",8
+TF002,Frontend Performance Optimization,"Analyze bundle size, implement lazy loading and image optimization (Lighthouse score > 90)",frontend,high,20,completed,5,3/15/2024,"performance,optimization,webpack,lighthouse",9
+TF003,Build Reusable Component Library,Design and develop a reusable component library using Storybook and Styled-Components,frontend,high,18,completed,5,3/10/2024,"components,design_system,storybook,react",8
+TF004,Integrate GraphQL Client (Apollo),"Set up Apollo Client, define queries/mutations for complex data fetching and caching",frontend,medium,16,completed,5,3/5/2024,"graphql,apollo,api_integration,typescript",8
+TF005,Advanced User Authentication Flow,"Develop secure OAuth2/SAML login flow, session management, and refresh token handling",frontend,high,14,completed,5,3/8/2024,"security,auth,typescript,api",7
+TF006,Accessibility (WCAG) Audit and Fixes,Conduct full accessibility audit (WCAG 2.1 AA) and fix critical issues across main pages,frontend,high,22,completed,5,3/25/2024,"a11y,wcag,testing,typescript",9
+TF007,Upgrade Framework to Latest Version,"Migrate legacy codebase from React 16 to React 18 / Vue 2 to Vue 3, update dependencies",frontend,high,25,completed,5,3/30/2024,"migration,framework_upgrade,typescript",9
+TF008,Server-Side Rendering (SSR) Setup,Configure Next.js/Nuxt.js for server-side rendering to improve SEO and load time,frontend,high,17,completed,5,4/5/2024,"ssr,nextjs,nuxtjs,performance",8
+TF009,Automated E2E Testing with Cypress,Implement End-to-End testing suite for checkout flow using Cypress/Playwright,frontend,medium,15,completed,4,3/3/2024,"testing,e2e,cypress,ci/cd",7
+TF010,Integrate WebSockets for Real-time Data,Set up WebSocket client for live notifications and real-time chat feature,frontend,medium,12,completed,4,3/7/2024,"websockets,realtime,api,javascript",7
+TF011,Custom Data Visualization Charts,Develop custom interactive charts using D3.js or highcharts for analytics dashboard,frontend,high,20,completed,5,3/12/2024,"data_viz,d3js,charts,typescript",9
+TF012,Payment UI Integration (Stripe/PayPal),Implement secure and compliant payment form UI integration with 3rd party SDKs,frontend,medium,10,completed,4,2/28/2024,"payment,api,security,javascript",6
+TF013,Internationalization (i18n) Setup,Integrate i18n library and manage all translations for multi-language support,frontend,medium,13,completed,4,3/18/2024,"i18n,localization,typescript",6
+TF014,Refactor CSS to CSS-in-JS/Tailwind,Refactor legacy SCSS codebase to use modern styling solutions like Tailwind CSS or Emotion,frontend,medium,16,completed,4,3/22/2024,"refactoring,styling,tailwind,css-in-js",7
+TF015,Form Validation Library Integration,"Integrate robust form validation library (e.g., Formik, React Hook Form) for all forms",frontend,low,9,completed,4,2/25/2024,"forms,validation,javascript",5
+TF016,Implement Drag and Drop Interface,Develop a complex drag-and-drop interface for task management board,frontend,high,15,completed,4,3/28/2024,"ui,ux,javascript,typescript",7
+TF017,Error Boundary and Monitoring Setup,Set up global error boundaries and integrate Sentry/LogRocket for error tracking,frontend,medium,11,completed,4,2/20/2024,"monitoring,error_handling,typescript",6
+TF018,Create CI/CD Pipeline for Deployments,Configure automated CI/CD pipeline (Jenkins/GitHub Actions) for fast frontend deployments,frontend,high,18,completed,5,4/10/2024,"devops,ci/cd,automation,deployment",8
+TF019,Setup End-to-End Type Checking,Enforce strict type checking across the entire application using TypeScript and ESLint,frontend,medium,14,completed,5,3/14/2024,"typescript,linting,code_quality",7
+TF020,Web Worker Implementation,Offload heavy computation tasks to a Web Worker to keep main thread free,frontend,medium,15,completed,4,4/1/2024,"performance,web_workers,javascript",7
+TF021,Develop User Profile Settings Page,"Build responsive UI for user profile editing, including password change and email update",frontend,low,10,completed,4,2/23/2024,"ui,forms,javascript",5
+TF022,Optimized Image Loading Component,Create a component that uses `srcset` and implements lazy loading natively,frontend,medium,8,completed,4,3/2/2024,"optimization,images,html,javascript",6
+TF023,Build Calendar View Component,Develop an accessible and flexible monthly/weekly calendar view component,frontend,high,16,completed,5,3/19/2024,"components,ui,javascript",7
+TF024,Integrate Push Notifications (Service Workers),Implement Service Workers to handle offline capabilities and push notifications,frontend,high,17,completed,5,3/24/2024,"pwa,service_worker,notifications,javascript",8
+TF025,Custom Animation Library Integration,"Integrate a motion library (e.g., Framer Motion) for complex, smooth UI animations",frontend,medium,12,completed,4,2/26/2024,"ui,animations,framer_motion",6
+TF026,Data Table with Filtering and Sorting,"Build a complex data table component with client-side pagination, advanced filtering, and sorting",frontend,medium,14,completed,4,3/29/2024,"components,data,javascript",7
+TF027,Configure Global Theming System,Set up a dynamic theming system (light/dark mode) using CSS variables and context,frontend,medium,11,completed,4,3/4/2024,"styling,css,ui,theming",6
+TF028,Implement Virtualized Lists,Use list virtualization for rendering large datasets in tables or feeds efficiently,frontend,high,13,completed,5,3/6/2024,"performance,virtualization,javascript",7
+TF029,Develop Admin Dashboard Layout,Create the main responsive layout and navigation for the administrative dashboard,frontend,low,9,completed,4,2/27/2024,"ui,layout,css",5
+TF030,Set up Code Splitting per Route,Configure Webpack/Vite to use route-based code splitting for smaller initial load,frontend,medium,8,completed,4,3/11/2024,"optimization,webpack,javascript",6
+TF031,User Onboarding Tour Implementation,Implement an interactive tour/guide for new users using a 3rd party library,frontend,low,7,completed,4,2/24/2024,"ui,ux,javascript",5
+TF032,Integrate Customer Support Chat Widget,"Embed and customize a 3rd party chat support widget (e.g., Intercom, Zendesk)",frontend,low,6,completed,4,2/21/2024,"integration,api,javascript",4
+TF033,Develop Multi-Step Form Wizard,Build a robust multi-step form with complex data validation and persistence,frontend,medium,14,completed,4,3/16/2024,"forms,validation,javascript",7
+TF034,Refactor Authentication Context,Modernize legacy context/store used for user authentication state management,frontend,medium,12,completed,4,3/21/2024,"refactoring,state_management,javascript",6
+TF035,Implement Global Search Functionality,"Develop a fast, client-side global search function with debounce and result highlighting",frontend,medium,10,completed,4,3/26/2024,"ui,search,javascript",6
+TF036,Setup Visual Regression Testing,"Integrate a tool (e.g., BackstopJS) to perform visual regression testing on key UI components",frontend,high,18,completed,5,4/15/2024,"testing,visual_regression,ci/cd",8
+TF037,Build Custom Input Mask Component,"Create a flexible component for handling specific input formats (e.g., phone, currency)",frontend,medium,9,completed,4,2024-02-29,"components,forms,javascript",5
+TF038,Integrate Live Preview Feature,Develop UI to display real-time preview of user-edited content using markdown conversion,frontend,medium,15,completed,4,3/20/2024,"ui,javascript,markdown",7
+TF039,Update Documentation Site,Migrate and update the public facing component documentation site,frontend,low,8,completed,4,3/1/2024,"documentation,ui,markdown",4
+TF040,Implement Keyboard Navigation,Ensure all interactive elements can be navigated and operated using only the keyboard,frontend,high,14,completed,5,4/2/2024,"a11y,ux,javascript",7
+TF041,Create SVG Icon Component System,Develop a centralized system for managing and rendering SVG icons efficiently,frontend,low,6,completed,4,3/5/2024,"components,svg,ui",4
+TF042,Develop Advanced Filtering Sidebar,"Build a dynamic sidebar for filtering data with multiple criteria (checkboxes, ranges, selects)",frontend,medium,10,completed,4,3/13/2024,"ui,forms,javascript",6
+TF043,Setup PWA Manifest and Icons,"Configure PWA manifest, add all required icons, and meta tags",frontend,low,7,completed,4,3/7/2024,"pwa,manifest,html",4
+TF044,Integrate Mapping Service (Mapbox/Leaflet),Embed and configure an interactive map component with custom markers and clustering,frontend,medium,16,completed,5,4/8/2024,"mapping,api_integration,javascript",8
+TF045,Develop Notification Center UI,Build a UI component for displaying recent notifications with read/unread status,frontend,medium,9,completed,4,3/9/2024,"ui,javascript",5
+TF046,Add Prettier/ESLint Hooks,Configure pre-commit hooks using Husky to enforce code formatting and linting standards,frontend,low,5,completed,4,3/10/2024,"linting,code_quality,tool",4
+TF047,Refactor Global CSS to Modules,Move from a monolithic global CSS file to CSS Modules/Scoped CSS for better isolation,frontend,medium,12,completed,4,3/27/2024,"refactoring,css,styling",6
+TF048,Integrate WebRTC for Video Conferencing UI,Develop the UI layer for WebRTC video conferencing functionality (requires API integration),frontend,high,20,completed,5,4/12/2024,"webrtc,video,ui,javascript",9
+TF049,Build Error 404/500 Pages,"Create custom, branded error pages for 404 Not Found and 500 Server Error",frontend,low,4,completed,4,3/11/2024,"ui,error_handling,html",3
+TF050,Update Dependencies and Fix CVEs,"Audit and update all major dependencies, resolve security vulnerabilities (CVEs)",frontend,medium,15,completed,5,3/23/2024,"security,dependencies,npm,typescript",7
+TF051,Develop Multi-Language Selector UI,Implement a simple dropdown/toggle UI for changing the application's language,frontend,low,4,completed,4,3/12/2024,"i18n,ui,javascript",3
+TF052,Implement Service Worker Cache Strategy,Define and implement a network-first caching strategy for static assets and API calls,frontend,high,16,completed,5,4/3/2024,"pwa,caching,service_worker,performance",8
+TF053,Create Animated Progress Bar Component,"Design and build a custom, animated progress bar/spinner component",frontend,low,5,completed,4,3/13/2024,"ui,animations,css",3
+TF054,Optimize Initial Load Time (Critical CSS),Identify and inline critical CSS to achieve faster perceived load times,frontend,high,15,completed,5,4/7/2024,"optimization,performance,css",7
+TF055,Develop File Upload Widget with Preview,"Build a widget that handles file upload, progress tracking, and image preview",frontend,medium,10,completed,4,3/31/2024,"ui,file_upload,javascript",6
+TF056,Integrate Chatbot UI Component,Embed and style a 3rd party AI chatbot interface within the application,frontend,low,6,completed,4,3/14/2024,"integration,ui,javascript",4
+TF057,Refactor Header Navigation Component,Redesign and refactor the main application header to be fully responsive and accessible,frontend,medium,13,completed,4,3/25/2024,"ui,refactoring,accessibility",6
+TF058,Implement Dark Mode Toggle Persistence,Ensure the selected light/dark theme preference is persisted across sessions (local storage),frontend,low,4,completed,4,3/15/2024,"theming,ui,javascript",3
+TF059,Develop Toast Notification System,Build a reusable component and context for displaying transient toast notifications,frontend,medium,8,completed,4,4/4/2024,"components,ui,javascript",5
+TF060,Build Custom Pagination Component,Create a flexible pagination component that handles large number of pages elegantly,frontend,low,6,completed,4,3/16/2024,"components,ui,javascript",4
+TF061,Integrate Web Vitals Monitoring,"Set up monitoring tools (e.g., Google Analytics, custom) to track Core Web Vitals",frontend,high,17,completed,5,4/18/2024,"performance,web_vitals,monitoring,typescript",8
+TF062,Refactor Input Components to TypeScript,"Convert all common form input components (Text, Select, Checkbox) to TypeScript",frontend,medium,14,completed,4,4/9/2024,"typescript,refactoring,forms",7
+TF063,Develop Tooltip/Popover Component,Create an accessible and fully customizable tooltip and popover component,frontend,low,7,completed,4,3/17/2024,"components,ui,accessibility",4
+TF064,Client-Side Session Expiry Handling,"Implement logic to detect and handle session expiry gracefully (modal, redirect)",frontend,medium,10,completed,4,4/11/2024,"security,auth,javascript",6
+TF065,Update Package.json Scripts,Clean up and standardize all NPM/Yarn scripts in the package.json file,frontend,low,5,completed,4,3/18/2024,"tool,npm,ci/cd",3
+TF066,Create Landing Page Footer,"Build static, responsive footer component with links and social icons",frontend,low,4,completed,2,3/20/2024,"ui,html,css",2
+TF067,Fix CSS Bug on Mobile Viewport,Debug and fix alignment issue in header navigation on small screen sizes,frontend,low,5,completed,2,3/21/2024,"css,bugfix,responsive",3
+TF068,Update Contact Form UI,Apply new styling and ensure input fields are correctly aligned in the contact form,frontend,medium,6,completed,3,3/24/2024,"ui,css,forms",3
+TF069,Add Placeholder Text to Inputs,Iterate through all forms and ensure descriptive placeholder text is present,frontend,low,3,completed,1,3/22/2024,"forms,ux,html",1
+TF070,Basic Unit Test Coverage,"Write basic unit tests for 3 simple, pure utility functions",frontend,medium,7,completed,3,3/27/2024,"testing,javascript",4
+TF071,Refactor Simple Button Component,Clean up and simplify the logic and styling of the primary button component,frontend,low,5,completed,2,3/23/2024,"components,refactoring,css",3
+TF072,Implement Basic Routing Structure,Define and set up 4 main application routes using React Router/Vue Router,frontend,medium,8,completed,3,3/28/2024,"routing,framework,javascript",4
+TF073,"Build a Simple ""About Us"" Page","Create a static page with text, images, and basic responsiveness",frontend,low,4,completed,2,3/25/2024,"ui,html,css",2
+TF074,Update Documentation Readme,Update the main repository README with new setup and running instructions,frontend,low,3,completed,1,3/26/2024,"documentation,tool",1
+TF075,Fix Linter Warnings in Component,Address 10+ non-critical linter warnings in a small component file,frontend,low,5,completed,2,3/29/2024,"linting,code_quality",2
+TF076,Create Basic Modal Component,"Develop a simple, reusable modal component with open/close state",frontend,medium,7,completed,3,3/31/2024,"components,ui,javascript",4
+TF077,Connect Component to Local Mock Data,Replace hardcoded data in a component with data fetched from a local JSON file,frontend,low,6,completed,2,3/30/2024,"data,javascript",3
+TF078,Apply New Font Styles Globally,Update global CSS to use a new specified font family and weights,frontend,low,4,completed,1,4/1/2024,"styling,css",1
+TF079,Build a Simple Image Gallery,Develop a responsive grid layout for displaying a small collection of images,frontend,low,6,completed,2,4/2/2024,"ui,css,responsive",3
+TF080,Implement Basic Input Focus States,Ensure all form inputs have clear visual focus states for accessibility,frontend,medium,5,completed,3,4/4/2024,"a11y,css,forms",3
+TF081,Update Favicon and Meta Tags,Replace old favicon and ensure basic SEO meta tags are present on the index page,frontend,low,3,completed,1,4/3/2024,"html,seo",1
+TF082,Fix Broken Link in Navigation,Identify and correct a broken link in the primary application navigation menu,frontend,low,2,completed,1,4/5/2024,"bugfix,html",1
+TF083,Add Basic Loading Spinner,Integrate a generic loading spinner component visible during data fetching,frontend,low,4,completed,2,4/6/2024,"ui,javascript",2
+TF084,Develop 404 Not Found Page,Create a simple static 404 page with a link back to the homepage,frontend,low,3,completed,2,4/7/2024,"ui,html",2
+TF085,Component Prop Type Validation,Add basic prop type validation (PropTypes/TypeScript interfaces) to 5 small components,frontend,medium,6,completed,3,4/9/2024,"typescript,code_quality,javascript",4
+TF086,Clean Up Unused Dependencies,Identify and remove 5 unused libraries from package.json and the codebase,frontend,low,5,completed,3,4/11/2024,"tool,npm,code_quality",3
+TF087,Create Simple Toggle/Switch Component,Build a reusable toggle component for boolean settings,frontend,low,4,completed,2,4/10/2024,"components,ui,css",2
+TF088,Apply Minor Design Tweaks,Adjust padding/margins on 4 pages to match current design specifications (minor changes),frontend,low,5,completed,2,4/12/2024,"css,ui",3
+TF089,Fix console.log Statements,Remove all accidental `console.log` statements before merging feature branch,frontend,low,2,completed,1,4/13/2024,"code_quality,javascript",1
+TF090,Develop Alert Box Component,Create a simple component to display success/error/warning alerts,frontend,low,4,completed,2,4/14/2024,"components,ui,css",2
+TF091,Update Copyright Year in Footer,Change the copyright year in the footer to the current year,frontend,low,1,completed,1,4/15/2024,html,1
+TF092,Implement Basic Error Handling (Try/Catch),Add basic try/catch blocks to 3 asynchronous data fetching functions,frontend,medium,7,completed,3,4/17/2024,"error_handling,javascript",4
+TF093,Create Simple 'Read More' Component,Develop a component that truncates long text and expands on 'Read More' click,frontend,low,5,completed,2,4/19/2024,"ui,javascript",3
+TF094,Review and Refactor Component Names,"Standardize naming conventions for 10 small, related components",frontend,low,4,completed,3,4/16/2024,"code_quality,refactoring,javascript",3
+TF095,Add Tooltip to Icon Button,Implement a simple tooltip that appears when hovering over an icon-only button,frontend,low,3,completed,2,4/18/2024,"ui,css,javascript",2
+TF096,Develop Basic Navigation Bar,Build the primary navigation bar with simple links and responsiveness,frontend,low,6,completed,3,4/21/2024,"ui,html,css",3
+TF097,Fix z-index Stacking Issue,Debug and resolve a z-index stacking context issue causing an element to be hidden,frontend,medium,5,completed,3,4/20/2024,"css,bugfix",4
+TF098,Add Alt Text to Images,Ensure all decorative and informative images have appropriate `alt` attributes for a11y,frontend,low,4,completed,2,4/22/2024,"a11y,html",2
+TF099,Clean Up Dead Code Snippets,Remove small blocks of code that are no longer reachable or used,frontend,low,3,completed,1,4/23/2024,"code_quality,javascript",1
+TF100,Implement 'Back to Top' Button,Add a fixed button that scrolls the page back to the top when clicked,frontend,low,4,completed,2,4/24/2024,"ui,javascript",2
+A001,Image Classification Model,Develop CNN model for image classification,ai_ml,high,60,completed,5,2025-08-20,"ai,ml,computer_vision",8
+A002,Cloud Migration,Migrate on-premise AI workloads to AWS,cloud,high,80,completed,5,2025-09-15,"cloud,migration,aws",8
+A003,NLP Chatbot,Build transformer-based chatbot,ai_ml,high,70,completed,4,2025-08-30,"ai,nlp,chatbot",7
+A004,Kubernetes Cluster,Setup production K8s cluster,cloud,high,65,completed,4,2025-09-10,"cloud,kubernetes,devops",7
+A005,ML Pipeline,End-to-end ML pipeline with MLOps,ai_ml,high,75,completed,4,2025-09-05,"ai,mlops,pipeline",8
+A006,Data Lake,Build AWS data lake architecture,cloud,high,70,completed,4,2025-08-25,"cloud,data_lake,aws",7
+A007,Time Series Forecasting,ARIMA and LSTM for sales forecasting,ai_ml,high,55,completed,4,2025-08-15,"ai,time_series,forecasting",7
+A008,Microservices Architecture,Design microservices for AI applications,cloud,medium,50,completed,4,2025-07-30,"cloud,microservices,architecture",6
+A009,Recommendation System,Collaborative filtering recommendation engine,ai_ml,high,65,completed,4,2025-09-01,"ai,recommendation,system",7
+A010,Disaster Recovery,Implement AWS disaster recovery plan,cloud,high,60,completed,4,2025-09-08,"cloud,recovery,aws",7
+A011,Anomaly Detection,Unsupervised anomaly detection system,ai_ml,medium,45,completed,3,2025-07-25,"ai,anomaly,detection",6
+A012,CI/CD Pipeline,Automated CI/CD for ML models,cloud,medium,40,completed,3,2025-07-20,"cloud,ci_cd,automation",5
+A013,Data Preprocessing,Advanced data preprocessing pipeline,ai_ml,medium,35,completed,3,2025-07-15,"ai,data,preprocessing",5
+A014,Monitoring Dashboard,Real-time system monitoring dashboard,cloud,medium,30,completed,3,2025-07-10,"cloud,monitoring,dashboard",4
+A015,Model Optimization,Hyperparameter tuning and optimization,ai_ml,medium,40,completed,3,2025-07-28,"ai,optimization,tuning",5
+A016,Backup Strategy,Automated backup and recovery,cloud,medium,35,completed,3,2025-07-22,"cloud,backup,recovery",4
+A017,Feature Engineering,Advanced feature engineering,ai_ml,medium,30,completed,3,2025-07-18,"ai,feature,engineering",4
+A018,Security Hardening,Infrastructure security hardening,cloud,medium,45,completed,3,2025-08-05,"cloud,security,hardening",5
+A019,Model Deployment,Deploy models to production,ai_ml,medium,35,completed,3,2025-07-12,"ai,deployment,production",4
+A020,Cost Optimization,AWS cost optimization strategies,cloud,medium,25,completed,3,2025-07-08,"cloud,cost,optimization",4
+A021,Data Validation,Data quality validation framework,ai_ml,low,20,completed,2,2025-06-25,"ai,data,validation",3
+A022,Log Analysis,Basic log analysis and reporting,cloud,low,18,completed,2,2025-06-20,"cloud,logs,analysis",2
+A023,Model Documentation,ML model documentation,ai_ml,low,15,completed,2,2025-06-15,"ai,documentation",2
+A024,User Training,User training for AI tools,ai_ml,low,22,completed,2,2025-06-30,"ai,training,user",3
+A025,Backup Testing,Backup restoration testing,cloud,low,16,completed,2,2025-06-28,"cloud,backup,testing",2
+A026,Data Backup,Automated data backup procedures,cloud,low,20,completed,2,2025-07-05,"cloud,backup,data",3
+A027,Code Review,Basic code review for ML scripts,ai_ml,low,18,completed,2,2025-06-22,"ai,code,review",2
+A028,Performance Monitoring,Basic performance monitoring,cloud,low,14,completed,2,2025-06-18,"cloud,monitoring,performance",2
+A029,Model Testing,Basic model testing framework,ai_ml,low,16,completed,2,2025-06-25,"ai,testing,model",2
+A030,Documentation Update,Update technical documentation,cloud,low,12,completed,1,2025-06-10,"cloud,documentation",1
+A031,Data Cleaning,Basic data cleaning scripts,ai_ml,low,15,completed,1,2025-06-12,"ai,data,cleaning",1
+A032,Alert Setup,Basic alert configuration,cloud,low,10,completed,1,2025-06-08,"cloud,alerts,monitoring",1
+A033,API Testing,Basic API endpoint testing,ai_ml,low,12,completed,1,2025-06-14,"ai,api,testing",1
+A034,User Guide,User guide documentation,cloud,low,14,completed,1,2025-06-16,"cloud,documentation,guide",1
+A035,Data Export,Basic data export utilities,ai_ml,low,16,completed,2,2025-06-30,"ai,data,export",2
+A036,Log Rotation,Log rotation configuration,cloud,low,12,completed,1,2025-06-12,"cloud,logs,rotation",1
+A037,Model Packaging,Basic model packaging,ai_ml,low,14,completed,1,2025-06-18,"ai,packaging,model",1
+A038,Health Checks,System health check scripts,cloud,low,10,completed,1,2025-06-15,"cloud,health,monitoring",1
+A039,Data Sampling,Data sampling utilities,ai_ml,low,12,completed,1,2025-06-20,"ai,data,sampling",1
+A040,Configuration Backup,Configuration backup procedures,cloud,low,8,completed,1,2025-06-25,"cloud,backup,configuration",1
+A041,Predictive Maintenance,ML model for equipment maintenance,ai_ml,high,70,completed,5,2025-09-12,"ai,iot,maintenance",8
+A042,Multi-Cloud Strategy,Hybrid cloud architecture design,cloud,high,85,completed,5,2025-09-20,"cloud,multi_cloud,architecture",8
+A043,Computer Vision,Object detection system,ai_ml,high,65,completed,4,2025-08-28,"ai,computer_vision,detection",7
+A044,Auto Scaling,Implement auto-scaling policies,cloud,high,55,completed,4,2025-09-03,"cloud,autoscaling,aws",7
+A045,Reinforcement Learning,RL for game AI,ai_ml,high,75,completed,4,2025-09-18,"ai,rl,gaming",8
+A046,Data Pipeline,Real-time data streaming pipeline,cloud,high,60,completed,4,2025-08-22,"cloud,streaming,pipeline",7
+A047,Speech Recognition,Speech-to-text system,ai_ml,high,60,completed,4,2025-09-05,"ai,speech,recognition",7
+A048,Load Balancing,Advanced load balancing setup,cloud,medium,45,completed,3,2025-07-30,"cloud,load_balancing",5
+A049,Data Augmentation,Image data augmentation system,ai_ml,medium,35,completed,3,2025-07-25,"ai,data,augmentation",4
+A050,Database Optimization,Database performance tuning,cloud,medium,40,completed,3,2025-08-02,"cloud,database,optimization",5
+A051,Model Interpretability,Explainable AI techniques,ai_ml,medium,30,completed,3,2025-07-20,"ai,interpretability,xai",4
+A052,Network Security,Network security configuration,cloud,medium,35,completed,3,2025-07-28,"cloud,security,network",4
+A053,Transfer Learning,Transfer learning implementation,ai_ml,medium,40,completed,3,2025-08-05,"ai,transfer_learning",5
+A054,Backup Automation,Automated backup workflows,cloud,medium,25,completed,3,2025-07-15,"cloud,backup,automation",4
+A055,Ensemble Methods,Ensemble learning models,ai_ml,medium,35,completed,3,2025-07-22,"ai,ensemble,learning",4
+A056,Cost Monitoring,Cloud cost monitoring system,cloud,medium,30,completed,3,2025-08-08,"cloud,cost,monitoring",4
+A057,Data Labeling,Data labeling pipeline,ai_ml,low,22,completed,2,2025-06-28,"ai,data,labeling",3
+A058,User Management,User access management,cloud,low,18,completed,2,2025-06-25,"cloud,access,management",2
+A059,Model Versioning,Model version control system,ai_ml,low,16,completed,2,2025-07-02,"ai,versioning,control",2
+A060,Log Archiving,Log archiving procedures,cloud,low,14,completed,2,2025-06-30,"cloud,logs,archiving",2
+A061,Data Profiling,Data profiling reports,ai_ml,low,20,completed,2,2025-07-05,"ai,data,profiling",3
+A062,Compliance Check,Basic compliance checking,cloud,low,16,completed,2,2025-07-08,"cloud,compliance,check",2
+A063,API Documentation,API documentation update,ai_ml,low,12,completed,1,2025-06-15,"ai,api,documentation",1
+A064,Performance Testing,Basic performance testing,cloud,low,14,completed,1,2025-06-20,"cloud,performance,testing",1
+A065,Data Import,Data import utilities,ai_ml,low,15,completed,1,2025-06-22,"ai,data,import",1
+A066,Configuration Management,Configuration management,cloud,low,12,completed,1,2025-06-25,"cloud,configuration",1
+A067,Error Handling,Error handling improvements,ai_ml,low,10,completed,1,2025-06-28,"ai,error,handling",1
+A068,Monitoring Alerts,Monitoring alert setup,cloud,low,8,completed,1,2025-07-01,"cloud,monitoring,alerts",1
+A069,Data Validation,Data validation scripts,ai_ml,low,12,completed,1,2025-07-03,"ai,data,validation",1
+A070,Backup Verification,Backup verification procedures,cloud,low,10,completed,1,2025-07-05,"cloud,backup,verification",1
+C001,Vulnerability Assessment,Comprehensive security vulnerability scanning,security,high,40,completed,4,2025-08-15,"security,assessment,vulnerability",7
+C002,Pentest Web Application,Penetration testing for web applications,security,high,50,completed,5,2025-08-25,"security,pentest,web",8
+C003,Security Audit,Internal security policy audit,security,medium,35,completed,4,2025-07-30,"security,audit,compliance",6
+C004,Incident Response Plan,Develop incident response procedures,security,medium,30,completed,3,2025-07-20,"security,incident,response",5
+C005,SIEM Implementation,Deploy security monitoring system,security,high,45,completed,4,2025-09-05,"security,monitoring,siem",7
+C006,Firewall Configuration,Configure network firewall rules,security,medium,25,completed,3,2025-07-15,"security,network,firewall",4
+C007,Security Architecture,Design security architecture,security,high,60,completed,5,2025-09-10,"security,architecture",8
+C008,Threat Modeling,Develop threat models for applications,security,medium,35,completed,4,2025-08-05,"security,threat,modeling",6
+C009,Code Review Security,Security code review for critical apps,security,high,40,completed,4,2025-08-20,"security,code,review",7
+C010,Cloud Security,AWS security configuration review,security,high,45,completed,4,2025-09-01,"security,cloud,aws",7
+C011,Container Security,Docker and Kubernetes security,security,medium,30,completed,3,2025-07-25,"security,container",5
+C012,Mobile App Security,Mobile application security testing,security,medium,35,completed,4,2025-08-08,"security,mobile",6
+C013,API Security,API security assessment,security,high,40,completed,4,2025-08-28,"security,api",7
+C014,Red Team Exercise,Red team penetration testing,security,high,55,completed,5,2025-09-15,"security,redteam",8
+C015,Blue Team Exercise,Blue team defense exercise,security,medium,35,completed,4,2025-08-12,"security,blueteam",6
+C016,Security Tool Evaluation,Evaluate new security tools,security,medium,25,completed,3,2025-07-18,"security,tools",4
+C017,Incident Response,Real security incident response,security,high,50,completed,4,2025-09-08,"security,incident",7
+C018,Security Metrics,Develop security KPIs and metrics,security,medium,30,completed,3,2025-07-22,"security,metrics",5
+C019,Third Party Security,Vendor security assessment,security,medium,35,completed,4,2025-08-14,"security,vendor",6
+C020,Data Loss Prevention,DLP implementation and monitoring,security,high,45,completed,4,2025-09-03,"security,dlp",7
+C021,Advanced Threat Hunting,Proactive threat hunting exercise,security,high,50,completed,5,2025-09-20,"security,threat,hunting",8
+C022,Zero Trust Architecture,Implement zero trust security model,security,high,55,completed,5,2025-09-25,"security,architecture,zerotrust",8
+C023,Security Orchestration,SOAR platform implementation,security,high,45,completed,4,2025-09-12,"security,automation,orchestration",7
+C024,Cloud Native Security,Kubernetes security hardening,security,high,40,completed,4,2025-09-08,"security,cloud,kubernetes",7
+C025,DevSecOps Pipeline,Integrate security into CI/CD,security,high,50,completed,4,2025-09-18,"security,devsecops,ci/cd",7
+C026,ICS Security,Industrial control system security,security,high,60,completed,5,2025-09-30,"security,ics,scada",8
+C027,Password Policy Review,Review and update password policies,security,low,15,completed,2,2025-07-10,"security,password,policy",2
+C028,Access Control Review,Basic user access rights review,security,low,18,completed,2,2025-07-12,"security,access,review",2
+C029,Security Awareness,Employee security awareness session,security,low,20,completed,2,2025-07-15,"security,training,awareness",3
+C030,Log Monitoring,Basic security log monitoring,security,low,22,completed,2,2025-07-18,"security,monitoring,logs",3
+C031,Patch Management,Track and report patch status,security,low,16,completed,2,2025-07-20,"security,patch,management",2
+C032,Backup Verification,Verify security backups,security,low,14,completed,2,2025-07-22,"security,backup,verification",2
+C033,Documentation Update,Update security documentation,security,low,12,completed,1,2025-07-08,"security,documentation",1
+C034,Compliance Checklist,Basic compliance checklist,security,low,10,completed,1,2025-07-05,"security,compliance,checklist",1
+C035,Asset Inventory,Update security asset inventory,security,low,18,completed,2,2025-07-25,"security,asset,inventory",2
+C036,Vendor Compliance,Basic vendor compliance check,security,low,15,completed,2,2025-07-28,"security,vendor,compliance",2
+C037,Security Reporting,Basic security status report,security,low,16,completed,2,2025-08-02,"security,reporting",2
+C038,User Training,Basic user security training,security,low,20,completed,2,2025-08-05,"security,training,user",3
+C039,Tool Maintenance,Basic security tool maintenance,security,low,14,completed,2,2025-08-08,"security,tools,maintenance",2
+C040,Policy Documentation,Basic policy documentation,security,low,12,completed,1,2025-08-10,"security,policy,documentation",1
+D001,Design Real-time Streaming ETL,"Design/implement real-time pipeline (Kafka, Spark, Kinesis).",data_pipeline,high,80,Completed,5,2024-01-20,"real_time,spark,kafka,etl,cloud",9
+D002,Data Lake Architecture Setup (AWS),Architect/setup scalable Data Lake on AWS S3 (security/partitioning).,data_architecture,high,70,Completed,5,2024-02-15,"data_lake,aws,s3,architecture,big_data",9
+D003,Optimize Redshift Query Performance,Analyze/refactor slow SQL in Redshift/Snowflake (50% speedup).,database,high,50,Completed,4,2024-01-05,"redshift,sql,optimization,performance",8
+D004,Implement Data Governance Policy,Define/implement technical controls for data quality/governance.,specialized,medium,60,Completed,5,2024-03-01,"governance,data_quality,policy,security",9
+D005,Migrate On-prem DW to Snowflake,Lead schema/data migration from on-prem DW to Snowflake cloud platform.,database,high,90,Completed,5,2024-02-28,"migration,snowflake,data_warehouse,etl",9
+D006,Develop Custom MLOps Pipeline,"Build robust MLOps data pipeline (feature engineering, training, deployment).",specialized,high,75,Completed,5,2024-03-15,"mlops,pipeline,python,deployment",9
+D007,Design Dimensional Data Model,Create optimized Star Schema/Snowflake model for marketing analytics.,data_architecture,medium,45,Completed,4,2025-12-10,"data_model,star_schema,data_warehouse,sql",8
+D008,Create Complex CDC Pipeline,Implement Change Data Capture (CDC) from OLTP databases to Data Lake.,data_pipeline,high,65,Completed,4,2024-01-30,"cdc,pipeline,database,big_data",8
+D009,Optimize Airflow DAGs for Scale,Refactor/optimize 10 large Airflow DAGs for better parallel processing.,orchestration,medium,40,Completed,4,2025-12-25,"airflow,optimization,pipeline,python",7
+D010,Automate Data Quality Checks,Implement automated data quality checks (Great Expectations) in main ETL.,data_pipeline,medium,55,Completed,4,2024-02-05,"data_quality,automation,python,etl",8
+D011,GCP BigQuery Optimization,Tune BigQuery table structures/partitioning for cost reduction.,database,medium,45,Completed,4,2024-01-15,"bigquery,gcp,optimization,sql",7
+D012,Develop Forecasting Data Feeds,Create reliable Python/Spark data feeds for financial forecasting models.,programming,medium,60,Completed,5,2024-02-20,"python,spark,forecasting,data_pipeline",9
+D013,Security Audit for Data Access,Conduct full security review of access permissions across the data platform.,security,high,50,Completed,5,2024-01-10,"security,governance,cloud,database",8
+D014,Set up Disaster Recovery (DR) Plan,Establish/document comprehensive DR plan for core data warehouse infra.,data_architecture,high,70,Completed,5,2024-03-30,"dr,architecture,cloud,security",9
+D015,Build Real-time Dashboard (API feeds),Develop Python API endpoints to feed real-time aggregated data to BI dashboard.,programming,medium,40,Completed,4,2024-01-25,"api,python,real_time,etl",8
+D016,Refactor Legacy ETL Scripts,Convert old proprietary ETL tool scripts to modern Python/Pandas jobs.,data_pipeline,medium,55,Completed,4,2024-02-01,"refactor,python,etl,maintenance",7
+D017,Design Schema for Event Tracking,Design optimal database schema for high-velocity user event data storage.,database,medium,35,Completed,4,2025-12-01,"database,schema,events,big_data",7
+D018,Implement CI/CD for Data Assets,Set up CI/CD pipelines (Jenkins/Gitlab) for data model deployment.,devops,high,60,Completed,5,2024-02-10,"ci_cd,devops,automation,deployment",8
+D019,Integrate New 3rd Party API Data,Develop ingestion pipeline to pull data from new vendor API (REST/SOAP).,data_pipeline,medium,45,Completed,4,2024-01-18,"api,integration,etl,python",8
+D020,Performance Tuning for Hadoop Cluster,"Fine-tune configuration (YARN, HDFS) for existing Hadoop cluster throughput.",big_data,medium,40,Completed,4,2024-01-28,"hadoop,big_data,optimization",7
+D021,Create Complex Deduplication Logic,Write advanced fuzzy matching logic (Python/SQL) to deduplicate customer records.,programming,medium,50,Completed,4,2024-02-08,"python,sql,data_quality",8
+D022,Upgrade Database Version (PostgreSQL),Plan/execute major version upgrade for main PostgreSQL analytics database.,database,high,45,Completed,4,2025-12-20,"database,upgrade,maintenance",7
+D023,Build Monitoring Dashboard (Grafana),Set up Grafana dashboards to monitor data pipelines/infra health.,devops,medium,35,Completed,4,2024-01-12,"monitoring,devops,dashboard",7
+D024,Develop Data Contract Standards,Formalize/document data contract standards for all upstream data producers.,governance,medium,50,Completed,5,2024-03-20,"data_contract,governance,documentation",8
+D025,Optimize Data Partitioning Strategy,Review/adjust partitioning for high-volume fact tables to enhance query speed.,database,medium,40,Completed,4,2025-12-05,"partitioning,database,optimization",7
+D026,Implement Parameterized SQL Views,"Create dynamic, parameterized SQL views for reporting.",database,medium,30,Completed,3,2024-01-10,"sql,views,optimization",6
+D027,Create Data Archival Process,Design/implement routine process to archive old data to cold storage.,data_architecture,medium,45,Completed,4,2024-02-25,"archival,data_lake,maintenance",7
+D028,Audit and Clean Up Metadata,Review/clean up stale metadata and unused tables in Data Catalog.,governance,low,35,Completed,3,2024-01-01,"metadata,maintenance,governance",6
+D029,Develop Complex Aggregation Logic,Write advanced PySpark job for complex business metric calculation.,big_data,medium,50,Completed,4,2025-12-15,"pyspark,aggregation,big_data",8
+D030,Set up Data Encryption at Rest,Configure/verify encryption at rest (KMS for S3/RDS) for all stored data.,security,high,40,Completed,5,2024-03-05,"security,cloud,encryption",8
+D031,Design Star Schema for HR Data,Create dimensional model (Star Schema) for HR analytics/reporting.,data_architecture,medium,30,Completed,4,2024-01-10,"data_model,star_schema,sql",7
+D032,Automate Data Lineage Tracking,Implement automated tool (Marquez/OpenLineage) to track data flow.,governance,high,60,Completed,5,2024-02-15,"lineage,governance,automation",8
+D033,Build Custom Python UDFs,Develop highly optimized Python UDFs for data transformation in Spark.,programming,medium,40,Completed,4,2025-12-30,"python,spark,udf,programming",7
+D034,Integrate with Kubernetes (K8s),Containerize data services and integrate into Kubernetes cluster.,devops,high,65,Completed,5,2024-03-10,"k8s,devops,containerization",8
+D035,Create Data Quality Dashboard,Build dashboard (Power BI/Tableau) to visualize data quality metrics.,visualization,medium,35,Completed,3,2024-01-20,"data_quality,visualization,dashboard",6
+D036,Setup and Test Data Masking,Implement/test data masking for PII in non-production environments.,security,high,45,Completed,4,2024-02-01,"security,pii,data_masking",8
+D037,Develop Incremental Load Logic,Refine/implement robust incremental loading logic for a large fact table.,data_pipeline,medium,40,Completed,4,2025-12-12,"etl,incremental,sql",7
+D038,Optimize Cloud Cost Reporting,Analyze cloud usage and implement reports to track/optimize spending.,cloud,medium,30,Completed,4,2024-01-25,"cloud,cost_optimization,reporting",7
+D039,Lead Code Review and Mentoring,Lead weekly code reviews and mentor junior team members.,specialized,high,25,Completed,5,2024-03-31,"mentoring,review,leadership",8
+D040,Document Existing SQL Queries,Review/update documentation for 15 stored procedures/views.,database,low,20,Completed,2,2025-12-15,"documentation,sql,maintenance",3
+D041,Basic Data Validation Script,Write Python script to validate data types and check for nulls.,programming,medium,30,Completed,3,2024-01-05,"python,data_quality,validation",4
+D042,Fix Minor ETL Bug,Debug/fix reported issue: incorrect date/time format in low-priority ETL.,data_pipeline,medium,15,Completed,2,2025-12-20,"bugfix,etl,sql",4
+D043,Update Python Dependency,Update packages in requirements.txt and verify functionality.,programming,low,10,Completed,1,2025-12-10,"maintenance,python,devops",3
+D044,Simple Data Extraction (SQL),Write basic SQL query with one JOIN for data extraction.,database,low,5,Completed,1,2025-12-05,"sql,extraction,basic",2
+D045,Clean Up Staging Tables,Manual clean-up of temporary/old staging tables (dev env).,database,low,10,Completed,1,2025-12-18,"maintenance,sql,cleanup",2
+D046,Create Basic Report Query,"Develop simple SQL query for standard business report (e.g., sales count).",database,medium,25,Completed,2,2024-01-02,"sql,reporting,query",4
+D047,Document Data Dictionary Terms,Help update Data Dictionary (define 10 terms/business context).,documentation,low,20,Completed,2,2024-01-15,"documentation,governance,data_dictionary",3
+D048,Load CSV File to Staging Table,Ingest new CSV file to staging table using standard tool/script.,data_pipeline,medium,15,Completed,2,2025-12-08,"etl,csv,loading,sql",3
+D049,Write Unit Tests for Simple Function,Develop/execute unit tests for a small Python utility function.,programming,medium,30,Completed,3,2024-01-25,"testing,python,programming",5
+D050,Monitor Pipeline Health Check,Monitor execution logs of 5 critical ETL pipelines; report failures.,devops,low,5,Completed,1,2025-12-22,"monitoring,devops,logs",2
+D051,Basic Data Type Conversion Script,Write short Python script to convert string to numeric types in dataset.,programming,medium,15,Completed,2,2024-01-08,"python,data_quality,transformation",3
+D052,Set Up New User Permissions,Configure basic read-only access for 3 new analysts.,security,low,10,Completed,2,2025-12-10,"security,database,access",3
+D053,Test ETL Failure Scenarios,Manually test/document ETL behavior when source data is missing.,testing,medium,25,Completed,3,2024-01-12,"testing,etl,data_quality",4
+D054,Ad-hoc Data Pull Request,Fulfill request to pull production data sample for testing env.,database,low,15,Completed,2,2025-12-28,"sql,extraction,ad_hoc",3
+D055,Create Basic View in Database,Create simple SQL VIEW combining two tables for reporting.,database,low,10,Completed,1,2024-01-03,"sql,views,database",3
+D056,Update Readme Documentation,Update project's README with current setup instructions.,documentation,low,5,Completed,1,2025-12-01,"documentation,maintenance",2
+D057,Run Existing Shell Script,Execute pre-written maintenance shell script and verify completion.,devops,low,5,Completed,1,2025-12-07,"shell,devops,maintenance",2
+D058,Small Data Cleaning Task,Manually inspect/correct 50 rows of data (inconsistent naming).,data_quality,medium,20,Completed,2,2024-01-18,"data_quality,cleaning,manual",3
+D059,Research New Python Library,Research/summarize capabilities of new data processing library.,programming,low,15,Completed,2,2024-02-05,"research,python,learning",4
+D060,Update Metadata Tags,Tag 20 existing tables in data catalog (domain/ownership).,governance,low,10,Completed,1,2025-12-24,"metadata,governance,maintenance",3
+PMT01,Q4 Project Planning & Scoping,"Define project scope, milestones, and resource allocation for Q4 product roadmap.",Project Mgmt,high,40,Completed,5,2024-01-15,"planning, scrum, risk",9
+PMT02,Design Mobile Automation Framework,Architect and implement the core framework (Appium) for mobile application testing.,QA Automation,high,50,Completed,5,2024-02-10,"automation, appium, architecture",9
+PMT03,High-Risk Module Regression Test,Execute full regression test suite on the critical Payment and Checkout modules.,QA Functional,medium,30,Completed,4,2024-01-25,"regression, payment, functional",7
+PMT04,Performance Test Critical API,Design and run load/stress tests on the main user authentication API endpoint.,QA Performance,high,35,Completed,4,2025-12-20,"performance, api, load_test",8
+PMT05,Risk Assessment & Mitigation Plan,"Identify project risks (technical debt, dependency) and develop mitigation strategies.",Project Mgmt,high,25,Completed,5,2024-03-01,"risk, planning, strategy",9
+PMT06,Test Plan Document (New Feature),"Write detailed test plan, including scope, strategy, exit criteria, and resource allocation for Feature X.",Project Mgmt,medium,20,Completed,4,2024-01-05,"documentation, planning, strategy",7
+PMT07,Develop Automation Scripts (Login),Write 10 E2E automation scripts covering various login scenarios using Selenium.,QA Automation,medium,30,Completed,4,2025-12-10,"automation, selenium, e2e",7
+PMT08,Daily Standup Management,Lead and facilitate daily Scrum standup meetings for the development and QA teams.,Project Mgmt,medium,15,Completed,5,2024-01-20,"scrum, daily, leadership",6
+PMT09,Security Test Checklist Execution,"Run basic security verification checks (e.g., input validation, error handling) across 5 modules.",QA Functional,medium,25,Completed,4,2024-02-01,"security, functional",6
+PMT10,Database Sanity Check (SQL),Write and execute SQL queries to verify data consistency after nightly batch processing.,QA Functional,low,15,Completed,3,2024-01-18,"sql, sanity, functional",5
+PMT11,Code Review (Automation Scripts),Review 15 new automation scripts for adherence to coding standards and framework best practices.,QA Automation,high,20,Completed,5,2025-12-28,"code_review, automation, standards",8
+PMT12,Mobile UI Functional Testing,Manually test all visual and functional elements of the mobile UI on two different devices.,QA Functional,medium,20,Completed,3,2024-01-08,"mobile, manual, functional",4
+PMT13,Sprint Retrospective Facilitation,"Plan and lead the Sprint Retrospective session, focusing on process improvements and actionable items.",Project Mgmt,medium,10,Completed,5,2025-12-15,"scrum, retrospective, process",7
+PMT14,Test Data Preparation (Complex JSON),"Develop Python script to generate complex, structured JSON data for API contract testing.",QA Automation,medium,30,Completed,4,2024-02-20,"python, test_data, api",7
+PMT15,Daily Progress Reporting,"Compile and distribute daily project status reports to stakeholders, highlighting blockers.",Project Mgmt,medium,10,Completed,4,2025-12-25,"reporting, communication",5
+PMT16,Manual Testing New User Flow,Execute functional tests on the entirely new user onboarding and profile creation flow.,QA Functional,medium,25,Completed,3,2024-02-12,"manual, functional, new_feature",6
+PMT17,Maintain Selenium Scripts (Bugs),Investigate and fix 5 bugs reported in the existing Selenium automation suite.,QA Automation,medium,35,Completed,4,2024-02-08,"maintenance, selenium, bugfix",7
+PMT18,API Contract Testing Setup (Pact),Set up a contract testing environment for the integration layer between Frontend and Backend services.,QA Automation,high,45,Completed,5,2024-03-10,"contract_test, api, architecture",9
+PMT19,Sprint Review Preparation,Prepare and coordinate the product demonstration and result summaries for the upcoming Sprint Review.,Project Mgmt,medium,15,Completed,4,2024-01-28,"scrum, review, communication",6
+PMT20,Defect Triage and Severity Ranking,"Triage all incoming bugs, assign initial severity/priority, and route to the correct development team.",Project Mgmt,medium,20,Completed,4,2024-02-05,"defect, triage, process",7
+PMT21,Create Performance Baseline Report,Execute a standard load test and generate a formal baseline performance report.,QA Performance,medium,25,Completed,4,2025-12-30,"performance, baseline, reporting",7
+PMT22,Update Automation Environment,"Update required packages/dependencies (Appium, NodeJS) in the mobile automation environment.",QA Automation,low,10,Completed,3,2024-01-07,"maintenance, environment",4
+PMT23,Cross-Browser Sanity Check,"Run a quick sanity check across 3 major desktop browsers (Chrome, Firefox, Edge).",QA Functional,low,10,Completed,2,2025-12-05,"functional, basic, cross_browser",3
+PMT24,Manual Testing: Data Input,"Execute manual tests focusing purely on data input validation (boundary conditions, field types).",QA Functional,medium,20,Completed,3,2024-02-01,"manual, functional, validation",5
+PMT25,Create Test Case Templates,Design and standardize new templates for manual and automated test cases in the test management tool.,Project Mgmt,low,15,Completed,3,2024-01-10,"documentation, process, standardization",5
+PMT26,Review Requirements for Testability,"Review 10 user stories to ensure requirements are clear, measurable, and testable.",Project Mgmt,high,20,Completed,5,2024-03-05,"planning, requirements, strategy",8
+PMT27,API Functional Testing (Manual),"Manually test 10 API endpoints using Postman, verifying status codes and response bodies.",QA Functional,medium,15,Completed,3,2025-12-18,"api, postman, functional",5
+PMT28,Bug Retesting (UAT Bugs),Re-test and verify fixes for 15 bugs identified during the User Acceptance Testing (UAT) phase.,QA Functional,high,25,Completed,3,2024-02-28,"retesting, functional, bugfix",6
+PMT29,Exploratory Testing (High Risk),Conduct 4 hours of exploratory testing on the highest-risk module identified in the last sprint.,QA Functional,medium,25,Completed,4,2024-02-03,"exploratory, functional",7
+PMT30,Develop Automation Scripts (APIs),Write 10 automated test cases for key API business logic using Python/Pytest.,QA Automation,high,40,Completed,5,2024-03-25,"python, api, automation",8
+PMT31,Final QA Sign-Off Review,Review all test artifacts and reports to grant final QA sign-off for the major production release.,Project Mgmt,high,15,Completed,5,2025-12-30,"sign_off, process, quality",8
+PMT32,Create Data Dictionary for QA,Develop a centralized data dictionary defining all test data fields and usage rules.,Project Mgmt,medium,20,Completed,4,2024-02-15,"documentation, data",6
+PMT33,Bug Reporting and Documentation,Write detailed bug reports for 10 defects found in the current sprint.,QA Functional,low,15,Completed,2,2025-12-08,"bug_tracking, documentation",3
+PMT34,Basic Functional Smoke Test,Run a basic checklist of core user functionalities after any major deployment.,QA Functional,low,10,Completed,1,2024-01-02,"smoke_test, basic",2
+PMT35,Manual Testing: User Permissions,Execute matrix tests to verify correct user access based on various permission roles.,QA Functional,medium,20,Completed,3,2025-12-22,"manual, functional, security",5
+PMT36,Update Test Case Steps,Review and update 20 outdated test cases in the test management system.,QA Functional,low,15,Completed,2,2024-01-20,"maintenance, documentation",4
+PMT37,Defect Triage (Daily),"Review 5 new bugs daily, assign initial priority and forward to the correct developer.",Project Mgmt,low,5,Completed,4,2024-03-15,"triage, process",4
+PMT38,Execute 15 P2 Test Cases,Run 15 functional test cases of medium priority (P2) on the staging environment.,QA Functional,medium,20,Completed,2,2024-02-05,"execution, functional",4
+PMT39,Capture Test Artifacts,"Gather and organize test evidence (logs, screenshots) for the last three major test cycles.",QA Functional,low,10,Completed,2,2025-12-16,"documentation, basic",3
+PMT40,Assist Senior PM with Report,Compile data from JIRA and test results to assist the PM in generating the weekly status report.,Project Mgmt,low,10,Completed,3,2024-01-27,"reporting, support",4
+PMT41,UI Text and Grammar Review,Conduct a review of all visible text strings and labels for grammar and tone consistency.,QA Functional,low,10,Completed,1,2025-12-03,"functional, basic, ui",2
+PMT42,Update Bug Tracking Fields,Update required custom fields and labels in the JIRA project settings.,Project Mgmt,low,5,Completed,3,2024-03-20,"process, maintenance",4
+PMT43,Execute 10 P1 Test Cases,Run 10 high-priority (P1) functional test cases on the critical application features.,QA Functional,medium,15,Completed,2,2024-02-09,"execution, functional",3
+PMT44,Monitor Automated Nightly Run,Review results of the automated nightly run and report any new failures to the development team.,QA Automation,low,5,Completed,2,2025-12-12,"automation, monitoring, basic",3
+PMT45,Manual Data Entry (Stress Prep),Manually input 50 records of test data into the database in preparation for a stress test.,QA Functional,low,10,Completed,1,2024-01-10,"data_entry, basic",2
+PMT46,Basic Cross-Browser Check,Run a basic sanity check on Chrome and Safari desktop browsers.,QA Functional,low,10,Completed,1,2025-12-24,"cross_browser, basic",2
+PMT47,Follow Up on Closed Bugs,Re-verify and close 10 fixed bugs in the bug tracking system.,QA Functional,low,10,Completed,2,2024-02-23,"retesting, bugfix",3
+PMT48,Test Environment Smoke Test,Run a quick environment health check before starting major test cycles.,QA Functional,low,5,Completed,1,2025-12-07,"basic, environment",2
+PMT49,Create 10 Simple Test Cases,"Design 10 new, simple functional test cases for a non-critical feature.",QA Functional,low,10,Completed,1,2024-01-03,"test_case, basic",3
+PMT50,Update Sprint Backlog Status,Update the status of 10 tasks in the Sprint Backlog (JIRA) based on daily standup input.,Project Mgmt,low,5,Completed,2,2024-03-25,"scrum, maintenance",3
+QA001,Implement E2E Automation (Login),"Develop E2E test scripts for the login flow using Cypress/Selenium, integrated with CI.",Automation,high,35,Completed,4,2024-01-15,"cypress, selenium, e2e, login",7
+QA002,Load Testing Payment Gateway,"Design and execute a load test scenario on the payment microservice (JMeter), simulate 500 concurrent users.",Performance,high,45,Completed,5,2024-02-10,"jmeter, load_test, payment, performance",8
+QA003,Full Regression Testing (Manual),Perform full manual regression tests for the inventory management module after major update.,Functional,medium,40,Completed,3,2024-01-25,"manual, regression, functional, inventory",6
+QA004,API Test Script Development (CRUD),Write automated API tests for CRUD operations on the User API endpoint using Postman/REST Assured.,Functional,medium,30,Completed,4,2025-12-20,"api, postman, automation, functional",7
+QA005,Security Vulnerability Scan,"Conduct basic security scans and penetration testing using standard tools (e.g., OWASP ZAP) on the web app.",Security,high,50,Completed,5,2024-03-01,"security, pen_test, owasp, specialized",9
+QA006,Update Test Plan Documentation,Review and update the Master Test Plan document and traceability matrix for the new release.,Documentation,low,25,Completed,3,2024-01-05,"documentation, planning, traceability",5
+QA007,Mobile App Install/Uninstall Test,Execute functional tests across 5 common mobile devices (Android/iOS) for installation and uninstallation.,Functional,low,15,Completed,2,2025-12-10,"mobile, functional, basic",4
+QA008,Database Integrity Check,Write SQL queries to verify data integrity and consistency between production database and reporting schema.,Functional,medium,35,Completed,4,2024-02-01,"sql, database, integrity, functional",7
+QA009,Review Developer Unit Tests,Review and provide feedback on the coverage and quality of unit tests written by the development team.,Functional,medium,20,Completed,5,2024-01-20,"unit_test, code_review, functional",8
+QA010,Implement CI/CD for Automation,Integrate the existing Cypress test suite into the Gitlab CI pipeline for automated nightly runs.,Automation,high,40,Completed,5,2024-03-15,"ci_cd, automation, devops, cypress",9
+QA011,Functional Testing User Profile,Perform detailed functional tests on all CRUD operations within the user profile management screen.,Functional,medium,25,Completed,3,2024-01-18,"functional, user_story, crud",5
+QA012,Test Case Design for New Feature,"Design 50+ new test cases for the upcoming ""Dark Mode"" feature, covering UI and performance.",Documentation,medium,30,Completed,4,2025-12-28,"test_case, planning, ui",6
+QA013,Localization Testing (Vietnamese),Verify all text strings and date formats are correct in the Vietnamese language setting.,Functional,low,15,Completed,2,2024-01-08,"functional, localization, ui",3
+QA014,Soak Testing API Stability,Conduct a 24-hour soak test on the main backend service to identify memory leaks or stability issues.,Performance,high,60,Completed,5,2024-03-10,"soak_test, performance, stability",9
+QA015,Accessibility (A11y) Audit,Perform a basic accessibility audit (WCAG compliance) on the website's homepage and navigation.,Specialized,medium,30,Completed,4,2024-02-20,"accessibility, a11y, ui",7
+QA016,Cross-Browser Compatibility Test,"Test key user flows across Chrome, Firefox, Safari, and Edge (desktop versions).",Functional,low,20,Completed,3,2025-12-15,"cross_browser, functional, ui",5
+QA017,Database Stress Testing,Execute a stress test to determine the database's breaking point under high concurrent read/write transactions.,Performance,high,55,Completed,5,2024-02-25,"database, stress_test, performance",9
+QA018,Defect Analysis and Reporting,"Analyze defects from the last sprint, categorize severity, and generate a detailed root cause analysis report.",Documentation,medium,25,Completed,4,2024-01-12,"analysis, defect, reporting",7
+QA019,Setup New Mobile Test Environment,Configure and maintain the new Android/iOS testing devices and emulators.,Automation,low,15,Completed,3,2024-01-07,"mobile, environment, setup",4
+QA020,Write Shell Scripts for Test Data,Develop basic shell scripts to generate and clean up large volumes of test data prior to test runs.,Automation,medium,20,Completed,3,2025-12-22,"test_data, shell, automation",5
+QA021,Usability Testing Session,Organize and observe 3 usability testing sessions with internal non-technical staff.,Functional,low,30,Completed,4,2024-02-05,"usability, functional, user_experience",6
+QA022,API Endpoint Status Check,Write a simple script to check the health status (200 OK) of 20 core API endpoints daily.,Automation,low,10,Completed,2,2025-12-05,"api, health_check, basic",3
+QA023,Exploratory Testing - Checkout,Conduct 4 hours of unscripted exploratory testing on the e-commerce checkout flow.,Functional,medium,25,Completed,3,2024-02-12,"exploratory, functional, checkout",6
+QA024,Maintain Existing Selenium Scripts,"Troubleshoot, debug, and maintain 15 legacy Selenium automation scripts.",Automation,medium,40,Completed,4,2024-02-08,"selenium, maintenance, automation",7
+QA025,Implement Security Headers,"Verify that all necessary HTTP security headers (e.g., CSP, HSTS) are correctly implemented in the staging environment.",Security,high,30,Completed,5,2024-03-20,"security, headers, network",8
+QA026,Functional Test New Notification System,"Verify all scenarios for email, push, and in-app notifications.",Functional,medium,35,Completed,4,2025-12-30,"functional, notification, integration",6
+QA027,Test Data Generation Script (Python),"Develop a Python script to generate high-quality, complex JSON test data for API testing.",Automation,medium,30,Completed,4,2024-01-28,"python, test_data, automation",7
+QA028,Accessibility (A11y) Remediation,"Work with developers to fix identified WCAG violations (e.g., keyboard navigation issues).",Specialized,medium,45,Completed,5,2024-03-25,"accessibility, remediation, code",8
+QA029,Regression Test Plan Update,"Identify outdated test cases and archive them, maintaining the plan size.",Documentation,low,15,Completed,3,2025-12-18,"documentation, planning, maintenance",4
+QA030,Cross-Browser Mobile Test (Key Flows),Test 3 key business flows on 3 major mobile browsers (Chrome/Safari on iOS/Android).,Functional,medium,25,Completed,3,2024-02-15,"mobile, cross_browser, functional",5
+QA031,SQL Query for Data Setup,Write advanced SQL scripts for setting up complex test data scenarios in a relational database.,Functional,medium,20,Completed,4,2024-01-22,"sql, test_data, functional",6
+QA032,Performance Baseline Report,"Establish performance baselines for the core services using a lightweight tool (e.g., k6).",Performance,medium,35,Completed,4,2025-12-25,"performance, k6, baseline, reporting",7
+QA033,Manual Testing New Admin Panel,Execute all functional test cases for the internal-only admin management panel.,Functional,medium,40,Completed,3,2024-02-10,"manual, functional, admin",5
+QA034,Database Query Time Optimization Review,"Review developer queries and suggest optimization techniques (e.g., indexing, query structure).",Functional,high,30,Completed,5,2024-03-05,"database, optimization, sql, specialized",8
+QA035,API Contract Testing (Pact),Implement basic consumer-driven contract testing between the Frontend and a key Backend service.,Automation,high,50,Completed,5,2024-03-30,"contract_test, pact, api, automation",9
+QA036,Update Mobile Automation (iOS),Update Appium scripts to support the latest version of iOS.,Automation,medium,25,Completed,4,2025-12-29,"appium, mobile, maintenance",6
+QA037,Defect Retesting and Verification,Re-test and verify fixes for all bugs raised during the last UAT phase.,Functional,high,30,Completed,3,2024-01-10,"functional, retesting, uat",5
+QA038,Write Python Script for Log Analysis,Develop a Python script to parse log files and automatically flag common error patterns.,Specialized,medium,35,Completed,4,2024-02-28,"python, log_analysis, specialized",7
+QA039,Regression Test Documentation Review,Review 100+ existing test cases for relevance and update steps where application flow changed.,Documentation,medium,30,Completed,4,2024-02-03,"documentation, maintenance, regression",6
+QA040,Manual Test Case Execution (P1),Execute 20 high-priority (P1) functional test cases on the core application features.,Functional,medium,20,Completed,2,2025-12-08,"functional, basic, execution",3
+QA041,Bug Report Creation (High Severity),"Investigate a high-severity bug, reproduce the issue, and write a detailed report in Jira.",Functional,high,15,Completed,3,2024-01-14,"bug_tracking, high_severity",4
+QA042,Basic SQL Data Check,Write simple SELECT queries to check if data (5 tables) was correctly inserted after a backend operation.,Functional,low,10,Completed,2,2025-12-06,"sql, basic, functional",3
+QA043,Mobile Screen Orientation Test,Verify UI stability when switching between portrait and landscape modes on 2 test devices.,Functional,low,10,Completed,2,2024-01-09,"mobile, functional, basic",3
+QA044,Update Test Data in Excel,Manually update required test data values in a shared Excel file for the next sprint's testing.,Documentation,low,5,Completed,1,2025-12-01,"documentation, basic, data",2
+QA045,UI Smoke Test Execution,Run a quick 30-minute smoke test checklist on the main web application after deployment.,Functional,low,10,Completed,2,2024-01-29,"smoke_test, basic, execution",3
+QA046,Write 10 New Simple Test Cases,Design 10 simple test cases for a new button and its associated behavior.,Documentation,low,15,Completed,1,2025-12-12,"test_case, basic, planning",3
+QA047,Test Execution on Staging Build,Perform initial functional testing on the latest staging environment deployment.,Functional,medium,20,Completed,2,2024-02-06,"functional, execution, basic",4
+QA048,Basic API Health Check (Postman),Manually use Postman to confirm 5 key API endpoints return a 200 status code.,Functional,low,10,Completed,1,2025-12-04,"api, basic, execution",3
+QA049,Capture Screenshots for Defects,"Reproduce 5 known defects and capture clear, annotated screenshots for bug reports.",Documentation,low,15,Completed,2,2024-02-18,"documentation, defect, basic",3
+QA050,Test Execution (Junior Tasks),Execute 15 low-complexity functional tests assigned specifically to junior staff.,Functional,low,15,Completed,1,2025-12-16,"basic, execution, functional",2
+QA051,Assist Senior QA with Automation,Assist QA001 by manually verifying the results of 5 new automation scripts.,Functional,low,20,Completed,2,2024-01-26,"assistance, manual, automation",4
+QA052,Review UI Text and Grammar,Perform a basic review of all visible text and error messages for grammar and tone consistency.,Functional,low,10,Completed,1,2024-02-02,"functional, ui, basic",2
+QA053,Follow Up on Closed Bugs,Re-verify and close 10 bugs marked as fixed by the development team in the bug tracking system.,Functional,medium,15,Completed,2,2025-12-21,"bug_tracking, retesting",4
+QA054,Basic Security Checklist Execution,"Execute a pre-defined checklist for common security flaws (e.g., default passwords, visible server versions).",Security,low,20,Completed,3,2024-03-08,"security, basic, checklist",5
+QA055,Update Manual Test Case Steps,Correct and clarify steps for 15 outdated manual test cases in the test management tool.,Documentation,low,15,Completed,2,2025-12-19,"documentation, maintenance",3
+QA056,Data Entry for Test Coverage,Manually enter data into the application to ensure test coverage of boundary conditions (5 specific fields).,Functional,low,10,Completed,1,2024-01-16,"functional, data_entry, basic",2
+QA057,Review Bug Report Formatting,Review 10 bug reports written by junior team members for formatting consistency and clarity.,Documentation,low,10,Completed,3,2024-02-19,"documentation, analysis, basic",4
+QA058,Basic Code Review (Python),Review simple Python utility scripts (written by DE team) for adherence to basic coding standards.,Specialized,low,20,Completed,4,2024-03-12,"python, code_review, specialized",6
+QA059,Exploratory Testing - Settings,Conduct 2 hours of exploratory testing on the application's settings and preference pages.,Functional,low,15,Completed,2,2025-12-27,"exploratory, functional",3
+QA060,Document Known Issues,Compile and organize a list of minor known issues that will not be fixed in the upcoming release.,Documentation,low,10,Completed,2,2024-02-04,"documentation, reporting, maintenance",3

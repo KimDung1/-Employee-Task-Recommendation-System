@@ -1,0 +1,253 @@
+employee_id,skill,level,years,skill_type
+B001,Java,5,9,backend
+B001,Spring Boot,5,8,backend
+B001,MySQL,4,7,database
+B001,Redis,4,7,cache
+B001,Docker,4,6,devops
+B001,Kafka,4,6,backend
+B001,AWS,4,5,cloud
+B001,Load Balancing,4,6,infrastructure
+B001,Microservices,5,8,architecture
+B002,Java,5,10,backend
+B002,Spring Boot,5,9,backend
+B002,PostgreSQL,4,8,database
+B002,Microservices,5,9,backend
+B002,Redis,4,7,cache
+B002,AWS EC2,4,6,cloud
+B002,Performance Testing,4,7,testing
+B003,Java,5,11,backend
+B003,Spring Cloud,5,10,backend
+B003,Kubernetes,4,9,devops
+B003,Docker,5,10,devops
+B003,MySQL,4,9,database
+B003,API Design,5,11,backend
+B003,System Design,5,11,architecture
+B003,RabbitMQ,4,8,backend
+B003,Istio,4,7,devops
+B003,Service Mesh,4,6,architecture
+B004,Java,5,12,backend
+B004,Spring Boot,5,11,backend
+B004,OracleDB,4,10,database
+B004,Distributed Systems,5,10,architecture
+B004,Redis,4,9,cache
+B004,CI/CD,4,8,devops
+B004,Nginx,4,8,devops
+B004,Database Sharding,5,9,database
+B004,Encryption,4,7,security
+B005,Java,5,10,backend
+B005,Spring MVC,5,9,backend
+B005,Kafka,4,8,backend
+B005,MySQL,4,8,database
+B005,Docker,4,7,devops
+B005,Redis,4,6,cache
+B005,Testing,4,6,testing
+B006,Java,4,8,backend
+B006,Spring Boot,4,7,backend
+B006,PostgreSQL,3,6,database
+B006,Redis,3,6,cache
+B006,Docker,3,5,devops
+B006,Monitoring,3,5,devops
+B007,Java,4,7,backend
+B007,Spring Boot,4,6,backend
+B007,MySQL,3,5,database
+B007,Docker,3,5,devops
+B007,Redis,3,4,cache
+B007,Security,3,4,security
+B008,Java,2,2,backend
+B008,Spring Boot,2,1,backend
+B008,MySQL,2,1,database
+B008,Basic Testing,2,1,testing
+B009,Java,1,1,backend
+B009,PostgreSQL,1,1,database
+B009,Documentation,1,1,tools
+B010,Java,2,3,backend
+B010,Spring Boot,2,2,backend
+B010,MySQL,2,2,database
+B010,Git,2,2,tools
+B010,Basic DevOps,2,2,devops
+B011,Java,2,2,backend
+B011,Spring Boot,2,2,backend
+B011,MongoDB,1,1,database
+B011,File Handling,2,2,backend
+FP01,ReactJS,5,7,Framework
+FP01,Redux,5,7,State Management
+FP01,TypeScript,5,7,Language
+FP01,Performance Optimization,5,7,Performance
+FP01,Testing (Unit/E2E),5,7,Testing
+FP01,GraphQL,5,7,API
+FP01,Webpack/Vite,5,7,Tool
+FP02,Vue.js,5,7,Framework
+FP02,VueX,5,7,State Management
+FP02,JavaScript,5,7,Language
+FP02,HTML/CSS,5,7,Language
+FP02,Accessibility (A11y),5,7,Accessibility
+FP02,Micro Frontends,5,7,Architecture
+FP02,Node.js,5,7,Language
+FP03,Angular,5,7,Framework
+FP03,RxJS,5,7,State Management
+FP03,TypeScript,5,7,Language
+FP03,CI/CD (Frontend),5,7,DevOps
+FP03,Cloud (AWS/GCP),5,7,DevOps
+FP03,WebRTC,5,7,API
+FP03,Security Best Practices,5,7,Security
+FP04,ReactJS,4,6,Framework
+FP04,Context API,4,6,State Management
+FP04,TypeScript,4,6,Language
+FP04,Responsive Design,4,6,Design/UX
+FP04,Git/GitHub,4,6,Tool
+FP04,Figma/Sketch,4,6,Design Tool
+FP05,Vue.js,4,5,Framework
+FP05,Pinia,4,5,State Management
+FP05,JavaScript,4,5,Language
+FP05,SASS/LESS,4,5,Styling
+FP05,Testing (Unit/E2E),4,5,Testing
+FP05,Webpack/Vite,4,5,Tool
+FP06,Angular,4,5,Framework
+FP06,RxJS,4,5,State Management
+FP06,HTML/CSS,4,5,Language
+FP06,GraphQL,4,5,API
+FP06,CI/CD (Frontend),4,5,DevOps
+FP06,Performance Optimization,4,5,Performance
+FJ01,ReactJS,3,4,Framework
+FJ01,JavaScript,3,4,Language
+FJ01,HTML/CSS,3,4,Language
+FJ01,Git/GitHub,3,4,Tool
+FJ02,Vue.js,3,3,Framework
+FJ02,JavaScript,3,3,Language
+FJ02,Bootstrap/Tailwind,3,3,Styling
+FJ02,REST API,3,3,API
+FJ03,Angular,3,4,Framework
+FJ03,TypeScript,3,4,Language
+FJ03,Testing (Unit),3,4,Testing
+FJ03,SASS/LESS,3,4,Styling
+FJ04,ReactJS,3,3,Framework
+FJ04,JavaScript,3,3,Language
+FJ04,Responsive Design,3,3,Design/UX
+FJ04,Figma/Sketch,3,3,Design Tool
+FJ05,HTML/CSS,2,2,Language
+FJ05,JavaScript,2,2,Language
+FJ06,ReactJS,1,1,Framework
+FJ06,Git/GitHub,1,1,Tool
+A001,Machine Learning,5,7,ai_ml
+A001,Deep Learning,5,6,ai_ml
+A001,Python,5,7,programming
+A001,TensorFlow,5,5,framework
+A001,AWS SageMaker,4,4,cloud
+A001,MLOps,4,3,devops
+A002,Cloud Architecture,5,7,cloud
+A002,AWS,5,6,cloud
+A002,Kubernetes,5,5,devops
+A002,Terraform,4,4,infrastructure
+A002,Docker,4,3,devops
+A002,Network Security,4,3,security
+A003,Machine Learning,4,6,ai_ml
+A003,Python,4,6,programming
+A003,Scikit-learn,4,5,framework
+A003,Data Preprocessing,4,4,data
+A003,AWS,3,3,cloud
+A003,SQL,3,3,database
+A004,Cloud Computing,4,5,cloud
+A004,AWS EC2,4,4,infrastructure
+A004,Docker,4,3,devops
+A004,Linux,3,4,operating_system
+A004,Networking,3,3,infrastructure
+A004,Monitoring,3,2,devops
+A005,Machine Learning,3,4,ai_ml
+A005,Python,3,4,programming
+A005,Pandas,3,3,data
+A005,Data Visualization,3,2,data
+A005,Basic AWS,2,2,cloud
+A006,Data Engineering,3,3,data
+A006,SQL,3,3,database
+A006,Python,3,3,programming
+A006,ETL,3,2,data
+A006,AWS Glue,2,2,cloud
+A006,Data Warehousing,2,2,data
+A007,Python,2,2,programming
+A007,Basic ML,2,1,ai_ml
+A007,Data Cleaning,2,1,data
+A007,Documentation,2,1,general
+C001,Penetration Testing,5,7,offensive
+C001,Security Audit,5,6,governance
+C001,Incident Response,5,5,defensive
+C001,Threat Modeling,4,4,architecture
+C001,Cloud Security,4,3,cloud
+C001,Digital Forensics,4,4,forensic
+C001,Malware Analysis,4,3,offensive
+C002,Vulnerability Assessment,4,6,defensive
+C002,Security Monitoring,4,5,defensive
+C002,OWASP,4,4,governance
+C002,SIEM,4,3,defensive
+C002,Compliance,4,3,governance
+C002,Network Security,4,4,defensive
+C002,Firewall Management,4,3,defensive
+C003,Network Security,3,4,defensive
+C003,SIEM,3,3,defensive
+C003,Compliance,3,2,governance
+C003,Firewall Management,3,2,defensive
+C003,Log Analysis,3,2,defensive
+C003,Vulnerability Assessment,3,2,defensive
+C003,Basic Scripting,3,1,automation
+C004,Basic Security,2,2,foundation
+C004,Security Tools,2,1,foundation
+C004,Documentation,2,1,governance
+C004,Monitoring,2,1,defensive
+C004,Incident Reporting,2,1,defensive
+C004,Compliance Basics,2,1,governance
+DE001,Python,5,7,programming
+DE001,SQL,5,7,database
+DE001,Apache Spark,4,6,big_data
+DE001,AWS S3/EC2,4,5,cloud
+DE001,ETL Design,5,7,data_pipeline
+DE001,Data Modeling,4,6,data_architecture
+DE001,Airflow,4,5,orchestration
+DE002,Python,5,7,programming
+DE002,SQL,5,7,database
+DE002,Hadoop/Hive,4,6,big_data
+DE002,Azure Data Factory,4,5,data_pipeline
+DE002,Data Warehousing,5,7,data_architecture
+DE002,Data Governance,4,5,specialized
+DE002,Scala,3,4,programming
+DE003,Python,4,6,programming
+DE003,SQL,4,6,database
+DE003,Snowflake,4,5,database
+DE003,ETL Testing,4,6,data_pipeline
+DE003,Tableau,3,4,visualization
+DE004,Python,3,4,programming
+DE004,SQL,3,4,database
+DE004,Cloud (GCP),3,3,cloud
+DE004,Power BI,3,4,visualization
+DE005,SQL,2,3,database
+DE005,Python,2,3,programming
+DE005,Basic Linux,2,2,devops
+DE006,SQL,1,2,database
+DE006,Data Cleaning,1,1,data_quality
+P001,Project Management (Scrum),5,7,Management
+P001,Risk Management,5,7,Management
+P001,Test Strategy & Planning,5,6,QA
+P001,Leadership/Mentoring,5,7,Soft Skill
+P002,Test Automation (Selenium),5,6,QA
+P002,Performance Testing,4,5,QA
+P002,Test Case Design,4,6,QA
+P003,Mobile Automation (Appium),4,4,QA
+P003,Continuous Integration (CI/CD),3,3,DevOps
+P003,API Testing (Postman),3,3,QA
+P004,Manual Functional Testing,3,3,QA
+P004,Bug Tracking (Jira),2,2,Tool
+P005,Basic Test Execution,1,1,QA
+Q001,Test Automation (Selenium),5,7,Automation
+Q001,Performance Testing (JMeter),5,6,Specialized
+Q001,Test Strategy & Planning,5,7,Management
+Q002,Test Automation (Cypress),5,6,Automation
+Q002,API Testing (Postman),4,5,Functional
+Q002,SQL & Database Testing,4,5,Functional
+Q003,Mobile Automation (Appium),4,5,Automation
+Q003,Continuous Integration (CI/CD),4,4,DevOps
+Q003,Manual Regression Testing,4,5,Functional
+Q004,API Testing (Manual),3,4,Functional
+Q004,Security Testing Basics,3,3,Specialized
+Q004,Test Case Design,3,4,Functional
+Q005,Manual Functional Testing,2,3,Functional
+Q005,Bug Tracking (Jira),2,3,Tool
+Q006,Basic Test Execution,1,1,Functional
+Q006,Documentation,1,1,Soft Skill

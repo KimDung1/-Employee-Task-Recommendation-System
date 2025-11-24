@@ -1,0 +1,92 @@
+============================================================
+MODEL EVALUATION REPORT
+============================================================
+
+MODEL CONFIGURATION
+------------------------------------------------------------
+Model Type: LightGBM Regressor
+Number of Features: 126
+Training Samples: 1968
+Validation Samples: 492
+Best Iteration: 300
+
+PERFORMANCE METRICS
+------------------------------------------------------------
+Training Set:
+  mae: 0.1080
+  rmse: 0.1702
+  r2: 0.9595
+  accuracy: 0.9787
+  within_1_accuracy: 1.0000
+  pred_mean: 3.6774
+  pred_std: 0.7840
+  pred_min: 1.8692
+  pred_max: 5.1163
+
+Validation Set:
+  mae: 0.1632
+  rmse: 0.2667
+  r2: 0.8974
+  accuracy: 0.9167
+  within_1_accuracy: 1.0000
+  pred_mean: 3.6545
+  pred_std: 0.7436
+  pred_min: 1.8924
+  pred_max: 5.1028
+
+
+CLASSIFICATION REPORT (Validation Set)
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+           2       1.00      0.95      0.98        21
+           3       0.96      0.98      0.97       212
+           4       0.85      0.92      0.88       163
+           5       0.92      0.76      0.83        96
+
+    accuracy                           0.92       492
+   macro avg       0.93      0.90      0.92       492
+weighted avg       0.92      0.92      0.92       492
+
+
+PREDICTION DISTRIBUTION
+------------------------------------------------------------
+Actual (Validation):
+relevance_score
+2     21
+3    212
+4    163
+5     96
+Name: count, dtype: int64
+
+Predicted (Rounded):
+2     20
+3    216
+4    177
+5     79
+Name: count, dtype: int64
+
+
+TOP 20 MOST IMPORTANT FEATURES
+------------------------------------------------------------
+                      feature  importance
+           hist_avg_relevance         992
+     hist_high_relevance_rate         546
+       hist_avg_hour_accuracy         535
+        skill_avg_exp_surplus         336
+      interact_workload_after         275
+interact_complexity_exp_ratio         253
+             hist_avg_quality         250
+          complexity_per_hour         186
+      hist_domain_avg_quality         169
+   skill_weighted_skill_score         144
+              estimated_hours         125
+        hist_past_assignments         108
+             current_workload          98
+          days_until_deadline          87
+             experience_years          86
+      skill_avg_level_surplus          82
+              available_hours          72
+            hist_success_rate          64
+             complexity_score          62
+      hist_domain_assignments          55
