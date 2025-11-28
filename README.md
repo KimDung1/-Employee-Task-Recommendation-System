@@ -1,7 +1,9 @@
 # 🚀 Employee Task Recommendation System
 
 Hệ thống AI-powered phân công công việc cho nhân viên dựa trên Machine Learning và Gemini AI.
+---
 
+![alt text](image.png) ![alt text](image-1.png)![alt text](image-2.png)![alt text](image-3.png)![alt text](image-4.png)![alt text](image-5.png)
 ## 📋 Mô tả Dự án
 
 Hệ thống sử dụng Machine Learning để phân tích và đề xuất nhân viên phù hợp nhất cho từng task dựa trên:
@@ -42,128 +44,114 @@ CDIO4_V2/
 └── README.md
 ```
 
-## 🔧 Cài đặt
+## 🚀 CÀI ĐẶT & KHỞI CHẠY
 
-### 1. Cài đặt Python Dependencies
+### Yêu cầu hệ thống
+- Python 3.8+
+- Node.js 14+
+- npm hoặc yarn
+- 2GB RAM khả dụng
+- API key của Google Gemini (cho AI explanations)
+
+### Bước 1: Clone repository
+
+```bash
+git clone https://github.com/KimDung1/CDIO4.git
+```
+
+### Bước 2: Cấu hình 
 
 ```bash
 # Tạo virtual environment
 python -m venv venv
 
-# Activate virtual environment
+# Kích hoạt virtual environment
 # Windows:
 venv\Scripts\activate
-# Linux/Mac:
-source venv/bin/activate
-
-# Cài đặt packages
+# Cài đặt dependencies
 pip install -r requirements.txt
 ```
 
-### 2. Cấu hình Gemini API Key
-
-Tạo file `.env` hoặc export environment variable:
-
-```bash
-# Option 1: Sử dụng .env file
-echo "GEMINI_API_KEY=your_api_key_here" > .env
-
-# Option 2: Export trong terminal
-export GEMINI_API_KEY="your_api_key_here"
+**requirements.txt:**
+```
+flask==2.3.0
+flask-cors==4.0.0
+pandas==2.0.0
+numpy==1.24.0
+scikit-learn==1.3.0
+xgboost==1.7.0
+joblib==1.3.0
+google-generativeai==0.3.0
+python-dotenv==1.0.0
 ```
 
-**Lấy API Key:** https://makersuite.google.com/app/apikey
-
-### 3. Cài đặt Frontend (React)
+### Bước 3: Cấu hình Frontend
 
 ```bash
-cd frontend
+cd ../frontend
 
 # Cài đặt dependencies
 npm install
 
-# Hoặc sử dụng yarn
-yarn install
 ```
 
-## 🚀 Chạy Ứng dụng
+**package.json:**
+```json
+{
+  "name": "employee-task-recommender-frontend",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "tailwindcss": "^3.3.0"
+  }
+}
+```
 
-### Backend API
+### Bước 4: Khởi chạy hệ thống
 
+**Terminal 1 - Backend:**
 ```bash
-# Từ thư mục gốc CDIO4_V2/
+venv\Scripts\activate
 python api.py
+# Server chạy tại: http://localhost:5000
 ```
 
-API sẽ chạy tại: **http://localhost:5000**
-
-### Frontend React
-
+**Terminal 2 - Frontend:**
 ```bash
 cd frontend
-
-# Chạy development server
 npm start
-
-# Hoặc
-yarn start
+# UI chạy tại: http://localhost:3000
 ```
 
-Frontend sẽ chạy tại: **http://localhost:3000**
+---
 
-## 📡 API Endpoints
+## 🔄 LUỒNG DỮ LIỆU & XỬ LÝ
 
-### GET `/api/info`
-Lấy thông tin tổng quan database
-```json
-{
-  "total_employees": 50,
-  "total_tasks": 100,
-  "total_skills": 200,
-  "total_assignments": 500
-}
+### 1. Luồng đề xuất nhân viên
+
+```
+User Input (Frontend)
+    ↓
+HTTP POST /api/recommend
+    ↓
+Backend API Validation
+    ↓
+Recommender Engine
+    ├── Feature Engineering
+    ├── Model Prediction
+    └── AI Explanation Generation
+    ↓
+Ranked Employees + Explanations
+    ↓
+Frontend Display + Interaction
 ```
 
-### GET `/api/employees`
-Lấy danh sách tất cả nhân viên
-```json
-{
-  "success": true,
-  "employees": [
-    {
-      "employee_id": "B001",
-      "name": "Nguyen Van An",
-      "department": "Backend Engineering",
-      "role_level": 5,
-      "experience_years": 9,
-      "available_hours": 58,
-      "avg_rating": 4.8
-    }
-  ]
-}
-```
+### 2. Quy trình xử lý chi tiết
 
-### GET `/api/tasks`
-Lấy danh sách tất cả tasks
-```json
-{
-  "success": true,
-  "tasks": [
-    {
-      "task_id": "T001",
-      "title": "Payment System Microservice",
-      "domain": "backend",
-      "priority": "high",
-      "complexity_score": 8
-    }
-  ]
-}
-```
+#### **Bước 1: Nhận input task**
 
-### POST `/api/recommend`
-Đề xuất nhân viên cho task mới
-
-**Request Body:**
 ```json
 {
   "title": "Payment System Microservice",
@@ -174,224 +162,281 @@ Lấy danh sách tất cả tasks
   "required_role_level": "senior",
   "complexity_score": 8,
   "deadline": "2025-12-15",
-  "tags": "microservices,payment,backend",
+  "tags": "microservices,payment,java",
   "required_skills": [
     {
       "skill": "java",
       "required": true,
       "importance": 5,
-      "min_level": "mid",
-      "years_experience_required": 3
+      "min_level": "senior",
+      "years_experience_required": 5
     }
   ]
 }
 ```
 
-**Response:**
+#### **Bước 2: Validation & Preprocessing**
+- ✅ Kiểm tra required fields
+- ✅ Validate complexity_score (1-10), estimated_hours (>0)
+- ✅ Tự động generate task_id
+- ✅ Chuẩn hóa dữ liệu (lowercase, type conversion)
+
+#### **Bước 3: Feature Engineering**
+
+```python
+def _prepare_temp_datasets(self, new_task, available_employees):
+    # Tạo temporary datasets giống training data structure
+    # Ánh xạ required_skills → task_requirements
+    # Tạo task_assignments cho tất cả employees available
+```
+
+#### **Bước 4: Model Prediction**
+
+```python
+# Generate features
+feature_matrix = self.feature_engineer.generate_all_features(temp_datasets)
+
+# Ensure feature compatibility
+X = feature_matrix[self.feature_names]
+
+# Predict relevance scores
+predictions = self.model.predict(X)
+```
+
+#### **Bước 5: Ranking & Selection**
+- 📊 Sắp xếp employees theo predicted_relevance (giảm dần)
+- 🏆 Chọn top K employees (mặc định: 5)
+- 🔢 Thêm rank cho mỗi employee
+
+#### **Bước 6: AI Explanation Generation**
+
+```python
+for employee in recommendations:
+    explanation = self.explanation_generator.generate_explanation(
+        new_task, 
+        employee
+    )
+    employee['explanation'] = explanation
+```
+
+**Prompt Structure:**
+```
+🎯 THÔNG TIN TASK
+- Tiêu đề, mô tả, domain, priority
+- Kỹ năng yêu cầu, độ phức tạp
+
+👤 THÔNG TIN NHÂN VIÊN
+- Tên, department, role level
+- Kinh nghiệm, rating, available hours
+
+📤 YÊU CẦU ĐẦU RA
+💪 Lý do phù hợp (3-4 bullet points)
+⚠️ Điều cần lưu ý (1-2 bullet points)
+💡 Khuyến nghị (1 bullet point)
+```
+
+#### **Bước 7: Kết quả & Visualization**
+
 ```json
 {
   "success": true,
-  "task_id": "TASK_20251123_143022",
-  "task_title": "Payment System Microservice",
+  "task_id": "TASK_20241215_143022",
   "recommendations": [
     {
       "rank": 1,
-      "employee_id": "B001",
-      "employee_name": "Nguyen Van An",
-      "predicted_relevance": 4.85,
-      "department": "Backend Engineering",
-      "role_level": 5,
-      "experience_years": 9,
-      "available_hours": 58,
-      "avg_rating": 4.8,
-      "explanation": "AI-generated explanation..."
+      "employee_id": "E001",
+      "employee_name": "Nguyen Van A",
+      "predicted_relevance": 0.895,
+      "department": "Backend",
+      "role_level": "senior",
+      "experience_years": 8,
+      "available_hours": 35,
+      "avg_rating": 4.7,
+      "explanation": "💪 Lý do phù hợp:\n• 8 năm kinh nghiệm Java..."
     }
   ]
 }
 ```
 
-## 🎨 Tính năng Frontend
+---
 
-### Page 1: Information Details
-- **Database Statistics:** Hiển thị tổng quan số liệu
-- **Employee List:** Danh sách nhân viên với filter và search
-- **Task Overview:** Xem các task trong database
+## 🎯 API ENDPOINTS
 
-### Page 2: Employee Recommendation
-- **Task Form:** Nhập thông tin task mới
-  - Title, Description, Domain
-  - Priority, Estimated Hours
-  - Role Level, Complexity Score
-  - Deadline, Tags
-  - Required Skills (có thể thêm nhiều skills)
-- **Recommendations Display:** 
-  - Top 5 nhân viên được đề xuất
-  - Điểm relevance score
-  - AI Explanation chi tiết cho mỗi nhân viên
+### Database Endpoints
 
-## 🧠 Machine Learning Model
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/info` | Database statistics |
+| GET | `/api/employees` | All employees |
+| GET | `/api/tasks` | All tasks |
+| GET | `/api/employee-skills` | Employee skills |
+| GET | `/api/task-requirements` | Task requirements |
+| GET | `/api/task-assignments` | Task assignments |
 
-### Model Architecture
-- **Algorithm:** XGBoost Regressor
-- **Target:** Relevance Score (1-5)
-- **Features:** 
-  - Skill matching scores
-  - Experience alignment
-  - Historical performance
-  - Workload availability
-  - TF-IDF text features từ task description
+### Filter Endpoints
 
-### Training Data
-- **Employee Info:** 50+ nhân viên
-- **Skills Database:** 200+ skills
-- **Task History:** 100+ completed tasks
-- **Assignments:** 500+ historical assignments
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/employees/filter` | Filter employees |
+| POST | `/api/employee-skills/filter` | Filter skills |
+| POST | `/api/tasks/filter` | Filter tasks |
 
-## 🤖 AI Explanations (Gemini)
-
-Hệ thống tự động generate lời giải thích cho mỗi recommendation bằng Gemini AI, bao gồm:
-
-1. **Phân tích Skills Match:** So khớp kỹ năng yêu cầu vs kỹ năng thực tế
-2. **Experience Assessment:** Đánh giá kinh nghiệm và role level
-3. **Performance History:** Xem xét rating và track record
-4. **Availability Check:** Phân tích workload và deadline feasibility
-5. **Recommendations:** Gợi ý cách assign task hiệu quả
-
-## 📝 Ví dụ Test
-
-### Test bằng cURL
-
-```bash
-curl -X POST http://localhost:5000/api/recommend \
-  -H "Content-Type: application/json" \
-  -d '{
-    "title": "User Authentication API",
-    "description": "Build secure JWT authentication",
-    "domain": "backend",
-    "priority": "high",
-    "estimated_hours": 80,
-    "required_role_level": "senior",
-    "complexity_score": 7,
-    "deadline": "2025-12-01",
-    "tags": "authentication,security,api",
-    "required_skills": [
-      {
-        "skill": "java",
-        "required": true,
-        "importance": 5,
-        "min_level": "senior",
-        "years_experience_required": 4
-      }
-    ]
-  }'
-```
-
-### Test bằng Python
-
-```python
-import requests
-
-task = {
-    "title": "Payment Gateway Integration",
-    "description": "Integrate Stripe payment gateway",
-    "domain": "backend",
-    "priority": "critical",
-    "estimated_hours": 120,
-    "required_role_level": "senior",
-    "complexity_score": 9,
-    "deadline": "2025-11-30",
-    "tags": "payment,integration,stripe",
-    "required_skills": [
-        {
-            "skill": "java",
-            "required": True,
-            "importance": 5,
-            "min_level": "senior",
-            "years_experience_required": 5
-        }
-    ]
+**Request body example:**
+```json
+{
+  "employee_id": "E001",
+  "department": "Backend",
+  "role_level": "senior"
 }
-
-response = requests.post('http://localhost:5000/api/recommend', json=task)
-print(response.json())
 ```
 
-## 🐛 Troubleshooting
+### Recommendation Endpoint
 
-### Backend không khởi động
-```bash
-# Check dependencies
-pip list | grep -E "flask|pandas|joblib"
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/recommend` | Get employee recommendations |
 
-# Check model file exists
-ls -la models/recommender.joblib
-
-# Check data files
-ls -la data/cleaned/
+**Request body:**
+```json
+{
+  "title": "Task title",
+  "description": "Task description",
+  "domain": "backend",
+  "priority": "high",
+  "estimated_hours": 100,
+  "required_role_level": "senior",
+  "complexity_score": 8,
+  "deadline": "2025-12-15",
+  "tags": "tag1,tag2",
+  "required_skills": [
+    {
+      "skill": "java",
+      "required": true,
+      "importance": 5,
+      "min_level": "senior",
+      "years_experience_required": 5
+    }
+  ]
+}
 ```
 
-### Frontend không connect được API
-```bash
-# Check CORS configuration in api.py
-# Verify API_BASE_URL in App.jsx: http://localhost:5000/api
+### Health Check
 
-# Test API directly
-curl http://localhost:5000/api/health
-```
-
-### Gemini API không hoạt động
-```bash
-# Check API key
-echo $GEMINI_API_KEY
-
-# Test API key
-python -c "import google.generativeai as genai; genai.configure(api_key='YOUR_KEY'); print('OK')"
-```
-
-## 📊 Performance Metrics
-
-- **Model Accuracy:** ~85% R² score
-- **Prediction Time:** < 500ms per recommendation
-- **API Response Time:** < 2s (including AI explanations)
-- **Concurrent Requests:** Support 10+ simultaneous requests
-
-## 🔒 Security Notes
-
-- **API Key:** Không commit `.env` file lên Git
-- **CORS:** Chỉ enable cho development, production cần restrict origins
-- **Input Validation:** API đã validate tất cả input fields
-- **Error Handling:** Comprehensive error messages không expose sensitive info
-
-## 📚 Tech Stack
-
-### Backend
-- **Flask:** Web framework
-- **Pandas:** Data processing
-- **Scikit-learn:** Feature engineering
-- **XGBoost:** ML model
-- **Joblib:** Model serialization
-- **Gemini AI:** Explanation generation
-
-### Frontend
-- **React:** UI framework
-- **Tailwind CSS:** Styling
-- **Lucide Icons:** Icon library
-- **Fetch API:** HTTP requests
-
-## 👥 Contributors
-
-- **Your Name** - Full Stack Development
-- **ML Team** - Model training & optimization
-- **AI Integration** - Gemini API integration
-
-## 📄 License
-
-MIT License - Feel free to use for educational purposes
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/health` | System health status |
 
 ---
 
-**Last Updated:** November 23, 2025  
-**Version:** 1.0.0  
-**Status:** ✅ Production Ready
- $$ lỗi là: 
- chỉ đọc và link bởi vì chỉ get api cho lớp employes  và cần hiểu và 
+## 🛠️ CÔNG NGHỆ SỬ DỤNG
+
+### Frontend Stack
+- **React 18** - UI Framework
+- **Lucide React** - Icon library
+- **Tailwind CSS** - Utility-first CSS
+- **JavaScript ES6+** - Programming language
+
+### Backend Stack
+- **Flask** - REST API Framework
+- **Pandas** - Data processing
+- **Scikit-learn** - ML utilities
+- **Joblib** - Model serialization
+
+### AI/ML Stack
+- **XGBoost/Random Forest** - Recommendation model
+- **Google Gemini API** - AI explanations
+- **TF-IDF** - Text feature engineering
+- **Feature Engineering** - Custom feature generation
+
+---
+
+
+## 🔧 TÍNH NĂNG ĐẶC BIỆT
+
+### 1. Click-Through Data Verification
+
+Người dùng có thể click vào bất kỳ data element nào để verify thông tin:
+
+```javascript
+// User click vào employee name/ID
+<span onClick={() => handleDataVerification('employee', rec.employee_id)}>
+  {rec.employee_name}
+</span>
+```
+
+**Supported Click Types:**
+- 👤 **Employee ID** → Filter employees
+- 🏢 **Department** → Filter by department
+- 🛠️ **Skills** → Filter by skill_type
+- 🌐 **Domain** → Filter tasks by domain
+
+### 2. AI-Powered Explanations
+
+- 🤖 Generative AI explanations với Google Gemini
+- 📝 Structured prompt engineering
+- 🔄 Fallback explanations khi API lỗi
+- 🎯 Context-aware analysis
+
+### 3. Real-time Database Explorer
+
+- 🔍 Search employees by name/ID
+- 🏷️ Filter by department
+- 📊 Multiple database views
+- ⚡ Live filtering
+
+---
+
+## 📈 MONITORING & LOGGING
+
+### Prediction History
+
+Tất cả recommendations được lưu trong `prediction_history/`:
+- Định dạng JSON với timestamp
+- Dùng cho analysis và debugging
+- Automatic cleanup old predictions
+
+**Example log file:**
+```json
+{
+  "timestamp": "2024-12-15T14:30:22",
+  "task_id": "TASK_20241215_143022",
+  "recommendations": [...],
+  "execution_time_ms": 1250
+}
+```
+
+### Health Monitoring
+
+- Endpoint `/api/health` cho system status
+- Comprehensive error logging
+- API request/response logging
+
+---
+
+## 🎯 LỢI ÍCH HỆ THỐNG
+
+| Lợi ích | Mô tả |
+|---------|-------|
+| **Data-Driven Decisions** | Phân công dựa trên ML predictions |
+| **Transparency** | AI explanations giải thích lý do đề xuất |
+| **Efficiency** | Tự động hóa quy trình phân công |
+| **User Experience** | Interface trực quan, tương tác real-time |
+| **Scalability** | Modular architecture dễ mở rộng |
+| **Verification** | Click-through data validation |
+
+---
+
+## 🔮 HƯỚNG PHÁT TRIỂN
+
+- [ ] Integration với HR systems
+- [ ] Advanced analytics dashboard
+- [ ] Multi-language support
+- [ ] Mobile responsive design
+- [ ] Automated retraining pipeline
+- [ ] Advanced explanation customization
+- [ ] Real-time collaboration features
+- [ ] Performance optimization
+- [ ] A/B testing framework
+- [ ] Enhanced security features
+
+---
