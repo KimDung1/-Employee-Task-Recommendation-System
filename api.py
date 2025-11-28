@@ -1,5 +1,4 @@
 """
-api.py
 Flask REST API for Employee Task Recommendation System
 Endpoints:
     - GET /api/info - Database information
@@ -11,6 +10,8 @@ Endpoints:
     - POST /api/employees/filter - Filter employees
     - POST /api/employee-skills/filter - Filter employee skills
     - POST /api/tasks/filter - Filter tasks
+    - POST /api/task-requirements/filter - Filter task requirements
+    - POST /api/task-assignments/filter - Filter task assignments
     - POST /api/recommend - Get recommendations for new task
 """
 
@@ -84,7 +85,7 @@ def load_employees():
         }
     except Exception as e:
         logger.error(f"Error loading employees: {e}")
-        return {'success': False, 'error': str(e)}
+        return {'success': False, 'error': str(e), 'employees': []}
 
 
 def load_tasks():
@@ -103,7 +104,7 @@ def load_tasks():
         }
     except Exception as e:
         logger.error(f"Error loading tasks: {e}")
-        return {'success': False, 'error': str(e)}
+        return {'success': False, 'error': str(e), 'tasks': []}
 
 
 def load_employee_skills():
@@ -111,6 +112,21 @@ def load_employee_skills():
     try:
         data_path = 'data/cleaned'
         skills = pd.read_csv(f'{data_path}/employee_skills_cleaned.csv')
+        
+        # Ánh xạ tên cột để chuẩn hóa
+        column_mapping = {
+            'employee_id': 'employee_id',
+            'skill': 'skill_name',
+            'skill_name': 'skill_name',
+            'level': 'proficiency_level',
+            'proficiency_level': 'proficiency_level',
+            'years': 'years_experience',
+            'years_experience': 'years_experience',
+            'type': 'skill_type',
+            'skill_type': 'skill_type'
+        }
+        # Đổi tên các cột có trong DataFrame
+        skills = skills.rename(columns={k: v for k, v in column_mapping.items() if k in skills.columns})
         
         # Convert to dict and handle NaN
         skills_list = skills.fillna('').to_dict('records')
@@ -122,7 +138,7 @@ def load_employee_skills():
         }
     except Exception as e:
         logger.error(f"Error loading employee skills: {e}")
-        return {'success': False, 'error': str(e)}
+        return {'success': False, 'error': str(e), 'employee_skills': []}
 
 
 def load_task_requirements():
@@ -141,7 +157,7 @@ def load_task_requirements():
         }
     except Exception as e:
         logger.error(f"Error loading task requirements: {e}")
-        return {'success': False, 'error': str(e)}
+        return {'success': False, 'error': str(e), 'task_requirements': []}
 
 
 def load_task_assignments():
@@ -160,7 +176,7 @@ def load_task_assignments():
         }
     except Exception as e:
         logger.error(f"Error loading task assignments: {e}")
-        return {'success': False, 'error': str(e)}
+        return {'success': False, 'error': str(e), 'task_assignments': []}
 
 
 # ==================== FILTER ENDPOINTS ====================
@@ -195,7 +211,7 @@ def filter_employees():
         })
     except Exception as e:
         logger.error(f"Error filtering employees: {e}")
-        return jsonify({'success': False, 'error': str(e)})
+        return jsonify({'success': False, 'error': str(e), 'employees': []})
 
 
 @app.route('/api/employee-skills/filter', methods=['POST'])
@@ -208,11 +224,29 @@ def filter_employee_skills():
         data_path = 'data/cleaned'
         skills = pd.read_csv(f'{data_path}/employee_skills_cleaned.csv')
         
+        # Ánh xạ tên cột để chuẩn hóa (giống như trong load_employee_skills)
+        column_mapping = {
+            'employee_id': 'employee_id',
+            'skill': 'skill_name',
+            'skill_name': 'skill_name',
+            'level': 'proficiency_level',
+            'proficiency_level': 'proficiency_level',
+            'years': 'years_experience',
+            'years_experience': 'years_experience',
+            'type': 'skill_type',
+            'skill_type': 'skill_type'
+        }
+        skills = skills.rename(columns={k: v for k, v in column_mapping.items() if k in skills.columns})
+        
         # Apply filters
         if filters.get('employee_id'):
             skills = skills[skills['employee_id'] == filters['employee_id']]
         if filters.get('skill_name'):
             skills = skills[skills['skill_name'].str.contains(filters['skill_name'], case=False, na=False)]
+        if filters.get('skill'):  # Hỗ trợ cả 'skill' và 'skill_name'
+            skills = skills[skills['skill_name'].str.contains(filters['skill'], case=False, na=False)]
+        if filters.get('skill_type'):  # THÊM FILTER CHO SKILL_TYPE
+            skills = skills[skills['skill_type'].str.contains(filters['skill_type'], case=False, na=False)]   
         if filters.get('proficiency_level'):
             skills = skills[skills['proficiency_level'] == filters['proficiency_level']]
         
@@ -226,7 +260,7 @@ def filter_employee_skills():
         })
     except Exception as e:
         logger.error(f"Error filtering employee skills: {e}")
-        return jsonify({'success': False, 'error': str(e)})
+        return jsonify({'success': False, 'error': str(e), 'employee_skills': []})
 
 
 @app.route('/api/tasks/filter', methods=['POST'])
@@ -248,6 +282,14 @@ def filter_tasks():
             tasks = tasks[tasks['status'] == filters['status']]
         if filters.get('title'):
             tasks = tasks[tasks['title'].str.contains(filters['title'], case=False, na=False)]
+        # Thêm filter theo complexity_score (tìm tasks có complexity tương tự)
+        if filters.get('complexity_score'):
+            target_complexity = int(filters['complexity_score'])
+            # Tìm tasks có complexity_score trong khoảng ±2 điểm so với target
+            tasks = tasks[
+                (tasks['complexity_score'] >= target_complexity - 2) & 
+                (tasks['complexity_score'] <= target_complexity + 2)
+            ]
         
         tasks_list = tasks.fillna('').to_dict('records')
         
@@ -259,7 +301,7 @@ def filter_tasks():
         })
     except Exception as e:
         logger.error(f"Error filtering tasks: {e}")
-        return jsonify({'success': False, 'error': str(e)})
+        return jsonify({'success': False, 'error': str(e), 'tasks': []})
 
 
 @app.route('/api/task-requirements/filter', methods=['POST'])
@@ -290,7 +332,7 @@ def filter_task_requirements():
         })
     except Exception as e:
         logger.error(f"Error filtering task requirements: {e}")
-        return jsonify({'success': False, 'error': str(e)})
+        return jsonify({'success': False, 'error': str(e), 'task_requirements': []})
 
 
 @app.route('/api/task-assignments/filter', methods=['POST'])
@@ -310,6 +352,10 @@ def filter_task_assignments():
             assignments = assignments[assignments['task_id'] == filters['task_id']]
         if filters.get('status'):
             assignments = assignments[assignments['status'] == filters['status']]
+        # Thêm filter theo quality_rating để tìm tasks có performance tốt
+        if filters.get('min_quality_rating'):
+            min_rating = float(filters['min_quality_rating'])
+            assignments = assignments[assignments['quality_rating'] >= min_rating]
         
         assignments_list = assignments.fillna('').to_dict('records')
         
@@ -321,7 +367,7 @@ def filter_task_assignments():
         })
     except Exception as e:
         logger.error(f"Error filtering task assignments: {e}")
-        return jsonify({'success': False, 'error': str(e)})
+        return jsonify({'success': False, 'error': str(e), 'task_assignments': []})
 
 
 # ==================== API ENDPOINTS ====================
@@ -444,7 +490,7 @@ def recommend():
         # Get recommendations with explanations
         result = recommender.recommend_with_explanations(
             new_task=task_data,
-            top_k=5
+            top_k=2
         )
         
         logger.info(f"✓ Recommendations generated: {result.get('total_recommendations', 0)} employees")

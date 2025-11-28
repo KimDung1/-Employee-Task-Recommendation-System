@@ -7,6 +7,14 @@ import {
 
 const API_BASE_URL = 'http://localhost:5000/api';
 
+// Hàm helper để đảm bảo luôn trả về một mảng
+const safeArray = (data) => {
+  if (!data) return [];
+  if (Array.isArray(data)) return data;
+  if (typeof data === 'object' && data !== null) return Object.values(data);
+  return [];
+};
+
 const App = () => {
   const [activeTab, setActiveTab] = useState('details');
   const [loading, setLoading] = useState(false);
@@ -55,7 +63,7 @@ const App = () => {
       if (databaseFilter) {
         applyDatabaseFilter();
       } else {
-        fetchSelectedDatabase();
+        setFilteredData(null);
       }
     }
   }, [activeTab, selectedDatabase, databaseFilter]);
@@ -80,13 +88,21 @@ const App = () => {
       const assignments = await assignRes.json();
       
       setDbInfo(info);
-      setEmployees(emp.employees || []);
-      setTasks(task.tasks || []);
-      setEmployeeSkills(skills.employee_skills || []);
-      setTaskRequirements(requirements.task_requirements || []);
-      setTaskAssignments(assignments.task_assignments || []);
+      // Đảm bảo luôn set là mảng, kể cả khi API trả về undefined
+      setEmployees(safeArray(emp.employees));
+      setTasks(safeArray(task.tasks));
+      setEmployeeSkills(safeArray(skills.employee_skills));
+      setTaskRequirements(safeArray(requirements.task_requirements));
+      setTaskAssignments(safeArray(assignments.task_assignments));
     } catch (err) {
+      console.error('Fetch error:', err);
       setError('Không thể kết nối tới server. Vui lòng khởi động backend API.');
+      // Set mảng rỗng khi có lỗi
+      setEmployees([]);
+      setTasks([]);
+      setEmployeeSkills([]);
+      setTaskRequirements([]);
+      setTaskAssignments([]);
     } finally {
       setLoading(false);
     }
@@ -118,6 +134,10 @@ const App = () => {
           endpoint = '/tasks/filter';
           body = { domain: databaseFilter.domain };
           break;
+        case 'skill_type':  // THÊM CASE MỚI NÀY
+          endpoint = '/employee-skills/filter';
+          body = { skill_type: databaseFilter.skill };
+          break;
         case 'department':
           endpoint = '/employees/filter';
           body = { department: databaseFilter.department };
@@ -126,6 +146,8 @@ const App = () => {
           return;
       }
 
+      console.log('Sending filter request:', { endpoint, body });
+
       response = await fetch(`${API_BASE_URL}${endpoint}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -133,20 +155,21 @@ const App = () => {
       });
       
       const result = await response.json();
+      console.log('Filter response:', result);
+      
       if (result.success) {
         setFilteredData(result);
       } else {
         setError(result.error || 'Không thể áp dụng filter');
+        setFilteredData(null);
       }
     } catch (err) {
+      console.error('Filter error:', err);
       setError('Không thể kết nối tới server để áp dụng filter');
+      setFilteredData(null);
     } finally {
       setLoading(false);
     }
-  };
-
-  const fetchSelectedDatabase = async () => {
-    setFilteredData(null);
   };
 
   // Hàm xử lý click để kiểm chứng dữ liệu
@@ -161,6 +184,9 @@ const App = () => {
         break;
       case 'employee_skills':
       case 'skill':
+        setSelectedDatabase('employee-skills');
+        break;
+      case 'skill_type':  // THÊM CASE NÀY
         setSelectedDatabase('employee-skills');
         break;
       case 'domain':
@@ -286,14 +312,14 @@ const App = () => {
       .trim();
   };
 
-  const filteredEmployees = employees.filter(emp => {
-    const matchSearch = emp.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                       emp.employee_id.toLowerCase().includes(searchTerm.toLowerCase());
+  const filteredEmployees = safeArray(employees).filter(emp => {
+    const matchSearch = emp.name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                       emp.employee_id?.toLowerCase().includes(searchTerm.toLowerCase());
     const matchDept = filterDept === 'all' || emp.department === filterDept;
     return matchSearch && matchDept;
   });
 
-  const departments = [...new Set(employees.map(e => e.department))];
+  const departments = [...new Set(safeArray(employees).map(e => e.department).filter(Boolean))];
 
   // Render table based on selected database
   const renderDatabaseTable = () => {
@@ -301,7 +327,7 @@ const App = () => {
 
     switch (selectedDatabase) {
       case 'employees':
-        dataToRender = filteredData ? filteredData.employees : filteredEmployees;
+        dataToRender = filteredData ? safeArray(filteredData.employees) : safeArray(filteredEmployees);
         return (
           <div className="overflow-x-auto">
             {databaseFilter && (
@@ -320,46 +346,53 @@ const App = () => {
                 </button>
               </div>
             )}
-            <table className="w-full">
-              <thead className="bg-gray-50 border-b-2 border-gray-200">
-                <tr>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">ID</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Name</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Department</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Role Level</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Experience</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Available Hours</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Rating</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200">
-                {dataToRender.map((emp) => (
-                  <tr key={emp.employee_id} className="hover:bg-gray-50 transition-colors">
-                    <td className="px-4 py-3 text-sm font-medium text-gray-900">{emp.employee_id}</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">{emp.name}</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{emp.department}</td>
-                    <td className="px-4 py-3">
-                      <span className="px-2 py-1 text-xs font-semibold rounded-full bg-blue-100 text-blue-800">
-                        Level {emp.role_level}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{emp.experience_years} years</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{emp.available_hours}h</td>
-                    <td className="px-4 py-3">
-                      <div className="flex items-center space-x-1">
-                        <Award className="w-4 h-4 text-yellow-500" />
-                        <span className="text-sm font-semibold text-gray-900">{emp.avg_rating}</span>
-                      </div>
-                    </td>
+            
+            {dataToRender.length === 0 ? (
+              <div className="text-center py-8 text-gray-500">
+                Không có dữ liệu employees để hiển thị
+              </div>
+            ) : (
+              <table className="w-full">
+                <thead className="bg-gray-50 border-b-2 border-gray-200">
+                  <tr>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">ID</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Name</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Department</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Role Level</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Experience</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Available Hours</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Rating</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  {dataToRender.map((emp, index) => (
+                    <tr key={emp.employee_id || index} className="hover:bg-gray-50 transition-colors">
+                      <td className="px-4 py-3 text-sm font-medium text-gray-900">{emp.employee_id}</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{emp.name}</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{emp.department}</td>
+                      <td className="px-4 py-3">
+                        <span className="px-2 py-1 text-xs font-semibold rounded-full bg-blue-100 text-blue-800">
+                          Level {emp.role_level}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{emp.experience_years} years</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{emp.available_hours}h</td>
+                      <td className="px-4 py-3">
+                        <div className="flex items-center space-x-1">
+                          <Award className="w-4 h-4 text-yellow-500" />
+                          <span className="text-sm font-semibold text-gray-900">{emp.avg_rating}</span>
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
           </div>
         );
 
       case 'tasks':
-        dataToRender = filteredData ? filteredData.tasks : tasks;
+        dataToRender = filteredData ? safeArray(filteredData.tasks) : safeArray(tasks);
         return (
           <div className="overflow-x-auto">
             {databaseFilter && (
@@ -378,53 +411,74 @@ const App = () => {
                 </button>
               </div>
             )}
-            <table className="w-full">
-              <thead className="bg-gray-50 border-b-2 border-gray-200">
-                <tr>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Task ID</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Title</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Domain</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Priority</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Complexity</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Status</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Hours</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200">
-                {dataToRender.map((task) => (
-                  <tr key={task.task_id} className="hover:bg-gray-50 transition-colors">
-                    <td className="px-4 py-3 text-sm font-medium text-gray-900">{task.task_id}</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">{task.title}</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{task.domain}</td>
-                    <td className="px-4 py-3">
-                      <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
-                        task.priority === 'high' ? 'bg-red-100 text-red-800' :
-                        task.priority === 'medium' ? 'bg-yellow-100 text-yellow-800' :
-                        'bg-green-100 text-green-800'
-                      }`}>
-                        {task.priority}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{task.complexity_score}/10</td>
-                    <td className="px-4 py-3">
-                      <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
-                        task.status === 'completed' ? 'bg-green-100 text-green-800' :
-                        task.status === 'in_progress' ? 'bg-blue-100 text-blue-800' :
-                        'bg-gray-100 text-gray-800'
-                      }`}>
-                        {task.status}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{task.estimated_hours}h</td>
+            
+            {dataToRender.length === 0 ? (
+              <div className="text-center py-8 text-gray-500">
+                Không có dữ liệu tasks để hiển thị
+              </div>
+            ) : (
+              <table className="w-full">
+                <thead className="bg-gray-50 border-b-2 border-gray-200">
+                  <tr>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Task ID</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Title</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Domain</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Priority</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Complexity</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Status</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Hours</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  {dataToRender.map((task, index) => (
+                    <tr key={task.task_id || index} className="hover:bg-gray-50 transition-colors">
+                      <td className="px-4 py-3 text-sm font-medium text-gray-900">{task.task_id}</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{task.title}</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{task.domain}</td>
+                      <td className="px-4 py-3">
+                        <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
+                          task.priority === 'high' ? 'bg-red-100 text-red-800' :
+                          task.priority === 'medium' ? 'bg-yellow-100 text-yellow-800' :
+                          'bg-green-100 text-green-800'
+                        }`}>
+                          {task.priority}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{task.complexity_score}/10</td>
+                      <td className="px-4 py-3">
+                        <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
+                          task.status === 'completed' ? 'bg-green-100 text-green-800' :
+                          task.status === 'in_progress' ? 'bg-blue-100 text-blue-800' :
+                          'bg-gray-100 text-gray-800'
+                        }`}>
+                          {task.status}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{task.estimated_hours}h</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
           </div>
         );
 
       case 'employee-skills':
-        dataToRender = filteredData ? filteredData.employee_skills : employeeSkills;
+        // Xử lý nhiều trường hợp có thể có của filteredData
+        if (filteredData) {
+          if (Array.isArray(filteredData.employee_skills)) {
+            dataToRender = filteredData.employee_skills;
+          } else if (Array.isArray(filteredData.data)) {
+            dataToRender = filteredData.data;
+          } else if (Array.isArray(filteredData)) {
+            dataToRender = filteredData;
+          } else {
+            dataToRender = [];
+          }
+        } else {
+          dataToRender = safeArray(employeeSkills);
+        }
+        
         return (
           <div className="overflow-x-auto">
             {databaseFilter && (
@@ -443,109 +497,130 @@ const App = () => {
                 </button>
               </div>
             )}
-            <table className="w-full">
-              <thead className="bg-gray-50 border-b-2 border-gray-200">
-                <tr>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Employee ID</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Skill Name</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Proficiency Level</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Years Experience</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Skill Type</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200">
-                {dataToRender.map((skill, index) => (
-                  <tr key={index} className="hover:bg-gray-50 transition-colors">
-                    <td className="px-4 py-3 text-sm font-medium text-gray-900">{skill.employee_id}</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">{skill.skill_name}</td>
-                    <td className="px-4 py-3">
-                      <span className="px-2 py-1 text-xs font-semibold rounded-full bg-purple-100 text-purple-800">
-                        {skill.proficiency_level}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{skill.years_experience} years</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{skill.skill_type}</td>
+            
+            {dataToRender.length === 0 ? (
+              <div className="text-center py-8 text-gray-500">
+                Không có dữ liệu skills để hiển thị
+              </div>
+            ) : (
+              <table className="w-full">
+                <thead className="bg-gray-50 border-b-2 border-gray-200">
+                  <tr>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Employee ID</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Skill Name</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Proficiency Level</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Years Experience</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Skill Type</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  {dataToRender.map((skill, index) => (
+                    <tr key={index} className="hover:bg-gray-50 transition-colors">
+                      <td className="px-4 py-3 text-sm font-medium text-gray-900">{skill.employee_id}</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{skill.skill_name || skill.skill}</td>
+                      <td className="px-4 py-3">
+                        <span className="px-2 py-1 text-xs font-semibold rounded-full bg-purple-100 text-purple-800">
+                          {skill.proficiency_level || skill.level}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{skill.years_experience || skill.years} years</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{skill.skill_type || skill.type}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
           </div>
         );
 
       case 'task-requirements':
-        dataToRender = taskRequirements;
+        dataToRender = safeArray(taskRequirements);
         return (
           <div className="overflow-x-auto">
-            <table className="w-full">
-              <thead className="bg-gray-50 border-b-2 border-gray-200">
-                <tr>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Task ID</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Skill Required</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Min Level</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Importance</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Years Required</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Mandatory</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200">
-                {dataToRender.map((req, index) => (
-                  <tr key={index} className="hover:bg-gray-50 transition-colors">
-                    <td className="px-4 py-3 text-sm font-medium text-gray-900">{req.task_id}</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">{req.skill_required}</td>
-                    <td className="px-4 py-3">
-                      <span className="px-2 py-1 text-xs font-semibold rounded-full bg-orange-100 text-orange-800">
-                        {req.min_level}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{req.importance}/5</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{req.years_experience_required} years</td>
-                    <td className="px-4 py-3">
-                      {req.mandatory ? (
-                        <CheckCircle className="w-5 h-5 text-green-500" />
-                      ) : (
-                        <XCircle className="w-5 h-5 text-gray-400" />
-                      )}
-                    </td>
+            {dataToRender.length === 0 ? (
+              <div className="text-center py-8 text-gray-500">
+                Không có dữ liệu task requirements để hiển thị
+              </div>
+            ) : (
+              <table className="w-full">
+                <thead className="bg-gray-50 border-b-2 border-gray-200">
+                  <tr>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Task ID</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Skill </th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Required</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Importance </th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Min Level</th>                
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Years Required</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Note</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  {dataToRender.map((req, index) => (
+                    <tr key={index} className="hover:bg-gray-50 transition-colors">
+                      <td className="px-4 py-3 text-sm font-medium text-gray-900">{req.task_id}</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{req.skill}</td>
+                      <td className="px-4 py-3">
+                        {req.required ? (
+                          <CheckCircle className="w-5 h-5 text-green-500" />
+                        ) : (
+                          <XCircle className="w-5 h-5 text-gray-400" />
+                        )}
+                      </td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{req.importance}/5</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{req.min_level}</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{req.years_experience} years</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{req.optional_notes}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
           </div>
         );
 
       case 'task-assignments':
-        dataToRender = taskAssignments;
+        dataToRender = safeArray(taskAssignments);
         return (
           <div className="overflow-x-auto">
-            <table className="w-full">
-              <thead className="bg-gray-50 border-b-2 border-gray-200">
-                <tr>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Assignment ID</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Employee ID</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Relevance Score</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Actual Hours</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Quality Rating</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Role on Task</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200">
-                {dataToRender.map((assignment) => (
-                  <tr key={assignment.assignment_id} className="hover:bg-gray-50 transition-colors">
-                    <td className="px-4 py-3 text-sm font-medium text-gray-900">{assignment.assignment_id}</td>
-                    <td className="px-4 py-3 text-sm font-medium text-gray-900">{assignment.employee_id}</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">{assignment.relevance_score}</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">{assignment.actual_hours}</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{assignment.quality_rating}</td>
-                    <td className="px-4 py-3 text-sm text-gray-600">{assignment.role_on_task}</td>
+            {dataToRender.length === 0 ? (
+              <div className="text-center py-8 text-gray-500">
+                Không có dữ liệu task assignments để hiển thị
+              </div>
+            ) : (
+              <table className="w-full">
+                <thead className="bg-gray-50 border-b-2 border-gray-200">
+                  <tr>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Task ID</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Employee ID</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Relevance Score</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Actual Hours</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Quality Rating</th>
+                    <th className="px-4 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Role on Task</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  {dataToRender.map((assignment, index) => (
+                    <tr key={index} className="hover:bg-gray-50 transition-colors">
+                      <td className="px-4 py-3 text-sm font-medium text-gray-900">{assignment.task_id}</td>
+                      <td className="px-4 py-3 text-sm font-medium text-gray-900">{assignment.employee_id}</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{assignment.relevance_score}</td>
+                      <td className="px-4 py-3 text-sm text-gray-900">{assignment.actual_hours}</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{assignment.quality_rating}</td>
+                      <td className="px-4 py-3 text-sm text-gray-600">{assignment.role_on_task}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
           </div>
         );
 
       default:
-        return null;
+        return (
+          <div className="text-center py-8 text-gray-500">
+            Chọn một database để hiển thị dữ liệu
+          </div>
+        );
     }
   };
 
@@ -939,7 +1014,7 @@ const App = () => {
                 </div>
               ) : (
                 <div className="space-y-4">
-                  {recommendations.recommendations.map((rec) => {
+                  {safeArray(recommendations.recommendations).map((rec) => {
                     const skillsFromExplanation = extractSkillsFromExplanation(rec.explanation);
                     
                     return (
@@ -981,7 +1056,7 @@ const App = () => {
                           <div className="flex items-center space-x-4">
                             <div className="text-right">
                               <div className="text-xl font-bold text-indigo-700">
-                                {rec.predicted_relevance.toFixed(2)}
+                                {rec.predicted_relevance?.toFixed(2)}
                               </div>
                               <p className="text-xs text-gray-600">Relevance Score</p>
                             </div>
@@ -1067,7 +1142,7 @@ const App = () => {
                                       {skillsFromExplanation.map((skill, index) => (
                                         <ClickableData
                                           key={index}
-                                          type="skill"
+                                          type="skill_type"
                                           data={{ skill: skill }}
                                           className="text-xs"
                                         >
